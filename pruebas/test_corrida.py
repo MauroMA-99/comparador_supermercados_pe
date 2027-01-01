@@ -1,0 +1,75 @@
+"""Corridas completas con tiendas simuladas. Los precios del segundo día son inventados y solo viven aquí."""
+import csv
+import json
+from datetime import date, datetime
+from decimal import Decimal as D
+
+import correr
+
+
+def tiendas(respuestas, caidas=False):
+    """Simula la web: en las páginas no indicadas el producto no aparece, o la tienda está caída."""
+    visitas = []
+
+    def descargar(url):
+        visitas.append(url)
+        return (0, "ConnectionError: sin conexión") if caidas else (200, respuestas.get(url, "[]"))
+    descargar.visitas = visitas
+    return descargar
+
+
+def fideos(respuesta, precio):
+    datos = json.loads(respuesta("metro_fideos_1"))
+    datos[0]["items"][0]["sellers"][0]["commertialOffer"]["Price"] = precio
+    return json.dumps(datos)
+
+
+def corre(copia, dia, respuestas):
+    return correr.correr(copia, ahora=datetime(2027, 1, dia, 8), descargar=tiendas(respuestas), pausa=0)
+
+
+def test_dia_1_sin_red(copia):
+    motor, _, _ = correr.correr(copia, sin_red=True)
+    assert motor.consultar("SELECT COUNT(*) n FROM canasta_gold.costo_por_cantidad")[0]["n"] == 100
+    canasta = {c["tienda"]: c["costo"] for c in motor.consultar("SELECT * FROM canasta_gold.canasta_diaria")}
+    assert canasta == {"Makro": D("107.20"), "Tottus": D("107.30"), "Plaza Vea": D("108.80"), "Metro": D("111.30"), "Wong": None}
+    packs = motor.consultar("SELECT * FROM canasta_gold.packs ORDER BY ahorro")
+    assert len(packs) == 9 and (packs[0]["tienda"], packs[0]["unidades"], packs[0]["ahorro"], packs[0]["conviene"]) == ("Metro", 4, D("-0.40"), False)
+
+
+def test_historial_mide_el_cambio_entre_dias(copia, respuesta, pub):
+    url = pub("metro-fideos-1")["url"]
+    motor, precios, rechazados = corre(copia, 2, {url: fideos(respuesta, 5.72)})
+    assert len(precios) == 1 and len(rechazados) == 32
+    filas = motor.consultar("""SELECT fecha, precio_total, cambio_pct FROM canasta_gold.historial_precios
+                               WHERE tienda = 'Metro' AND producto LIKE 'Fideos%' AND cantidad = 1 ORDER BY fecha""")
+    assert [(f["fecha"], f["precio_total"]) for f in filas] == [(date(2027, 1, 1), D("5.20")), (date(2027, 1, 2), D("5.72"))]
+    assert filas[0]["cambio_pct"] is None and float(filas[1]["cambio_pct"]) == 10.0  # 5.72 / 5.20 - 1
+
+
+def test_dos_cargas_el_mismo_dia_no_duplican(copia, respuesta, pub):
+    url = pub("metro-fideos-1")["url"]
+    corre(copia, 2, {url: fideos(respuesta, 5.5)})
+    motor, _, _ = corre(copia, 2, {url: fideos(respuesta, 5.3)})
+    assert [f["precio_total"] for f in motor.consultar("SELECT precio_total FROM canasta_silver.precios WHERE fecha = DATE '2027-01-02'")] == [D("5.30")]
+    with open(copia / "datos/precios/2027-01-02.csv", encoding="utf-8") as f:
+        assert [r["precio_total"] for r in csv.DictReader(f)] == ["5.30"]
+
+
+def test_si_un_precio_por_cantidad_desaparece_no_queda_el_anterior(copia, respuesta, pub):
+    url = pub("makro-atun-6")["url"]
+    corre(copia, 2, {url: respuesta("makro_atun_6")})
+    sin_promo = json.loads(respuesta("makro_atun_6"))
+    sin_promo[0]["items"][0]["sellers"][0]["commertialOffer"]["PromotionTeasers"] = []
+    motor, _, _ = corre(copia, 2, {url: json.dumps(sin_promo)})
+    assert [f["tipo"] for f in motor.consultar("SELECT tipo FROM canasta_silver.precios WHERE fecha = DATE '2027-01-02'")] == ["pack"]
+
+
+def test_tienda_caida_no_borra_ni_insiste(copia):
+    web = tiendas({}, caidas=True)
+    motor, precios, rechazados = correr.correr(copia, ahora=datetime(2027, 1, 2, 8), descargar=web, pausa=0)
+    assert precios == [] and len(rechazados) == 33
+    assert len(web.visitas) == 10  # dos intentos por tienda y se detiene
+    assert not (copia / "datos/precios/2027-01-02.csv").exists()
+    assert motor.consultar("SELECT COUNT(*) n FROM canasta_silver.precios")[0]["n"] == 37
+    assert "1 de enero de 2027" in (copia / "README.md").read_text(encoding="utf-8")

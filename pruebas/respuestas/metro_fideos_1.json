@@ -1,0 +1,21 @@
+[
+ {
+  "productName": "Spaghetti Don Vittorio 950g",
+  "items": [
+   {
+    "ean": "7750243072588",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 5.2,
+       "ListPrice": 6.1,
+       "IsAvailable": true,
+       "PromotionTeasers": []
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

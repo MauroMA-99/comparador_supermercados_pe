@@ -1,0 +1,34 @@
+publicacion_id,tienda,producto,unidades_por_pack,contenido,codigo_barras,url
+makro-arroz-1,Makro,Arroz Extra Costeño,1,5kg,7755139246890,https://www.makro.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7755139246890
+makro-aceite-1,Makro,Aceite Primor Clásico,1,1.8l,7750243059381,https://www.makro.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7750243059381
+makro-fideos-1,Makro,Fideos Don Vittorio spaghetti,1,950g,7750243072588,https://www.makro.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7750243072588
+makro-leche-6,Makro,Leche evaporada entera Gloria,6,390g,7751271034128,https://www.makro.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7751271034128
+makro-atun-6,Makro,Filete de atún Florida en aceite vegetal,6,140g,7751158012027,https://www.makro.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7751158012027
+plazavea-arroz-1,Plaza Vea,Arroz Extra Costeño,1,5kg,7755139246890,https://www.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7755139246890
+plazavea-aceite-1,Plaza Vea,Aceite Primor Clásico,1,1.8l,7750243059381,https://www.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7750243059381
+plazavea-fideos-1,Plaza Vea,Fideos Don Vittorio spaghetti,1,950g,7750243072588,https://www.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7750243072588
+plazavea-leche-6,Plaza Vea,Leche evaporada entera Gloria,6,390g,7751271034128,https://www.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7751271034128
+plazavea-atun-1,Plaza Vea,Filete de atún Florida en aceite vegetal,1,140g,7751158011969,https://www.plazavea.com.pe/api/catalog_system/pub/products/search?fq=alternateIds_Ean:7751158011969
+metro-arroz-1,Metro,Arroz Extra Costeño,1,5kg,,https://www.metro.pe/api/catalog_system/pub/products/search/arroz-extra-costeno-5kg-14974-2/p
+metro-aceite-1,Metro,Aceite Primor Clásico,1,1.8l,7750243059381,https://www.metro.pe/api/catalog_system/pub/products/search/aceite-vegetal-primor-cl-sico-botella-1-8l-929686/p
+metro-fideos-1,Metro,Fideos Don Vittorio spaghetti,1,950g,7750243072588,https://www.metro.pe/api/catalog_system/pub/products/search/spaghetti-don-vittorio-950g-962240/p
+metro-fideos-2,Metro,Fideos Don Vittorio spaghetti,2,950g,,https://www.metro.pe/api/catalog_system/pub/products/search/twopack-fideo-spaghetti-don-vittorio-950g-1011432/p
+metro-fideos-3,Metro,Fideos Don Vittorio spaghetti,3,950g,2050044482100,https://www.metro.pe/api/catalog_system/pub/products/search/tripack-spaghetti-don-vittorio-950g-1066922/p
+metro-fideos-6,Metro,Fideos Don Vittorio spaghetti,6,950g,2050044419335,https://www.metro.pe/api/catalog_system/pub/products/search/sixpack-spaghetti-don-vittorio-950g-1045717/p
+metro-leche-1,Metro,Leche evaporada entera Gloria,1,390g,7751271032834,https://www.metro.pe/api/catalog_system/pub/products/search/leche-evaporada-entera-gloria-lata-390g-975695-2/p
+metro-atun-1,Metro,Filete de atún Florida en aceite vegetal,1,140g,7751158011969,https://www.metro.pe/api/catalog_system/pub/products/search/filete-de-at-n-en-aceite-vegetal-florida-140g-960487/p
+metro-atun-4,Metro,Filete de atún Florida en aceite vegetal,4,140g,,https://www.metro.pe/api/catalog_system/pub/products/search/fourpack-filete-de-at-n-en-aceite-florida-140g-1069315/p
+wong-arroz-1,Wong,Arroz Extra Costeño,1,5kg,7755139246890,https://www.wong.pe/api/catalog_system/pub/products/search/arroz-extra-coste-o-5kg-14974/p
+wong-aceite-1,Wong,Aceite Primor Clásico,1,1.8l,7750243059381,https://www.wong.pe/api/catalog_system/pub/products/search/aceite-vegetal-primor-cl-sico-botella-1-8l-929686/p
+wong-fideos-1,Wong,Fideos Don Vittorio spaghetti,1,950g,7750243072588,https://www.wong.pe/api/catalog_system/pub/products/search/spaghetti-don-vittorio-950g-962240/p
+wong-fideos-2,Wong,Fideos Don Vittorio spaghetti,2,950g,,https://www.wong.pe/api/catalog_system/pub/products/search/twopack-fideo-spaghetti-don-vittorio-950g-1011432/p
+wong-fideos-3,Wong,Fideos Don Vittorio spaghetti,3,950g,2050044482100,https://www.wong.pe/api/catalog_system/pub/products/search/tripack-spaghetti-don-vittorio-950g-1066922/p
+wong-fideos-6,Wong,Fideos Don Vittorio spaghetti,6,950g,2050044419335,https://www.wong.pe/api/catalog_system/pub/products/search/sixpack-spaghetti-don-vittorio-950g-1045717/p
+wong-atun-1,Wong,Filete de atún Florida en aceite vegetal,1,140g,7751158011655,https://www.wong.pe/api/catalog_system/pub/products/search/filete-de-at-n-en-aceite-vegetal-florida-140g-960487/p
+wong-atun-4,Wong,Filete de atún Florida en aceite vegetal,4,140g,,https://www.wong.pe/api/catalog_system/pub/products/search/fourpack-filete-de-at-n-en-aceite-florida-140g-1069315/p
+tottus-arroz-1,Tottus,Arroz Extra Costeño,1,5kg,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=arroz%20extra%20coste%C3%B1o%205%20kg
+tottus-aceite-1,Tottus,Aceite Primor Clásico,1,1.8l,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=aceite%20primor%20clasico%201.8
+tottus-fideos-1,Tottus,Fideos Don Vittorio spaghetti,1,950g,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=spaghetti%20don%20vittorio%20950
+tottus-leche-1,Tottus,Leche evaporada entera Gloria,1,390g,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=leche%20evaporada%20entera%20gloria%20390%20g
+tottus-leche-6,Tottus,Leche evaporada entera Gloria,6,390g,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=leche%20evaporada%20entera%20gloria%20390%20g
+tottus-atun-1,Tottus,Filete de atún Florida en aceite vegetal,1,140g,,https://www.tottus.com.pe/tottus-pe/buscar?Ntt=filete%20atun%20florida%20aceite%20vegetal%20140

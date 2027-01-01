@@ -1,0 +1,21 @@
+[
+ {
+  "productName": "Leche Reconstituida Entera GLORIA Lata 390g",
+  "items": [
+   {
+    "ean": "7751271034081",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 4.0,
+       "ListPrice": 4.0,
+       "IsAvailable": true,
+       "PromotionTeasers": []
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

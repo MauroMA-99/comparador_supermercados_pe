@@ -1,0 +1,50 @@
+[
+ {
+  "productName": "Filete de Atún FLORIDA en Aceite Vegetal Lata 140g Paquete 6un",
+  "CantidadBiPrecioMK": [
+   "2"
+  ],
+  "items": [
+   {
+    "ean": "7751158012027",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 33.0,
+       "ListPrice": 33.0,
+       "IsAvailable": true,
+       "PromotionTeasers": [
+        {
+         "Name": "MAKRO-Bi-Precio|Vigente Oculto",
+         "GeneralValues": {},
+         "Conditions": {
+          "MinimumQuantity": 0,
+          "Parameters": [
+           {
+            "Name": "PaymentMethodId",
+            "Value": "4"
+           }
+          ]
+         },
+         "Effects": {
+          "Parameters": [
+           {
+            "Name": "PromotionalPriceTableItemsIds",
+            "Value": "10732138"
+           },
+           {
+            "Name": "PromotionalPriceTableItemsDiscount",
+            "Value": "3.00"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

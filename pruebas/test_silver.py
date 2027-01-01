@@ -1,0 +1,65 @@
+import json
+from decimal import Decimal as D
+
+import pytest
+
+from canasta.silver import Rechazo, compacto, filas_de_precio, leer_vtex, unidades_en_nombre
+
+
+def filas(texto, pub):
+    return [(f["cantidad"], f["tipo"], f["precio_total"], f["precio_unidad"], f["precio_tarjeta"])
+            for f in filas_de_precio(leer_vtex(texto, pub), pub, "2027-01-01", "c1")]
+
+
+def cambiar(texto, **oferta):
+    datos = json.loads(texto)
+    datos[0]["items"][0]["sellers"][0]["commertialOffer"].update(oferta)
+    return json.dumps(datos)
+
+
+def test_unidad_suelta(respuesta, pub):
+    assert filas(respuesta("metro_fideos_1"), pub("metro-fideos-1")) == [(1, "unidad", D("5.20"), D("5.2000"), None)]
+
+
+def test_pack_se_convierte_a_precio_por_unidad(respuesta, pub):
+    assert filas(respuesta("metro_fideos_3"), pub("metro-fideos-3")) == [(3, "pack", D("14.30"), D("4.7667"), None)]
+
+
+def test_makro_agrega_el_precio_por_cantidad(respuesta, pub):
+    assert filas(respuesta("makro_atun_6"), pub("makro-atun-6")) == [
+        (6, "pack", D("33.00"), D("5.5000"), None), (12, "escalon", D("60.00"), D("5.0000"), None)]
+    assert filas(respuesta("makro_leche_6"), pub("makro-leche-6"))[1] == (12, "escalon", D("44.56"), D("3.7133"), None)
+
+
+def test_promocion_lleva_dos(respuesta, pub):
+    promo = {"Name": "Tag-p2x9.90|Abarrotes", "Conditions": {"MinimumQuantity": 2, "Parameters": []}, "Effects": {"Parameters": []}}
+    texto = cambiar(respuesta("metro_fideos_1"), PromotionTeasers=[promo])
+    assert filas(texto, pub("metro-fideos-1"))[1] == (2, "escalon", D("9.90"), D("4.9500"), None)
+
+
+def test_descuento_de_tarjeta_va_aparte(respuesta, pub):
+    fila = filas(respuesta("wong_atun_1"), pub("wong-atun-1"))[0]
+    assert fila[2] == D("5.90") and fila[4] == D("5.61")  # 5.90 menos 5 %
+
+
+@pytest.mark.parametrize("texto, id_pub, motivo", [
+    ("[]", "metro-fideos-1", "no muestra el producto"),
+    ("metro_fideos_3", "metro-fideos-1", "pack distinto"),
+    ("plazavea_leche_reconstituida", "plazavea-leche-6", "pack distinto"),
+    ("metro_fideos_1", "metro-atun-1", "peso distinto"),
+    ("wong_atun_1", "metro-atun-1", "código de barras distinto"),
+])
+def test_rechaza_lo_que_no_es_el_producto(respuesta, pub, texto, id_pub, motivo):
+    with pytest.raises(Rechazo, match=motivo):
+        leer_vtex(texto if texto == "[]" else respuesta(texto), pub(id_pub))
+
+
+def test_rechaza_precio_en_cero(respuesta, pub):
+    with pytest.raises(Rechazo, match="sin stock"):
+        leer_vtex(cambiar(respuesta("metro_fideos_1"), Price=0), pub("metro-fideos-1"))
+
+
+def test_unidades_y_peso():
+    nombres = {"Paquete 6un": 6, "Sixpack Leche 390g": 6, "Fourpack Atún": 4, "Atún Pack 3 Und": 3, "Leche 390g": 1}
+    assert {n: unidades_en_nombre(n) for n in nombres} == nombres
+    assert compacto("Bolsa 5 Kg Costeño") == "bolsa5kgcosteno"

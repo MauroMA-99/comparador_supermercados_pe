@@ -1,0 +1,21 @@
+[
+ {
+  "productName": "Tripack Spaghetti Don Vittorio 950g",
+  "items": [
+   {
+    "ean": "2050044482100",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 14.3,
+       "ListPrice": 18.0,
+       "IsAvailable": true,
+       "PromotionTeasers": []
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

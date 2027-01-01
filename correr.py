@@ -1,0 +1,96 @@
+"""Corre una carga completa: bronze -> silver -> gold -> README.md
+
+    python correr.py             lee las tiendas y actualiza todo
+    python correr.py --sin-red   rehace gold y el README con los precios ya guardados
+
+El historial vive en datos/precios, un archivo por día. Con esos archivos se
+reconstruyen todas las tablas, así que no hace falta guardar la base.
+"""
+import csv
+import gzip
+import json
+import sys
+from datetime import date, datetime
+from decimal import Decimal
+from pathlib import Path
+
+from canasta import bronze, gold, readme, silver
+from canasta.motor import Motor
+
+RAIZ = Path(__file__).parent
+
+
+def leer_csv(ruta):
+    with open(ruta, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def precio_desde_csv(f):
+    decimal = lambda v: Decimal(v) if v else None
+    return {**f, "fecha": date.fromisoformat(f["fecha"]), "cantidad": int(f["cantidad"]),
+            "disponible": f["disponible"] == "true",
+            **{c: decimal(f[c]) for c in ("precio_total", "precio_unidad", "precio_regular", "precio_tarjeta")}}
+
+
+def preparar(motor, raiz):
+    """Crea las tablas y carga la configuración y el historial guardado."""
+    motor.guion(raiz / "sql/tablas.sql")
+    publicaciones = leer_csv(raiz / "config/publicaciones.csv")
+    canasta = leer_csv(raiz / "config/canasta.csv")
+    motor.agregar("canasta_silver.publicaciones",
+                  [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
+    motor.agregar("canasta_silver.canasta",
+                  [{"producto": c["producto"], "cantidad": int(c["cantidad_canasta"])} for c in canasta])
+    for ruta in sorted((raiz / "datos/precios").glob("*.csv")):
+        motor.agregar("canasta_silver.precios", [precio_desde_csv(f) for f in leer_csv(ruta)])
+    return publicaciones, {c["producto"]: [int(n) for n in c["cantidades_cuadro"].split()] for c in canasta}
+
+
+def guardar_respuestas(raiz, carga_id, respuestas):
+    ruta = raiz / f"datos/bronze/{carga_id}.jsonl.gz"
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    with gzip.open(ruta, "wt", encoding="utf-8") as f:
+        for r in respuestas:
+            f.write(json.dumps({**r, "capturado_en": r["capturado_en"].isoformat()}, ensure_ascii=False) + "\n")
+
+
+def guardar_precios(motor, raiz, fecha):
+    filas = motor.consultar(f"""SELECT * FROM canasta_silver.precios WHERE fecha = DATE '{fecha}'
+                                ORDER BY tienda, publicacion_id, cantidad""")
+    with open(raiz / f"datos/precios/{fecha}.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, filas[0].keys(), lineterminator="\n")
+        w.writeheader()
+        w.writerows({**r, "disponible": str(r["disponible"]).lower()} for r in filas)
+
+
+def correr(raiz=RAIZ, sin_red=False, ahora=None, **opciones):
+    """Devuelve (motor, precios, rechazados). opciones: descargar y pausa, para las pruebas."""
+    motor = Motor()
+    publicaciones, productos = preparar(motor, raiz)
+    precios, rechazados = [], []
+    if not sin_red:
+        ahora = ahora or datetime.now(bronze.LIMA)
+        carga_id, fecha = ahora.strftime("%Y%m%d-%H%M%S"), ahora.date()
+        respuestas = bronze.cargar(motor, publicaciones, carga_id, **opciones)
+        guardar_respuestas(raiz, carga_id, respuestas)
+        precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
+        if precios:
+            guardar_precios(motor, raiz, fecha)
+    for f in motor.consultar("SELECT DISTINCT fecha FROM canasta_silver.precios ORDER BY fecha"):
+        gold.cargar(motor, f["fecha"], productos, list(readme.TIENDAS))
+    motor.guion(raiz / "sql/gold.sql")
+    readme.escribir(motor, raiz / "README.md", productos)
+    return motor, precios, rechazados
+
+
+if __name__ == "__main__":
+    motor, precios, rechazados = correr(sin_red="--sin-red" in sys.argv)
+    if "--sin-red" not in sys.argv:
+        print(f"{len({p['publicacion_id'] for p in precios})} páginas con precio, {len(rechazados)} con problema")
+        for r in rechazados:
+            print(f"  {r['publicacion_id']}: {r['motivo']}")
+    dias = motor.consultar("SELECT COUNT(DISTINCT fecha) AS dias, COUNT(*) AS filas FROM canasta_silver.precios")[0]
+    print(f"historial: {dias['filas']} precios en {dias['dias']} día(s)")
+    for c in motor.consultar("""SELECT * FROM canasta_gold.canasta_diaria
+                                WHERE fecha = (SELECT MAX(fecha) FROM canasta_gold.canasta_diaria) ORDER BY costo"""):
+        print(f"  {c['tienda']:<10}", f"S/ {c['costo']}  {c['cambio_pct']:+.2f} %" if c["completa"] else "incompleta")

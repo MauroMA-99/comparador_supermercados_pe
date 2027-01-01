@@ -1,0 +1,53 @@
+[
+ {
+  "productName": "Leche Evaporada Entera GLORIA Lata 390g Paquete 6un",
+  "CantidadBiPrecioMK": [
+   "2"
+  ],
+  "CantidadTriPrecioMK": [
+   "4"
+  ],
+  "items": [
+   {
+    "ean": "7751271034128",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 22.9,
+       "ListPrice": 22.9,
+       "IsAvailable": true,
+       "PromotionTeasers": [
+        {
+         "Name": "MAKRO-Bi-Precio|Vigente Oculto",
+         "GeneralValues": {},
+         "Conditions": {
+          "MinimumQuantity": 0,
+          "Parameters": [
+           {
+            "Name": "PaymentMethodId",
+            "Value": "4"
+           }
+          ]
+         },
+         "Effects": {
+          "Parameters": [
+           {
+            "Name": "PromotionalPriceTableItemsIds",
+            "Value": "11390023"
+           },
+           {
+            "Name": "PromotionalPriceTableItemsDiscount",
+            "Value": "0.620"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "productName": "Filete de Atún en Aceite Vegetal Florida 140g",
+  "items": [
+   {
+    "ean": "7751158011655",
+    "sellers": [
+     {
+      "sellerId": "1",
+      "commertialOffer": {
+       "Price": 5.9,
+       "ListPrice": 6.8,
+       "IsAvailable": true,
+       "PromotionTeasers": [
+        {
+         "Name": "[TCENCO] Ene27 - Abarrotes - Abarrotes Con 5% Dscto Con TC Wong del 01al31 Enero",
+         "GeneralValues": {},
+         "Conditions": {
+          "MinimumQuantity": 0,
+          "Parameters": [
+           {
+            "Name": "PaymentMethodId",
+            "Value": "3,1,4,2"
+           },
+           {
+            "Name": "RestrictionsBins",
+            "Value": "905051,905050,477357,489068,475796,449577,529206,550218,512533"
+           }
+          ]
+         },
+         "Effects": {
+          "Parameters": [
+           {
+            "Name": "PercentualDiscount",
+            "Value": "5"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
