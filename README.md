@@ -7,6 +7,8 @@
 - **Cómo se actualiza:** todos los días, cerca de las 7:23 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 - **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).
 
+**Ir a:** [Arroz](#arroz-extra-costeño-5-kg) · [Aceite](#aceite-primor-clásico-18-l) · [Fideos](#fideos-don-vittorio-spaghetti-950-g) · [Leche](#leche-evaporada-entera-gloria-390-g) · [Atún](#filete-de-atún-florida-en-aceite-vegetal-140-g) · [Avena](#avena-quaker-tradicional-900-g) · [Café](#café-nescafé-tradición-230-g) · [Mayonesa](#mayonesa-alacena-475-g) · [Milo](#milo-700-g) · [Papel higiénico](#papel-higiénico-suave-cuidado-completo-12-rollos)
+
 🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más
 
 <sub>En el celular, desliza cada cuadro hacia un lado para ver las cinco tiendas.</sub>
@@ -65,6 +67,56 @@
 | <img src="https://plazavea.vteximg.com.br/arquivos/ids/19913637/20319173.jpg" width="84" alt="Filete de atún Florida en aceite vegetal, 140 g"><br><b>12 latas</b> | 🟢 <b>60.00</b><br><sub>5.00 c/u ↓</sub> | 70.80<br><sub>5.90 c/u</sub> | 69.60<br><sub>5.80 c/u</sub> | 69.60<br><sub>5.80 c/u</sub> | 70.80<br><sub>5.90 c/u</sub> |
 
 <sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/filete-de-atun-florida-en-aceite-vegetal-lata-140g-paquete-6un/p) · [Plaza Vea](https://www.plazavea.com.pe/filete-de-atun-en-aceite-vegetal-florida-lata-140g/p) · [Metro](https://www.metro.pe/filete-de-at-n-en-aceite-vegetal-florida-140g-960487/p) ([pack de 4](https://www.metro.pe/fourpack-filete-de-at-n-en-aceite-florida-140g-1069315/p)) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g) · [Wong](https://www.wong.pe/filete-de-at-n-en-aceite-vegetal-florida-140g-960487/p) ([pack de 4](https://www.wong.pe/fourpack-filete-de-at-n-en-aceite-florida-140g-1069315/p))</sub>
+
+## Avena Quaker Tradicional, 900 g
+
+| Llevas | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34359769/20251263.jpg" width="84" alt="Avena Quaker Tradicional, 900 g"><br><b>1 bolsa</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34359769/20251263.jpg" width="84" alt="Avena Quaker Tradicional, 900 g"><br><b>2 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34359769/20251263.jpg" width="84" alt="Avena Quaker Tradicional, 900 g"><br><b>3 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+
+<sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/avena-quaker-tradicional-bolsa-900g/p) · [Plaza Vea](https://www.plazavea.com.pe/avena-quaker-tradicional-bolsa-900g/p) · [Metro](https://www.metro.pe/avena-tradicional-quaker-900g-509768/p) ([pack de 2](https://www.metro.pe/twopack-avena-quaker-tradicional-900g-1018074/p)) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/113709031/avena-quaker-tradicional-bolsa-900-g) · [Wong](https://www.wong.pe/avena-tradicional-quaker-900g-509768/p) ([pack de 2](https://www.wong.pe/twopack-avena-quaker-tradicional-900g-1018074/p))</sub>
+
+## Café Nescafé Tradición, 230 g
+
+| Llevas | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/32809638/20566642.jpg" width="84" alt="Café Nescafé Tradición, 230 g"><br><b>1 bolsa</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/32809638/20566642.jpg" width="84" alt="Café Nescafé Tradición, 230 g"><br><b>2 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/32809638/20566642.jpg" width="84" alt="Café Nescafé Tradición, 230 g"><br><b>3 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+
+<sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/cafe-instantaneo-liofilizado-nescafe-tradicion-doypack-230g/p) · [Plaza Vea](https://www.plazavea.com.pe/cafe-instantaneo-liofilizado-nescafe-tradicion-doypack-230g/p) · [Metro](https://www.metro.pe/cafe-instantaneo-nescafe-tradicion-230g-932660/p) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/145796785/cafe-instantaneo-nescafe-tradicion-zipper-doypack-230-g) · [Wong](https://www.wong.pe/cafe-instantaneo-nescafe-tradicion-230g-932660/p)</sub>
+
+## Mayonesa AlaCena, 475 g
+
+| Llevas | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/30426040/994931.jpg" width="84" alt="Mayonesa AlaCena, 475 g"><br><b>1 bolsa</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/30426040/994931.jpg" width="84" alt="Mayonesa AlaCena, 475 g"><br><b>2 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/30426040/994931.jpg" width="84" alt="Mayonesa AlaCena, 475 g"><br><b>3 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+
+<sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/mayonesa-alacena-doypack-475g/p) · [Plaza Vea](https://www.plazavea.com.pe/mayonesa-alacena-doypack-475g/p) · [Metro](https://www.metro.pe/inka-chips-sal-de-mar-135g-6un-cusque-a-trigo-355ml-mayonesa-alacena-475g-29153/p) ([pack de 2](https://www.metro.pe/twopack-mayonesa-alacena-475g-1011436/p)) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/113712628/mayonesa-alacena-doypack-475-g) · [Wong](https://www.wong.pe/inka-chips-sal-de-mar-135g-6un-cusque-a-trigo-355ml-mayonesa-alacena-475g-29153/p) ([pack de 2](https://www.wong.pe/twopack-mayonesa-alacena-475g-1011436/p))</sub>
+
+## Milo, 700 g
+
+| Llevas | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/37142150/20463216.jpg" width="84" alt="Milo, 700 g"><br><b>1 bolsa</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/37142150/20463216.jpg" width="84" alt="Milo, 700 g"><br><b>2 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/37142150/20463216.jpg" width="84" alt="Milo, 700 g"><br><b>3 bolsas</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+
+<sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/fortificante-granulado-milo-doypack-700g-20463216/p) · [Plaza Vea](https://www.plazavea.com.pe/fortificante-granulado-milo-doypack-700g-20463216/p) · [Metro](https://www.metro.pe/alimento-granulado-milo-activ-go-700g-1021549/p) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/133235838/alimento-granulado-milo-malta-cacao-doypack-700-g) · [Wong](https://www.wong.pe/alimento-granulado-milo-activ-go-700g-1021549/p)</sub>
+
+## Papel higiénico Suave Cuidado Completo, 12 rollos
+
+| Llevas | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34367282/20504103.jpg" width="84" alt="Papel higiénico Suave Cuidado Completo, 12 rollos"><br><b>1 paquete</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34367282/20504103.jpg" width="84" alt="Papel higiénico Suave Cuidado Completo, 12 rollos"><br><b>2 paquetes</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+| <img src="https://plazavea.vteximg.com.br/arquivos/ids/34367282/20504103.jpg" width="84" alt="Papel higiénico Suave Cuidado Completo, 12 rollos"><br><b>3 paquetes</b> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> | —<br><sub>sin dato hoy</sub> |
+
+<sub>Fuente: [Makro](https://www.makro.plazavea.com.pe/papel-higienico-suave-cuidado-completo-doble-hoja-50-metros-paquete-12un/p) · [Plaza Vea](https://www.plazavea.com.pe/papel-higienico-suave-cuidado-completo-doble-hoja-50-metros-paquete-12un/p) · [Metro](https://www.metro.pe/papel-higi-nico-suave-cuidado-completo-12un-1042511/p) · [Tottus](https://www.tottus.com.pe/tottus-pe/articulo/143587752/papel-higienico-cuidado-completo-suave-empaque-12-und) · [Wong](https://www.wong.pe/papel-higi-nico-suave-cuidado-completo-12un-1042511/p)</sub>
 
 ---
 

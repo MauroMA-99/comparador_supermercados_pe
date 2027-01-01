@@ -7,7 +7,7 @@ from decimal import Decimal as D
 import correr
 
 PAGINAS = len(correr.leer_csv(correr.RAIZ / "config/publicaciones.csv"))
-CUADROS = sum(len(c["cantidades_cuadro"].split()) for c in correr.leer_csv(correr.RAIZ / "config/canasta.csv")) * 5
+CUADROS = sum(len(c["cantidades_cuadro"].split()) for c in correr.leer_csv(correr.RAIZ / "config/productos.csv")) * 5
 
 
 def tiendas(respuestas, caidas=False):

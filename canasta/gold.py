@@ -21,14 +21,14 @@ def costo_minimo(ofertas, n):
 
 
 def cargar(motor, fecha, productos, tiendas):
-    """Rehace canasta_gold.costo_por_cantidad para una fecha. productos: {nombre: [cantidades]}."""
+    """Rehace canasta_gold.costo_por_cantidad para una fecha. productos: {nombre: datos de config/productos.csv}."""
     ofertas = defaultdict(list)
     for r in motor.consultar(f"""SELECT producto, tienda, cantidad, precio_total, tipo FROM canasta_silver.precios
                                  WHERE fecha = DATE '{fecha}' AND disponible"""):
         ofertas[(r["producto"], r["tienda"])].append((r["cantidad"], r["precio_total"], r["tipo"]))
     filas = []
-    for producto, cantidades in productos.items():
-        for n in cantidades:
+    for producto, datos in productos.items():
+        for n in datos["cantidades"]:
             costos = {t: costo_minimo(ofertas[(producto, t)], n) for t in tiendas}
             menor = min((c for c in costos.values() if c is not None), default=None)
             for tienda, costo in costos.items():

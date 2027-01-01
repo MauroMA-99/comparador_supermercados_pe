@@ -43,13 +43,14 @@ Esto respondió Makro, recortado a lo que se usa:
 Ahí están los tres datos que importan: el precio (17.00), desde cuántas unidades baja (3) y cuánto baja cada una (0.80).
 
 **Tabla:** `canasta_bronze.respuestas`, con una fila por publicación en cada carga.
+
 **Código:** [`canasta/bronze.py`](canasta/bronze.py)
 
 ## 🥈 Silver: precios limpios
 
 **Qué hace:**
 
-1. Comprueba que la página sea del producto correcto: el peso, las unidades por pack y, si la tienda lo publica, el código de barras.
+1. Comprueba que la página siga siendo del mismo producto: el peso, las unidades por pack y el código de barras, si la tienda lo publica.
 2. Saca el precio normal y, si hay, el precio por cantidad.
 3. Calcula a cuánto sale cada unidad.
 4. Lo que no pasa la revisión se aparta en `rechazados`, con el motivo.
@@ -67,6 +68,7 @@ fecha       tienda  producto               cantidad  tipo     precio_total  prec
 La primera es el precio de una botella. La segunda es el precio por cantidad: desde 3 botellas, cada una baja 0.80. Entonces 17.00 − 0.80 = 16.20, y 3 × 16.20 = 48.60.
 
 **Tablas:** `canasta_silver.precios` es **el historial**: suma los precios de cada día, por producto y por tienda. Además están `rechazados`, `publicaciones` y `canasta`.
+
 **Código:** [`canasta/silver.py`](canasta/silver.py)
 
 ## 🥇 Gold: listo para responder
@@ -113,6 +115,15 @@ gold    se recalcula en cada carga               tabla y vistas de canasta_gold
 ```
 
 El SQL ya se probó en Spark, el motor de Databricks. Al pasar las tablas solo cambia [`canasta/motor.py`](canasta/motor.py).
+
+## Para agregar un producto
+
+No hace falta tocar el código:
+
+1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, foto y las cantidades que saldrán en su cuadro.
+2. Una fila por cada página en [`config/publicaciones.csv`](config/publicaciones.csv): tienda, unidades por pack, peso, código de barras y dirección.
+
+Cada página lleva su propio código de barras, porque algunas tiendas usan otro para el mismo producto.
 
 ## Para correrlo
 

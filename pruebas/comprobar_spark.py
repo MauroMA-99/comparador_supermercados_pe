@@ -27,7 +27,7 @@ motor, _, _ = correr.correr(copia, sin_red=True)
 dia_2 = [{**f, "fecha": date(2027, 1, 2), "precio_total": round(f["precio_total"] * Decimal("1.05"), 2),
           "precio_unidad": round(f["precio_unidad"] * Decimal("1.05"), 4)} for f in motor.consultar("SELECT * FROM canasta_silver.precios")]
 motor.agregar("canasta_silver.precios", dia_2)
-productos = {c["producto"]: [int(n) for n in c["cantidades_cuadro"].split()] for c in correr.leer_csv(RAIZ / "config/canasta.csv")}
+productos = {p["producto"]: {"cantidades": [int(n) for n in p["cantidades_cuadro"].split()]} for p in correr.leer_csv(RAIZ / "config/productos.csv")}
 gold.cargar(motor, date(2027, 1, 2), productos, list(readme.TIENDAS))
 
 almacen = tempfile.mkdtemp()

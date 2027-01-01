@@ -1,4 +1,5 @@
 """Escribe el README.md con un cuadro por producto, a partir de gold."""
+import re
 from datetime import datetime
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -6,7 +7,6 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
 NB = "\u00a0"  # espacio que no se parte en dos líneas
 COMMONS = "https://upload.wikimedia.org/wikipedia/commons"
 VEA = "https://plazavea.vteximg.com.br/arquivos"
-TOTTUS = "https://media.tottus.com.pe/tottusPE/{}/width=240,height=240,quality=70,format=webp,fit=pad"
 
 TIENDAS = {  # tienda: (logo, ancho en pixeles, web). Este es el orden de las columnas.
     "Makro": (f"{VEA}/logo-makro-blue-inactive.svg", 84, "https://www.makro.plazavea.com.pe"),
@@ -19,20 +19,6 @@ COMO_SE_ACTUALIZA = (
     "todos los días, cerca de las 7:23 a. m., GitHub Actions abre la página de cada producto, guarda los precios en "
     "[`datos/precios`](datos/precios) y vuelve a escribir este README. "
     "[Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).")
-PRODUCTOS = {  # producto: título, singular, plural, foto suelta, foto del pack
-    "Arroz Extra Costeño": (
-        "Arroz Extra Costeño, 5 kg", "bolsa", "bolsas", f"{VEA}/ids/27552451/641425.jpg", None),
-    "Aceite Primor Clásico": (
-        "Aceite Primor Clásico, 1.8 L", "botella", "botellas", TOTTUS.format("42737351_01"), None),
-    "Fideos Don Vittorio spaghetti": (
-        "Fideos Don Vittorio spaghetti, 950 g", "bolsa", "bolsas", f"{VEA}/ids/35462678/20277768-1.jpg", None),
-    "Leche evaporada entera Gloria": (
-        "Leche evaporada entera Gloria, 390 g", "lata", "latas",
-        TOTTUS.format("43273633_1"), TOTTUS.format("43273634_1")),
-    "Filete de atún Florida en aceite vegetal": (
-        "Filete de atún Florida en aceite vegetal, 140 g", "lata", "latas",
-        f"{VEA}/ids/34361078/20283923.jpg", f"{VEA}/ids/19913637/20319173.jpg"),
-}
 
 
 def celda(fila, publicada, menor_venta):
@@ -59,6 +45,11 @@ def momento(carga_id, fecha):
     except ValueError:  # precios anotados a mano: no tienen hora
         return dia
     return f"{dia}, {t.hour % 12 or 12}:{t:%M}{NB}{'a' if t.hour < 12 else 'p'}.{NB}m. (hora de Perú)"
+
+
+def ancla(titulo):
+    """El enlace interno que GitHub le pone a un título: 'Milo, 700 g' -> '#milo-700-g'."""
+    return "#" + re.sub(r"[^\w\- ]", "", titulo.lower()).replace(" ", "-")
 
 
 def fuente(paginas):
@@ -99,19 +90,19 @@ def escribir(motor, ruta, productos):
             f"- **Cómo se actualiza:** {COMO_SE_ACTUALIZA}",
             "- **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).",
         ]),
+        "**Ir a:** " + " · ".join(f"[{p['corto']}]({ancla(p['titulo'])})" for p in productos.values()),
         "🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más",
         "<sub>En el celular, desliza cada cuadro hacia un lado para ver las cinco tiendas.</sub>",
     ]
     logos = " | ".join(f'<img src="{url}" width="{ancho}" alt="{t}">' for t, (url, ancho, _) in TIENDAS.items())
-    for producto, cantidades in productos.items():
-        titulo, singular, plural, foto, foto_pack = PRODUCTOS[producto]
-        filas = [f"## {titulo}", "", f"| Llevas | {logos} |", "|:--:|" + ":--:|" * len(TIENDAS)]
-        for n in cantidades:
-            imagen = foto_pack if foto_pack and n >= 6 else foto
-            nombre = singular if n == 1 else plural
+    for producto, p in productos.items():
+        filas = [f"## {p['titulo']}", "", f"| Llevas | {logos} |", "|:--:|" + ":--:|" * len(TIENDAS)]
+        for n in p["cantidades"]:
+            imagen = p["foto_pack"] if p["foto_pack"] and n >= 6 else p["foto"]
+            nombre = p["singular"] if n == 1 else p["plural"]
             celdas = [celda(costos[(producto, n, t)], t in paginas[producto], menores.get((producto, t)))
                       for t in TIENDAS]
-            filas.append(f'| <img src="{imagen}" width="84" alt="{titulo}"><br><b>{n}{NB}{nombre}</b> | '
+            filas.append(f'| <img src="{imagen}" width="84" alt="{p["titulo"]}"><br><b>{n}{NB}{nombre}</b> | '
                          + " | ".join(celdas) + " |")
         partes += ["\n".join(filas), fuente(paginas[producto])]
     partes += ["---", "<sub>Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad exacta, combinando "
