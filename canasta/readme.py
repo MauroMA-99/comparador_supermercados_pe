@@ -38,7 +38,7 @@ def celda(fila, publicada, menor_venta):
     if fila["costo_total"] is None:
         return f"—<br><sub>solo pack{NB}de{NB}{menor_venta[0]}</sub>"
     texto = f"{fila['costo_total']:.2f}"
-    texto = f"🟢 <b>{texto}</b>" if fila["es_mas_barato"] else texto
+    texto = f"🟢{NB}<b>{texto}</b>" if fila["es_mas_barato"] else texto
     if fila["cantidad"] == 1:
         return texto
     flecha = f"{NB}↓" if fila["costo_unidad"] < menor_venta[1] else ""
@@ -62,6 +62,8 @@ def escribir(motor, ruta, productos):
         "en cinco supermercados del Perú, según cuántas unidades lleves.",
         f"Precios web en soles del {fecha.day} de {MESES[fecha.month - 1]} de {fecha.year}, sin descuento de tarjeta.",
         "🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más",
+        "",
+        "<sub>En el celular, desliza cada cuadro hacia un lado para ver las cinco tiendas.</sub>",
     ]
     logos = " | ".join(f'<img src="{url}" width="{ancho}" alt="{t}">' for t, (url, ancho) in TIENDAS.items())
     for producto, cantidades in productos.items():
