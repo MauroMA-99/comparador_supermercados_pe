@@ -2,7 +2,7 @@
 
 **¿Dónde te sale más barato?** Cuánto pagas en total por el mismo producto en cinco supermercados del Perú, según cuántas unidades lleves.
 
-- **Última actualización:** 1 de enero de 2027.
+- **Última actualización:** 1 de enero de 2027, 6:36 p. m. (hora de Perú).
 - **Fuente:** las tiendas en línea de [Makro](https://www.makro.plazavea.com.pe), [Plaza Vea](https://www.plazavea.com.pe), [Metro](https://www.metro.pe), [Tottus](https://www.tottus.com.pe) y [Wong](https://www.wong.pe). Son los precios web en soles, sin descuento de tarjeta.
 - **Cómo se actualiza:** todos los días, cerca de las 7:23 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 - **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).
