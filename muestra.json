@@ -1,0 +1,2611 @@
+{
+ "arroz": {
+  "ruta": "113707306/arroz-extra-costeno-bolsa-5-kg",
+  "estado": 200,
+  "largo": 1212897,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "113707306",
+   "name": "Arroz Extra Costeño Bolsa 5 Kg",
+   "brandName": "COSTENO",
+   "brandId": "BR0001521",
+   "description": "Arroz Extra Costeño Bolsa 5 Kg",
+   "longDescription": "<p>El arroz extra de Costeño viene en una gran bolsa de 5 kg. Este producto es perfecto para que obtengas el graneado que tanto deseas. Este abarrote se conserva sin inconvenientes en lugares que no sean húmedos. Además, es perfecto para acompañar di... (522)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "arroz-extra-costeno-bolsa-5-kg",
+   "primaryVariantId": "113707307",
+   "defaultParentCategoryId": "CATG17591",
+   "merchantCategoryId": "J0101010203",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG17591",
+     "label": "Extra",
+     "link": "/lista/CATG17591/Extra",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16815",
+     "label": "Arroz",
+     "link": "/lista/CATG16815/Arroz",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16066",
+     "label": "Abarrotes",
+     "link": "/lista/CATG16066/Abarrotes",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 12,
+    "specifications": [
+     {
+      "id": "30T_tipo_de_arroz",
+      "name": "Tipo de Arroz",
+      "value": "Arroz Extra"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Arroz"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "COSTENO"
+     },
+     {
+      "id": "2926_presentacion",
+      "name": "Presentación",
+      "value": "Bolsa "
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "5 Kg"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Bolsa 5 Kg"
+     },
+     "... (9)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11070104",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "113707307",
+     "name": "Arroz Extra Costeño Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 22,
+     "badges": [],
+     "discountBadge": {
+      "label": "-10%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 40,
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.40"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.90"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "113707307",
+       "isActive": true,
+       "sellerSkuId": "10472604"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "30T_tipo_de_arroz",
+        "name": "Tipo de Arroz",
+        "value": "Arroz Extra"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Arroz"
+       },
+       {
+        "id": "2926_presentacion",
+        "name": "Presentación",
+        "value": "Bolsa "
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "5 Kg"
+       },
+       {
+        "id": "Octogonos_de_advertencia",
+        "name": "Octógonos de advertencia",
+        "value": "No aplica."
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "COSTENO"
+       },
+       "... (15)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Bolsa 5 Kg",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 12
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "taghs",
+      "abarroterosprom",
+      "abarrotepromo",
+      "promoabarrotes",
+      "chiquititottus",
+      "costenoyhuevos",
+      "... (10)"
+     ],
+     "medias": [
+      {
+       "id": "fc378d43-c875-46d8-96ab-83bc556bec7d",
+       "url": "https://media.falabella.com/tottusPE/10472604_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "e3deb8f4-1518-4e84-93d0-7dbe61bc4051",
+       "url": "https://media.falabella.com/tottusPE/10472604_2/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "c08b8b54-b37c-4eda-8dcb-324a702934ac",
+       "url": "https://media.falabella.com/tottusPE/10472604_3/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7755139246890"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 40,
+      "limits": {
+       "seller": 200,
+       "availability": 40
+      }
+     },
+     "minPrice": 22.4
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "Me gustó este producto Arroz Extra Costeño Bolsa 5 Kg. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Arroz%20Extra%20Coste%C3%B1o%20Bolsa%205%20Kg.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "Me gustó este producto Arroz Extra Costeño Bolsa 5 Kg. ¡Lo quiero!",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B3%20este%20product... (321)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Arroz%20Extra%20Coste%C3%B1o%20Bolsa%205%20Kg.%20%C2%A1Lo%20quiero!&body=https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "subject": "Me gustó este producto Arroz Extra Costeño Bolsa 5 Kg. ¡Lo quiero!"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "Me gustó este producto Arroz Extra Costeño Bolsa 5 Kg. ¡Lo quiero!",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Arroz%20Extra%20Coste%C3%B1o%20Bolsa%205%20Kg.%20%C2%A1Lo%20quiero! https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg/113707307",
+     "body": "Me gustó este producto Arroz Extra Costeño Bolsa 5 Kg. ¡Lo quiero!"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "113707307",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "113707307": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "aceite": {
+  "ruta": "119580635",
+  "estado": 200,
+  "largo": 1212727,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "119580635",
+   "name": "Aceite Vegetal Primor Clásico Botella 1.8 L",
+   "brandName": "PRIMOR",
+   "brandId": "BR0005312",
+   "description": "Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza tu pedi... (317)",
+   "longDescription": "Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza tu pedi... (317)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "aceite-vegetal-primor-clasico-botella-1-8-l",
+   "primaryVariantId": "119580636",
+   "defaultParentCategoryId": "CATG17601",
+   "merchantCategoryId": "J0101010104",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG17601",
+     "label": "Vegetal y Soya",
+     "link": "/lista/CATG17601/Vegetal-y-Soya",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16817",
+     "label": "Aceite",
+     "link": "/lista/CATG16817/Aceite",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16066",
+     "label": "Abarrotes",
+     "link": "/lista/CATG16066/Abarrotes",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 3,
+    "specifications": [
+     {
+      "id": "tipo_de_aceite",
+      "name": "Tipo de Aceite",
+      "value": "Aceite Vegetal"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Aceites"
+     },
+     {
+      "id": "2926_presentacion",
+      "name": "Presentación",
+      "value": "Botella"
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "1.8 L"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "PRIMOR"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Botella 1.8 L"
+     },
+     "... (8)"
+    ],
+    "topSpecifications": [],
+    "clase": "J01010101",
+    "GSCCategoryId": "G11020101",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "119580636",
+     "name": "Aceite Vegetal Primor Clásico Botella 1.8 L",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 17,
+     "badges": [],
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 111,
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "17.90"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "18.78"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "119580636",
+       "isActive": true,
+       "sellerSkuId": "42737351"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "tipo_de_aceite",
+        "name": "Tipo de Aceite",
+        "value": "Aceite Vegetal"
+       },
+       {
+        "id": "TIPO_PRODUCTO_Aceites",
+        "name": "Tipo de producto",
+        "value": "Aceites y Vinagres"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Aceites"
+       },
+       {
+        "id": "2926_presentacion",
+        "name": "Presentación",
+        "value": "Botella"
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "1.8 L"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "PRIMOR"
+       },
+       "... (14)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Botella 1.8 L",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 3
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "abarroterosprom",
+      "abarrotepromo",
+      "promoabarrotes",
+      "aceiteprimor",
+      "promoprimor"
+     ],
+     "medias": [
+      {
+       "id": "7c91f384-97d0-4e67-806b-7c30955849e1",
+       "url": "https://media.falabella.com/tottusPE/42737351_01/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "7b993c63-9247-40cf-a3a0-81b83a0f3ae1",
+       "url": "https://media.falabella.com/tottusPE/42737351_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7750243059381"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 111,
+      "limits": {
+       "seller": 200,
+       "availability": 111
+      }
+     },
+     "minPrice": 17.9
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "Me gustó este producto Aceite Vegetal Primor Clásico Botella 1.8 L. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Aceite%20Vegetal%20Primor%20Cl%C3%A1sico%20Botella%201.8%20L.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-bote... (269)"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "Me gustó este producto Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo... (353)",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B3%20e... (751)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Aceite%20Vegetal%20Primor%20Cl%C3%A1sico%20Botella%201.8%20L%20ya%20est%C3%A1%20disponible%20en%20Tottus%20Per%C3%BA.%20Compra%20online%20de%20manera%20f%C3%A1cil%20y%20accede%20a%20una%20amplia%20v... (650)",
+     "subject": "Me gustó este producto Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo... (353)"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "Me gustó este producto Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo... (353)",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Aceite%20Vegetal%20Primor%20Cl%C3%A1sico%20Botella%201.8%20L%20ya%20est%C3%A1%20disponible%20en%20Tottus%20Per%C3%BA.%20Compra%20online%20de%20manera%20f%C3%A1cil%20y%20accede%20a%20una%20ampli... (650)",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l/119580636",
+     "body": "Me gustó este producto Aceite Vegetal Primor Clásico Botella 1.8 L ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo... (353)"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "119580636",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "119580636": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "fideos": {
+  "ruta": "115807056",
+  "estado": 200,
+  "largo": 1209614,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "115807056",
+   "name": "Spaguetti Don Vittorio Paquete 950 g",
+   "brandName": "DON VITTORIO",
+   "brandId": "BR0001885",
+   "description": "Spaguetti Don Vittorio Paquete 950 g",
+   "longDescription": "Spaguetti Don Vittorio Paquete 950 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza tu pedido en T... (310)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "spaguetti-don-vittorio-paquete-950-g",
+   "primaryVariantId": "115807059",
+   "defaultParentCategoryId": "CATG17608",
+   "merchantCategoryId": "J0101010801",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG17608",
+     "label": "Pastas Largas",
+     "link": "/lista/CATG17608/Pastas-Largas",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16818",
+     "label": "Pasta",
+     "link": "/lista/CATG16818/Pasta",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16066",
+     "label": "Abarrotes",
+     "link": "/lista/CATG16066/Abarrotes",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 12,
+    "specifications": [
+     {
+      "id": "47T_tipo_de_pasta",
+      "name": "Tipo de pasta",
+      "value": "Pastas Trigo Largas"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Pastas"
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "Empaque 950 g"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "DON VITTORIO"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Paquete 950 g"
+     },
+     {
+      "id": "maxSaleUnit",
+      "name": "maxSaleUnit",
+      "value": "12"
+     },
+     "... (7)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11030505",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "115807059",
+     "name": "Spaguetti Don Vittorio Paquete 950 g",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 4,
+     "badges": [],
+     "discountBadge": {
+      "label": "-20%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 200,
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "115807059",
+       "isActive": true,
+       "sellerSkuId": "42722378"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "47T_tipo_de_pasta",
+        "name": "Tipo de pasta",
+        "value": "Pastas Trigo Largas"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Pastas"
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "Empaque 950 g"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "DON VITTORIO"
+       },
+       {
+        "id": "formato",
+        "name": "formato",
+        "value": "Paquete 950 g"
+       },
+       {
+        "id": "is_product_KVI",
+        "name": "is_product_KVI",
+        "value": "SKVI"
+       },
+       "... (11)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Paquete 950 g",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 12
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "pastas2x",
+      "stockeate",
+      "salsapasta",
+      "promoabarrotes",
+      "chiquititottus",
+      "donvittorio",
+      "... (7)"
+     ],
+     "medias": [
+      {
+       "id": "ee5adf71-5d82-4601-b6f2-743ba89b5adf",
+       "url": "https://media.falabella.com/tottusPE/42722378_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "c50d440a-68f3-4c69-a186-9c0410959806",
+       "url": "https://media.falabella.com/tottusPE/42722378_2/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "b8ff3cba-a498-4080-9f2c-d936dfcde7bd",
+       "url": "https://media.falabella.com/tottusPE/42722378_3/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "f25c1e23-33e4-4eec-851e-2365e80fea1d",
+       "url": "https://media.falabella.com/tottusPE/42722378_4/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "92ffa48a-6ee3-47b4-a568-8334383626a1",
+       "url": "https://media.falabella.com/tottusPE/42722378_5/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "b5b7d017-8135-4443-b92d-43eb9120a066",
+       "url": "https://media.falabella.com/tottusPE/42722378_6/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      "... (7)"
+     ],
+     "okayToShopBarcodes": [
+      "7750243072588"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 200,
+      "limits": {
+       "seller": 200,
+       "availability": 946
+      }
+     },
+     "minPrice": 4.8
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "Me gustó este producto Spaguetti Don Vittorio Paquete 950 g. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Spaguetti%20Don%20Vittorio%20Paquete%20950%20g.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "Me gustó este producto Spaguetti Don Vittorio Paquete 950 g. ¡Lo quiero!",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B3%20este%20p... (328)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Spaguetti%20Don%20Vittorio%20Paquete%20950%20g.%20%C2%A1Lo%20quiero!&body=https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "subject": "Me gustó este producto Spaguetti Don Vittorio Paquete 950 g. ¡Lo quiero!"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "Me gustó este producto Spaguetti Don Vittorio Paquete 950 g. ¡Lo quiero!",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Spaguetti%20Don%20Vittorio%20Paquete%20950%20g.%20%C2%A1Lo%20quiero! https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g/115807059",
+     "body": "Me gustó este producto Spaguetti Don Vittorio Paquete 950 g. ¡Lo quiero!"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "115807059",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "115807059": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "leche-1": {
+  "ruta": "129087939",
+  "estado": 200,
+  "largo": 1208677,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "129087939",
+   "name": "Leche Gloria Evaporada Entera 390 g",
+   "brandName": "GLORIA",
+   "brandId": "BR0002754",
+   "description": "Leche Gloria Evaporada Entera 390 g",
+   "longDescription": "HECHA CON LECHE FLUIDA DE LA MEJOR CALIDAD, TIENE UNA TEXTURA LIGERA Y UN DELICIOSO SABOR. APORTA NUTRIENTES PROPIOS DE LA LECHE COMO PROTEINAS DE ALTA CALIDAD, CALCIO Y FOSFORO, QUE PROMUEVEN EL CRECIMIENTO, CONSERVAN LA MASA MUSCULAR Y MANTIENEN HU... (311)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "leche-gloria-evaporada-entera-390-g",
+   "primaryVariantId": "129087940",
+   "defaultParentCategoryId": "CATG23582",
+   "merchantCategoryId": "J0101070405",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG23582",
+     "label": "Leches Evaporadas",
+     "link": "/lista/CATG23582/Leches-Evaporadas",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16782",
+     "label": "Leches",
+     "link": "/lista/CATG16782/Leches",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16065",
+     "label": "Desayunos",
+     "link": "/lista/CATG16065/Desayunos",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 12,
+    "specifications": [
+     {
+      "id": "2926_presentacion",
+      "name": "Presentación",
+      "value": "Lata "
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Leches/Cremas"
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "390 g"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "GLORIA"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Envase x 390 g"
+     },
+     {
+      "id": "Advertencias_almacenamiento",
+      "name": "Advertencias de Almacenamiento",
+      "value": "Refrigerar después de abrir"
+     },
+     "... (7)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11140401",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "129087940",
+     "name": "Leche Gloria Evaporada Entera 390 g",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 3,
+     "badges": [],
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 81,
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.99"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.20"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "129087940",
+       "isActive": true,
+       "sellerSkuId": "43273633"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Leches/Cremas"
+       },
+       {
+        "id": "2926_presentacion",
+        "name": "Presentación",
+        "value": "Lata "
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "390 g"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "GLORIA"
+       },
+       {
+        "id": "formato",
+        "name": "formato",
+        "value": "Envase x 390 g"
+       },
+       {
+        "id": "is_product_KVI",
+        "name": "is_product_KVI",
+        "value": "NKVI"
+       },
+       "... (12)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Envase x 390 g",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 12
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "leche"
+     ],
+     "medias": [
+      {
+       "id": "b0e7d5c7-e0da-4e96-a253-70f395271a9a",
+       "url": "https://media.falabella.com/tottusPE/43273633_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7751271034111"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 81,
+      "limits": {
+       "seller": 200,
+       "availability": 81
+      }
+     },
+     "minPrice": 3.99
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera 390 g. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20390%20g.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera 390 g. ¡Lo quiero!",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B3%20este%20pr... (326)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20390%20g.%20%C2%A1Lo%20quiero!&body=https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "subject": "Me gustó este producto Leche Gloria Evaporada Entera 390 g. ¡Lo quiero!"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera 390 g. ¡Lo quiero!",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20390%20g.%20%C2%A1Lo%20quiero! https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g/129087940",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera 390 g. ¡Lo quiero!"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "129087940",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "129087940": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "leche-6": {
+  "ruta": "129087930",
+  "estado": 200,
+  "largo": 1212551,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "129087930",
+   "name": "Leche Gloria Evaporada Entera Sixpack Lata 390 g",
+   "brandName": "GLORIA",
+   "brandId": "BR0002754",
+   "description": "Leche Gloria Evaporada Entera Sixpack Lata 390 g",
+   "longDescription": "<p>Hecha con leche fluida de la mejor calidad, tiene una textura ligera y un delicioso sabor. Aporta nutrientes propios de la leche, como proteínas de alta calidad, calcio y fósforo, que promueven el crecimiento, conservan la masa muscular y mantiene... (319)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "leche-gloria-evaporada-entera-sixpack-lata-390-g",
+   "primaryVariantId": "129087931",
+   "defaultParentCategoryId": "CATG23582",
+   "merchantCategoryId": "J0101070405",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG23582",
+     "label": "Leches Evaporadas",
+     "link": "/lista/CATG23582/Leches-Evaporadas",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16782",
+     "label": "Leches",
+     "link": "/lista/CATG16782/Leches",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16065",
+     "label": "Desayunos",
+     "link": "/lista/CATG16065/Desayunos",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 12,
+    "specifications": [
+     {
+      "id": "28T_Tipo_de_Leche",
+      "name": "Tipo de Leche",
+      "value": "Leche Evaporada"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Leches/Cremas"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "GLORIA"
+     },
+     {
+      "id": "2926_presentacion",
+      "name": "Presentación",
+      "value": "Lata "
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "390 g"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Sixpack Lata 390 g  "
+     },
+     "... (8)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11140401",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "129087931",
+     "name": "Leche Gloria Evaporada Entera Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 22,
+     "badges": [],
+     "discountBadge": {
+      "label": "-8%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 113,
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.60"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.60"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "129087931",
+       "isActive": true,
+       "sellerSkuId": "43273634"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "28T_Tipo_de_Leche",
+        "name": "Tipo de Leche",
+        "value": "Leche Evaporada"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Leches/Cremas"
+       },
+       {
+        "id": "2926_presentacion",
+        "name": "Presentación",
+        "value": "Lata "
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "390 g"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "GLORIA"
+       },
+       {
+        "id": "formato",
+        "name": "formato",
+        "value": "Sixpack Lata 390 g  "
+       },
+       "... (13)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Sixpack Lata 390 g  ",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 12
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "sixpackgloria",
+      "promolecheuht",
+      "taghs",
+      "lechegloriapro",
+      "lechepromocion",
+      "leche",
+      "... (7)"
+     ],
+     "medias": [
+      {
+       "id": "a877b64d-c74d-4ba8-9178-b46d9a5d8f10",
+       "url": "https://media.falabella.com/tottusPE/43273634_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "CloudFlare"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7751271034128"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 113,
+      "limits": {
+       "seller": 200,
+       "availability": 113
+      }
+     },
+     "minPrice": 22.6
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera Sixpack Lata 390 g. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20Sixpack%20Lata%20390%20g.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-si... (276)"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera Sixpack Lata 390 g. ¡Lo quiero!",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B... (356)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20Sixpack%20Lata%20390%20g.%20%C2%A1Lo%20quiero!&body=https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/1290... (255)",
+     "subject": "Me gustó este producto Leche Gloria Evaporada Entera Sixpack Lata 390 g. ¡Lo quiero!"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera Sixpack Lata 390 g. ¡Lo quiero!",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Leche%20Gloria%20Evaporada%20Entera%20Sixpack%20Lata%20390%20g.%20%C2%A1Lo%20quiero! https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/1290... (255)",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g/129087931",
+     "body": "Me gustó este producto Leche Gloria Evaporada Entera Sixpack Lata 390 g. ¡Lo quiero!"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "129087931",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "129087931": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "atun": {
+  "ruta": "116902429",
+  "estado": 200,
+  "largo": 1212936,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "116902429",
+   "name": "Filete de Atún Florida en Aceite Vegetal Lata 140 g",
+   "brandName": "FLORIDA",
+   "brandId": "BR0002485",
+   "description": "Filete de Atún Florida en Aceite Vegetal Lata 140 g",
+   "longDescription": "Filete de Atún Florida en Aceite Vegetal Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza... (325)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "filete-de-atun-florida-en-aceite-vegetal-lata-140-g",
+   "primaryVariantId": "116902430",
+   "defaultParentCategoryId": "CATG17660",
+   "merchantCategoryId": "J0101020403",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG17660",
+     "label": "Pescados",
+     "link": "/lista/CATG17660/Pescados",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16825",
+     "label": "Conservas",
+     "link": "/lista/CATG16825/Conservas",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16066",
+     "label": "Abarrotes",
+     "link": "/lista/CATG16066/Abarrotes",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 9,
+    "specifications": [
+     {
+      "id": "42T_tipo_de_conserva",
+      "name": "Tipo de conserva",
+      "value": "Conservas De Pescado"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Conservas De Pescado"
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "Lata 140 g"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "FLORIDA"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Lata 140 g"
+     },
+     {
+      "id": "Advertencias_almacenamiento",
+      "name": "Advertencias de Almacenamiento",
+      "value": "Mantener en lugar fresco, seco y libre de humedad"
+     },
+     "... (8)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11120402",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "116902430",
+     "name": "Filete de Atún Florida en Aceite Vegetal Lata 140 g",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 5,
+     "badges": [],
+     "discountBadge": {
+      "label": "-21%",
+      "styles": {
+       "backgroundColor": "#19CE4D",
+       "textColor": "#013F48"
+      }
+     },
+     "maxOnCartAmount": 200,
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "7.30"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "116902430",
+       "isActive": true,
+       "sellerSkuId": "42951131"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "42T_tipo_de_conserva",
+        "name": "Tipo de conserva",
+        "value": "Conservas De Pescado"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Conservas De Pescado"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "FLORIDA"
+       },
+       {
+        "id": "formato",
+        "name": "formato",
+        "value": "Lata 140 g"
+       },
+       {
+        "id": "is_product_KVI",
+        "name": "is_product_KVI",
+        "value": "SKVI"
+       },
+       {
+        "id": "Advertencias_almacenamiento",
+        "name": "Advertencias de Almacenamiento",
+        "value": "Mantener en lugar fresco, seco y libre de humedad"
+       },
+       "... (11)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Lata 140 g",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 9
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "promoabarrotes",
+      "taghs",
+      "promoconservas",
+      "ofertottus",
+      "conservasflorida",
+      "ofertottuselecc"
+     ],
+     "medias": [
+      {
+       "id": "7fe96e76-06f1-42ac-b45f-5332a528aa9c",
+       "url": "https://media.falabella.com/tottusPE/42951131_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "93061083-9c65-4d6e-80eb-7e61748bbb85",
+       "url": "https://media.falabella.com/tottusPE/42951131_2/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "b4ad8e28-dacf-48f7-bbc8-0457051e5bcc",
+       "url": "https://media.falabella.com/tottusPE/42951131_3/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7751158011969"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 200,
+      "limits": {
+       "seller": 200,
+       "availability": 1135
+      }
+     },
+     "minPrice": 5.8
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "Me gustó este producto Filete de Atún Florida en Aceite Vegetal Lata 140 g. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Filete%20de%20At%C3%BAn%20Florida%20en%20Aceite%20Vegetal%20Lata%20140%20g.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-flori... (291)"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "Me gustó este producto Filete de Atún Florida en Aceite Vegetal Lata 140 g. ¡Lo quiero!",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C... (371)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Filete%20de%20At%C3%BAn%20Florida%20en%20Aceite%20Vegetal%20Lata%20140%20g.%20%C2%A1Lo%20quiero!&body=https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-... (270)",
+     "subject": "Me gustó este producto Filete de Atún Florida en Aceite Vegetal Lata 140 g. ¡Lo quiero!"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "Me gustó este producto Filete de Atún Florida en Aceite Vegetal Lata 140 g. ¡Lo quiero!",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Filete%20de%20At%C3%BAn%20Florida%20en%20Aceite%20Vegetal%20Lata%20140%20g.%20%C2%A1Lo%20quiero! https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-... (270)",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g/116902430",
+     "body": "Me gustó este producto Filete de Atún Florida en Aceite Vegetal Lata 140 g. ¡Lo quiero!"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "116902430",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "116902430": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ },
+ "promo-2x": {
+  "ruta": "115878270",
+  "estado": 200,
+  "largo": 1214985,
+  "claves": {
+   "appCtx": "dict",
+   "ssrAuthState": "NoneType",
+   "productData": "dict",
+   "siteId": "str",
+   "openGraphData": "dict",
+   "storeQueryParam": "str",
+   "initialRecoData": "list",
+   "ratingAndReviewsSeo": "NoneType",
+   "layoutData": "NoneType",
+   "apiUrl": "str",
+   "isRatingAndReviewsSeoSchemasEnabled": "bool"
+  },
+  "producto": {
+   "id": "115878270",
+   "name": "Trozos de Atún en Aceite Primor Lata 140 g",
+   "brandName": "PRIMOR",
+   "brandId": "BR0005312",
+   "description": "Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza tu pedid... (316)",
+   "longDescription": "Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo lugar. Realiza tu pedid... (316)",
+   "flixMediaUrl": "",
+   "productType": "REGULAR",
+   "slug": "trozos-de-atun-en-aceite-primor-lata-140-g",
+   "primaryVariantId": "115878271",
+   "defaultParentCategoryId": "CATG17660",
+   "merchantCategoryId": "J0101020403",
+   "helplineNumber": "",
+   "helplineNumbers": [
+    "",
+    ""
+   ],
+   "isPublished": true,
+   "showShippingModal": false,
+   "breadCrumb": [
+    {
+     "id": "CATG17660",
+     "label": "Pescados",
+     "link": "/lista/CATG17660/Pescados",
+     "isCurrent": false,
+     "isRoot": true
+    },
+    {
+     "id": "CATG16825",
+     "label": "Conservas",
+     "link": "/lista/CATG16825/Conservas",
+     "isCurrent": false,
+     "isRoot": false
+    },
+    {
+     "id": "CATG16066",
+     "label": "Abarrotes",
+     "link": "/lista/CATG16066/Abarrotes",
+     "isCurrent": false,
+     "isRoot": false
+    }
+   ],
+   "attributes": {
+    "isPrimeAvailable": false,
+    "sizeChart": {},
+    "maxSaleUnit": 12,
+    "specifications": [
+     {
+      "id": "42T_tipo_de_conserva",
+      "name": "Tipo de conserva",
+      "value": "Conservas De Pescado"
+     },
+     {
+      "id": "48T_tipo_de_producto",
+      "name": "Tipo de Producto",
+      "value": "Conservas De Pescado"
+     },
+     {
+      "id": "2926_presentacion",
+      "name": "Presentación",
+      "value": "Lata"
+     },
+     {
+      "id": "Contenido",
+      "name": "Contenido",
+      "value": "140 g"
+     },
+     {
+      "id": "marca",
+      "name": "marca",
+      "value": "PRIMOR"
+     },
+     {
+      "id": "formato",
+      "name": "formato",
+      "value": "Lata 140 g"
+     },
+     "... (9)"
+    ],
+    "topSpecifications": [],
+    "GSCCategoryId": "G11120402",
+    "sizeSelectionLabel": "Elige una opción:"
+   },
+   "isAIExperiment": false,
+   "followerFreeShippingDescription": "",
+   "variants": [
+    {
+     "id": "115878271",
+     "name": "Trozos de Atún en Aceite Primor Lata 140 g",
+     "productType": "REGULAR",
+     "sortOrder": 0,
+     "media": {},
+     "cmrPoints": 6,
+     "badges": [],
+     "maxOnCartAmount": 104,
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "Agregar 2x S/10.4",
+       "styles": {
+        "backgroundColor": "#FFEB3A",
+        "textColor": "#3C3C44"
+       },
+       "promotionData": {
+        "totalQuantityToBuy": "2",
+        "variants": [
+         "115878271",
+         "115473749"
+        ]
+       }
+      }
+     ],
+     "meatStickers": [],
+     "followerStickers": [],
+     "isHDAvailable": false,
+     "isOnlineSellable": true,
+     "isHDVisible": true,
+     "isCCVisible": true,
+     "isOnlineSellableVisible": false,
+     "isPurchaseable": true,
+     "isFreeShippingApplicable": false,
+     "isFollowerFreeShippingApplicable": false,
+     "availability": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "6.50"
+       ]
+      }
+     ],
+     "offerings": [
+      {
+       "sellerId": "TOTTUS_PERU",
+       "sellerName": "TOTTUS",
+       "offeringId": "115878271",
+       "isActive": true,
+       "sellerSkuId": "42912206"
+      }
+     ],
+     "attributes": {
+      "specifications": [
+       {
+        "id": "42T_tipo_de_conserva",
+        "name": "Tipo de conserva",
+        "value": "Conservas De Pescado"
+       },
+       {
+        "id": "48T_tipo_de_producto",
+        "name": "Tipo de Producto",
+        "value": "Conservas De Pescado"
+       },
+       {
+        "id": "2926_presentacion",
+        "name": "Presentación",
+        "value": "Lata"
+       },
+       {
+        "id": "Contenido",
+        "name": "Contenido",
+        "value": "140 g"
+       },
+       {
+        "id": "marca",
+        "name": "marca",
+        "value": "PRIMOR"
+       },
+       {
+        "id": "formato",
+        "name": "formato",
+        "value": "Lata 140 g"
+       },
+       "... (13)"
+      ],
+      "topSpecifications": [],
+      "measurement": {
+       "formato": "Lata 140 g",
+       "unidad-de-medida": "UN",
+       "maximo-de-compra": 12
+      },
+      "sizeChart": {}
+     },
+     "skuCollectionIds": [
+      "promoconservas",
+      "promoabarrotes",
+      "cuarto1sol"
+     ],
+     "medias": [
+      {
+       "id": "8f72c682-aa3c-487e-a515-6c53e3c9b887",
+       "url": "https://media.falabella.com/tottusPE/42912206_01/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      },
+      {
+       "id": "23d68e53-dfd2-41c3-b71a-a1cb56b49b23",
+       "url": "https://media.falabella.com/tottusPE/42912206_1/public",
+       "mediaType": "image",
+       "keywords": [
+        "imagor"
+       ]
+      }
+     ],
+     "okayToShopBarcodes": [
+      "7750243072304"
+     ],
+     "availabilityLabels": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "qtyLimits": {
+      "value": 104,
+      "limits": {
+       "seller": 200,
+       "availability": 104
+      }
+     },
+     "minPrice": 6.5
+    }
+   ],
+   "layoutType": "HARDLINE",
+   "maxOnCartAmount": 200,
+   "guideSymbol": false,
+   "isBigTicket": false,
+   "cmrBannerActive": true,
+   "darSectionActive": false,
+   "additionalPDPLabels": {
+    "addToCart": {},
+    "warranty": {}
+   },
+   "stockCategoryConfig": "EXACT_UNITS",
+   "stockCategoryLimit": 10,
+   "mediaList": [],
+   "variantSwatchType": "IMAGE",
+   "descriptionAccordionState": true,
+   "specificationAccordionState": false,
+   "policiesAccordionState": false,
+   "medias": [
+    {
+     "id": "default_no_image",
+     "url": "https://media.falabella.com/Tottus/defaultImage/public",
+     "mediaType": "image",
+     "keywords": [
+      "CloudFlare"
+     ]
+    }
+   ],
+   "shareIcons": [
+    {
+     "name": "FACEBOOK",
+     "icon": "facebook",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "",
+     "shareUrl": "https://www.facebook.com/sharer.php?u=https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271"
+    },
+    {
+     "name": "Twitter",
+     "icon": "twitter",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "Me gustó este producto Trozos de Atún en Aceite Primor Lata 140 g. Encuéntralo en",
+     "shareUrl": "https://www.twitter.com/share?text=Me%20gust%C3%B3%20este%20producto%20Trozos%20de%20At%C3%BAn%20en%20Aceite%20Primor%20Lata%20140%20g.%20Encu%C3%A9ntralo%20en&url=https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor... (271)"
+    },
+    {
+     "name": "Pinterest",
+     "icon": "pinterest",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "Me gustó este producto Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo ... (352)",
+     "shareUrl": "https://www.pinterest.com/pin/create/button/?url=https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271&media=https://media.falabella.com/Tottus/defaultImage/public&description=Me%20gust%C3%B3%20es... (753)"
+    },
+    {
+     "name": "Email",
+     "icon": "email",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "shareUrl": "mailto:?subject=Me%20gust%C3%B3%20este%20producto%20Trozos%20de%20At%C3%BAn%20en%20Aceite%20Primor%20Lata%20140%20g%20ya%20est%C3%A1%20disponible%20en%20Tottus%20Per%C3%BA.%20Compra%20online%20de%20manera%20f%C3%A1cil%20y%20accede%20a%20una%20amplia%... (652)",
+     "subject": "Me gustó este producto Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo ... (352)"
+    },
+    {
+     "name": "Whatsapp",
+     "icon": "whatsapp",
+     "mobileOnly": true,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "Me gustó este producto Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo ... (352)",
+     "shareUrl": "whatsapp://send?text=Me%20gust%C3%B3%20este%20producto%20Trozos%20de%20At%C3%BAn%20en%20Aceite%20Primor%20Lata%20140%20g%20ya%20est%C3%A1%20disponible%20en%20Tottus%20Per%C3%BA.%20Compra%20online%20de%20manera%20f%C3%A1cil%20y%20accede%20a%20una%20am... (652)",
+     "appStoreURL": {
+      "appStore": "itms-apps://itunes.apple.com/{regionCode}/app/id310633997",
+      "playStore": "market://details?id=com.whatsapp&hl=es_pe"
+     }
+    },
+    {
+     "name": "Default",
+     "icon": "default",
+     "mobileOnly": false,
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g/115878271",
+     "body": "Me gustó este producto Trozos de Atún en Aceite Primor Lata 140 g ya está disponible en Tottus Perú. Compra online de manera fácil y accede a una amplia variedad de productos pensados para tu día a día. Calidad, confianza y buenos precios en un solo ... (352)"
+    }
+   ],
+   "internationalShipping": {
+    "applicable": false,
+    "internationalDeliveryText": "",
+    "url": ""
+   },
+   "plusSizes": [],
+   "returnPolicy": {
+    "headerLabel": "Satisfacción garantizada",
+    "infoLabel": "Para cambios o devoluciones.",
+    "linkLabel": "Conoce nuestra Satisfacción garantizada",
+    "linkURL": "https://www.tottus.com.pe/tottus-pe/content/terminos-y-condiciones",
+    "mobileTitle": "Politica de cambios y devoluciones"
+   },
+   "currentVariant": "115878271",
+   "linkedProducts": {},
+   "productSites": [
+    "FAZIL_MKP",
+    "SO_B2B"
+   ],
+   "sellerInfo": {
+    "sellerId": "TOTTUS_PERU",
+    "sellerName": "TOTTUS"
+   },
+   "brandStoreInfo": {},
+   "calculatorConfig": {},
+   "installmentsWithoutInterest": [],
+   "stockUnits": {
+    "115878271": 0
+   },
+   "promoVersion": "v1",
+   "isOutOfStock": false,
+   "disableQuantitySelection": false,
+   "showShopTheProjectModal": false
+  }
+ }
+}
