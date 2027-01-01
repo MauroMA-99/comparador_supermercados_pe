@@ -17,11 +17,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      - run: python -m pytest -q pruebas
+      - shell: bash
+        run: python correr.py | tee salida.txt
       - run: python muestra.py
       - name: Guardar el resultado en la rama
         run: |
           git config user.name "$(git log -1 --format=%an)"
           git config user.email "$(git log -1 --format=%ae)"
-          git add muestra.json
+          git add datos/precios README.md salida.txt muestra.json
           git commit -q -m "Resultado de la primera corrida de prueba"
           git push

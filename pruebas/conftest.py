@@ -11,7 +11,7 @@ sys.path.insert(0, str(RAIZ))
 
 @pytest.fixture
 def respuesta():
-    return lambda nombre: (RAIZ / f"pruebas/respuestas/{nombre}.json").read_text(encoding="utf-8")
+    return lambda nombre: next((RAIZ / "pruebas/respuestas").glob(f"{nombre}.*")).read_text(encoding="utf-8")
 
 
 @pytest.fixture
@@ -23,7 +23,8 @@ def pub():
 
 @pytest.fixture
 def copia(tmp_path):
-    """Una copia del proyecto, para que las pruebas nunca toquen el historial real."""
-    for carpeta in ("config", "sql", "datos/precios"):
+    """Una copia del proyecto con un solo día de precios fijo: las pruebas no dependen del historial real ni lo tocan."""
+    for carpeta in ("config", "sql"):
         shutil.copytree(RAIZ / carpeta, tmp_path / carpeta)
+    shutil.copytree(RAIZ / "pruebas/datos", tmp_path / "datos/precios")
     return tmp_path

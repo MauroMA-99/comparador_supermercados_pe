@@ -15,10 +15,13 @@ def dinero(valor):
     return Decimal(str(valor)).quantize(Decimal("0.01"), ROUND_HALF_UP)
 
 
+def sin_tildes(texto):
+    return "".join(c for c in unicodedata.normalize("NFD", texto.lower()) if not unicodedata.combining(c))
+
+
 def compacto(texto):
     """Minúsculas, sin tildes ni espacios: 'Bolsa 5 Kg' -> 'bolsa5kg'."""
-    sin_tildes = unicodedata.normalize("NFD", texto.lower())
-    return "".join(c for c in sin_tildes if not unicodedata.combining(c) and not c.isspace())
+    return "".join(sin_tildes(texto).split())
 
 
 def unidades_en_nombre(nombre):
@@ -26,7 +29,8 @@ def unidades_en_nombre(nombre):
     for palabra, n in PALABRAS_PACK.items():
         if palabra in texto:
             return n
-    pack = re.search(r"(?:paquete|pack)x?(\d+)", texto)
+    # "Paquete 6un" son 6 unidades; "Paquete 950 g" es una sola.
+    pack = re.search(r"(?:paquete|pack)\s*x?\s*(\d+)(?!\d|\.\d|\s*(?:kg|g|ml|l)\b)", sin_tildes(nombre))
     return int(pack.group(1)) if pack else 1
 
 
@@ -87,7 +91,35 @@ def leer_vtex(texto, pub):
 
 
 def leer_tottus(texto, pub):
-    raise Rechazo("lector de Tottus pendiente: falta ver una página real")
+    """Tottus entrega la página completa. Los datos del producto vienen adentro, en un bloque JSON."""
+    bloque = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', texto, re.S)
+    producto = json.loads(bloque.group(1))["props"]["pageProps"].get("productData") if bloque else None
+    if not producto:
+        raise Rechazo("la tienda no muestra el producto")
+    variante = next(v for v in producto["variants"] if v["id"] == producto["primaryVariantId"])
+    codigos = variante.get("okayToShopBarcodes") or [None]
+    validar(producto["name"], pub["codigo_barras"] if pub["codigo_barras"] in codigos else codigos[0], pub)
+    if producto["sellerInfo"]["sellerId"] != "TOTTUS_PERU":
+        raise Rechazo("no lo vende la propia tienda")
+    vigentes, tachados = {}, []
+    for p in variante["prices"]:
+        valor = dinero(p["price"][0].replace(",", ""))
+        if p["crossed"]:
+            tachados.append(valor)
+        else:
+            vigentes[p["type"]] = valor
+    tarjeta = vigentes.pop("cmrPrice", None)  # solo pagando con la tarjeta del grupo
+    if not vigentes:
+        raise Rechazo("sin stock: la tienda no da precio")
+    precio = min(vigentes.values())
+    escalones = []
+    for etiqueta in variante.get("multipurposeBadges") or []:
+        lleva = re.search(r"(\d+)x S/ ?(\d+(?:\.\d+)?)", etiqueta.get("label", ""))  # "Agregar 2x S/10.4": 2 por 10.40
+        if lleva:
+            packs = int(lleva.group(1))
+            escalones.append((packs, Decimal(lleva.group(2)) / packs))
+    return {"precio": precio, "regular": max(tachados, default=precio), "tarjeta": tarjeta,
+            "disponible": variante["isPurchaseable"] and variante["isOnlineSellable"], "escalones": escalones}
 
 
 def filas_de_precio(lectura, pub, fecha, carga_id):

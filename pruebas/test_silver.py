@@ -3,12 +3,12 @@ from decimal import Decimal as D
 
 import pytest
 
-from canasta.silver import Rechazo, compacto, filas_de_precio, leer_vtex, unidades_en_nombre
+from canasta.silver import Rechazo, compacto, filas_de_precio, leer_tottus, leer_vtex, unidades_en_nombre
 
 
-def filas(texto, pub):
+def filas(texto, pub, leer=leer_vtex):
     return [(f["cantidad"], f["tipo"], f["precio_total"], f["precio_unidad"], f["precio_tarjeta"])
-            for f in filas_de_precio(leer_vtex(texto, pub), pub, "2027-01-01", "c1")]
+            for f in filas_de_precio(leer(texto, pub), pub, "2027-01-01", "c1")]
 
 
 def cambiar(texto, **oferta):
@@ -59,7 +59,32 @@ def test_rechaza_precio_en_cero(respuesta, pub):
         leer_vtex(cambiar(respuesta("metro_fideos_1"), Price=0), pub("metro-fideos-1"))
 
 
+def test_tottus_lee_el_precio_vigente(respuesta, pub):
+    texto, arroz = respuesta("tottus_arroz_1"), pub("tottus-arroz-1")
+    assert filas(texto, arroz, leer_tottus) == [(1, "unidad", D("22.40"), D("22.4000"), None)]
+    assert leer_tottus(texto, arroz)["regular"] == D("24.90")  # el precio tachado
+    assert filas(respuesta("tottus_fideos_1"), pub("tottus-fideos-1"), leer_tottus)[0][:3] == (1, "unidad", D("4.80"))
+    assert filas(respuesta("tottus_leche_6"), pub("tottus-leche-6"), leer_tottus) == [(6, "pack", D("22.60"), D("3.7667"), None)]
+
+
+def test_tottus_lleva_dos(respuesta, pub):
+    trozos = {**pub("tottus-atun-1"), "codigo_barras": "7750243072304"}
+    assert filas(respuesta("tottus_trozos_promo"), trozos, leer_tottus) == [
+        (1, "unidad", D("6.50"), D("6.5000"), None), (2, "escalon", D("10.40"), D("5.2000"), None)]
+
+
+@pytest.mark.parametrize("texto, id_pub, motivo", [
+    ("<html></html>", "tottus-arroz-1", "no muestra el producto"),
+    ("tottus_trozos_promo", "tottus-atun-1", "código de barras distinto"),
+    ("tottus_leche_6", "tottus-leche-1", "pack distinto"),
+])
+def test_tottus_rechaza_lo_que_no_es_el_producto(respuesta, pub, texto, id_pub, motivo):
+    with pytest.raises(Rechazo, match=motivo):
+        leer_tottus(texto if texto.startswith("<") else respuesta(texto), pub(id_pub))
+
+
 def test_unidades_y_peso():
-    nombres = {"Paquete 6un": 6, "Sixpack Leche 390g": 6, "Fourpack Atún": 4, "Atún Pack 3 Und": 3, "Leche 390g": 1}
+    nombres = {"Paquete 6un": 6, "Sixpack Leche 390g": 6, "Fourpack Atún": 4, "Atún Pack 3 Und": 3, "Pack 6 Latas": 6,
+               "Leche 390g": 1, "Spaguetti Paquete 950 g": 1, "Aceite Pack 1.8 L": 1}
     assert {n: unidades_en_nombre(n) for n in nombres} == nombres
     assert compacto("Bolsa 5 Kg Costeño") == "bolsa5kgcosteno"

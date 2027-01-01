@@ -33,21 +33,18 @@ def descargar(url, intentos=3):
 
 def cargar(motor, publicaciones, carga_id, descargar=descargar, pausa=PAUSA):
     """Lee cada página una vez y agrega a bronze una fila por publicación."""
-    leidas, fallas, filas = {}, Counter(), []
+    fallas, filas = Counter(), []
     for p in publicaciones:
-        url, tienda = p["url"], p["tienda"]
-        if url not in leidas:  # Tottus muestra la lata y el pack en la misma página
-            if fallas[tienda] >= FALLAS_MAXIMAS:
-                estado, texto = 0, "omitida: la tienda no está respondiendo"
-            else:
-                if leidas:
-                    time.sleep(pausa)
-                estado, texto = descargar(url)
-            fallas[tienda] = 0 if estado in (200, 206) else fallas[tienda] + 1
-            leidas[url] = (estado, texto, datetime.now(LIMA).replace(tzinfo=None, microsecond=0))
-        estado, texto, momento = leidas[url]
-        filas.append({"carga_id": carga_id, "capturado_en": momento, "tienda": tienda,
-                      "publicacion_id": p["publicacion_id"], "url": url,
+        tienda = p["tienda"]
+        if fallas[tienda] >= FALLAS_MAXIMAS:
+            estado, texto = 0, "omitida: la tienda no está respondiendo"
+        else:
+            if filas:
+                time.sleep(pausa)
+            estado, texto = descargar(p["url"])
+        fallas[tienda] = 0 if estado in (200, 206) else fallas[tienda] + 1
+        filas.append({"carga_id": carga_id, "capturado_en": datetime.now(LIMA).replace(tzinfo=None, microsecond=0),
+                      "tienda": tienda, "publicacion_id": p["publicacion_id"], "url": p["url"],
                       "estado_http": estado, "respuesta": texto})
     motor.agregar("canasta_bronze.respuestas", filas)
     return filas
