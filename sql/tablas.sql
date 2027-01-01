@@ -9,16 +9,17 @@ CREATE TABLE IF NOT EXISTS canasta_bronze.respuestas (
 );
 
 -- Silver: qué página es qué producto (config/publicaciones.csv).
+-- url es lo que lee el programa; pagina, lo que ve una persona.
 CREATE TABLE IF NOT EXISTS canasta_silver.publicaciones (
   publicacion_id STRING, tienda STRING, producto STRING, unidades_por_pack INT,
-  contenido STRING, codigo_barras STRING, url STRING
+  contenido STRING, codigo_barras STRING, url STRING, pagina STRING
 );
 
 -- Silver: el historial de precios. Clave: fecha + publicacion_id + cantidad.
 CREATE TABLE IF NOT EXISTS canasta_silver.precios (
-  fecha DATE, carga_id STRING, publicacion_id STRING, tienda STRING, producto STRING,
-  cantidad INT, tipo STRING, precio_total DECIMAL(10,2), precio_unidad DECIMAL(10,4),
-  precio_regular DECIMAL(10,2), precio_tarjeta DECIMAL(10,2), disponible BOOLEAN
+  fecha DATE, tienda STRING, producto STRING, cantidad INT, tipo STRING,
+  precio_total DECIMAL(10,2), precio_unidad DECIMAL(10,4), precio_regular DECIMAL(10,2),
+  precio_tarjeta DECIMAL(10,2), disponible BOOLEAN, publicacion_id STRING, carga_id STRING
 );
 
 CREATE TABLE IF NOT EXISTS canasta_silver.rechazados (

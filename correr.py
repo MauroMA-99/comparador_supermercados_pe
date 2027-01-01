@@ -89,6 +89,8 @@ if __name__ == "__main__":
         print(f"{len({p['publicacion_id'] for p in precios})} páginas con precio, {len(rechazados)} con problema")
         for r in rechazados:
             print(f"  {r['publicacion_id']}: {r['motivo']}")
+        if not precios:
+            sys.exit("Ninguna página dio precio. El historial queda como estaba.")
     dias = motor.consultar("SELECT COUNT(DISTINCT fecha) AS dias, COUNT(*) AS filas FROM canasta_silver.precios")[0]
     print(f"historial: {dias['filas']} precios en {dias['dias']} día(s)")
     for c in motor.consultar("""SELECT * FROM canasta_gold.canasta_diaria

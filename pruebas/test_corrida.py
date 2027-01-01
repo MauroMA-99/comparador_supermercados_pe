@@ -6,6 +6,9 @@ from decimal import Decimal as D
 
 import correr
 
+PAGINAS = len(correr.leer_csv(correr.RAIZ / "config/publicaciones.csv"))
+CUADROS = sum(len(c["cantidades_cuadro"].split()) for c in correr.leer_csv(correr.RAIZ / "config/canasta.csv")) * 5
+
 
 def tiendas(respuestas, caidas=False):
     """Simula la web: en las páginas no indicadas el producto no aparece, o la tienda está caída."""
@@ -30,7 +33,7 @@ def corre(copia, dia, respuestas):
 
 def test_dia_1_sin_red(copia):
     motor, _, _ = correr.correr(copia, sin_red=True)
-    assert motor.consultar("SELECT COUNT(*) n FROM canasta_gold.costo_por_cantidad")[0]["n"] == 100
+    assert motor.consultar("SELECT COUNT(*) n FROM canasta_gold.costo_por_cantidad")[0]["n"] == CUADROS
     canasta = {c["tienda"]: c["costo"] for c in motor.consultar("SELECT * FROM canasta_gold.canasta_diaria")}
     assert canasta == {"Makro": D("107.20"), "Tottus": D("107.30"), "Plaza Vea": D("108.80"), "Metro": D("111.30"), "Wong": None}
     packs = motor.consultar("SELECT * FROM canasta_gold.packs ORDER BY ahorro")
@@ -40,7 +43,7 @@ def test_dia_1_sin_red(copia):
 def test_historial_mide_el_cambio_entre_dias(copia, respuesta, pub):
     url = pub("metro-fideos-1")["url"]
     motor, precios, rechazados = corre(copia, 2, {url: fideos(respuesta, 5.72)})
-    assert len(precios) == 1 and len(rechazados) == 32
+    assert len(precios) == 1 and len(rechazados) == PAGINAS - 1
     filas = motor.consultar("""SELECT fecha, precio_total, cambio_pct FROM canasta_gold.historial_precios
                                WHERE tienda = 'Metro' AND producto LIKE 'Fideos%' AND cantidad = 1 ORDER BY fecha""")
     assert [(f["fecha"], f["precio_total"]) for f in filas] == [(date(2027, 1, 1), D("5.20")), (date(2027, 1, 2), D("5.72"))]
@@ -68,7 +71,7 @@ def test_si_un_precio_por_cantidad_desaparece_no_queda_el_anterior(copia, respue
 def test_tienda_caida_no_borra_ni_insiste(copia):
     web = tiendas({}, caidas=True)
     motor, precios, rechazados = correr.correr(copia, ahora=datetime(2027, 1, 2, 8), descargar=web, pausa=0)
-    assert precios == [] and len(rechazados) == 33
+    assert precios == [] and len(rechazados) == PAGINAS
     assert len(web.visitas) == 10  # dos intentos por tienda y se detiene
     assert not (copia / "datos/precios/2027-01-02.csv").exists()
     assert motor.consultar("SELECT COUNT(*) n FROM canasta_silver.precios")[0]["n"] == 37

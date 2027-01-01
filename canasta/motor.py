@@ -11,6 +11,13 @@ Equivalencias en un notebook de Databricks:
 import duckdb
 
 
+def sentencias(ruta):
+    """Separa un .sql en sentencias. Quita antes los comentarios, que pueden llevar punto y coma."""
+    with open(ruta, encoding="utf-8") as f:
+        sql = "".join(linea for linea in f if not linea.lstrip().startswith("--"))
+    return [s for s in sql.split(";") if s.strip()]
+
+
 class Motor:
     def __init__(self, ruta=":memory:"):
         self.con = duckdb.connect(ruta)
@@ -26,10 +33,8 @@ class Motor:
 
     def guion(self, ruta):
         """Ejecuta un archivo .sql con varias sentencias separadas por punto y coma."""
-        with open(ruta, encoding="utf-8") as f:
-            for sentencia in f.read().split(";"):
-                if sentencia.strip():
-                    self.ejecutar(sentencia)
+        for sentencia in sentencias(ruta):
+            self.ejecutar(sentencia)
 
     def agregar(self, tabla, filas):
         """Agrega filas (diccionarios) a una tabla que ya existe."""

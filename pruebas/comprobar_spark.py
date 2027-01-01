@@ -16,8 +16,13 @@ RAIZ = Path(__file__).parent.parent
 sys.path.insert(0, str(RAIZ))
 import correr  # noqa: E402
 from canasta import gold, readme  # noqa: E402
+from canasta.motor import sentencias  # noqa: E402
 
-motor, _, _ = correr.correr(Path(shutil.copytree(RAIZ, Path(tempfile.mkdtemp()) / "copia")), sin_red=True)
+copia = Path(tempfile.mkdtemp()) / "copia"
+for carpeta in ("config", "sql"):
+    shutil.copytree(RAIZ / carpeta, copia / carpeta)
+shutil.copytree(RAIZ / "pruebas/datos", copia / "datos/precios")
+motor, _, _ = correr.correr(copia, sin_red=True)
 # Segundo día inventado (5 % más caro) solo para comparar los cambios entre fechas.
 dia_2 = [{**f, "fecha": date(2027, 1, 2), "precio_total": round(f["precio_total"] * Decimal("1.05"), 2),
           "precio_unidad": round(f["precio_unidad"] * Decimal("1.05"), 4)} for f in motor.consultar("SELECT * FROM canasta_silver.precios")]
@@ -32,9 +37,8 @@ spark.sparkContext.setLogLevel("ERROR")
 
 
 def guion(ruta):
-    for sentencia in ruta.read_text(encoding="utf-8").split(";"):
-        if sentencia.strip():
-            spark.sql(sentencia)
+    for sentencia in sentencias(ruta):
+        spark.sql(sentencia)
 
 
 guion(RAIZ / "sql/tablas.sql")

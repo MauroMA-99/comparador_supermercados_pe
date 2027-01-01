@@ -1,38 +1,38 @@
-fecha,carga_id,publicacion_id,tienda,producto,cantidad,tipo,precio_total,precio_unidad,precio_regular,precio_tarjeta,disponible
-2027-01-01,20270101-manual,makro-aceite-1,Makro,Aceite Primor Clásico,1,unidad,17.00,17.0000,,,true
-2027-01-01,20270101-manual,makro-aceite-1,Makro,Aceite Primor Clásico,3,escalon,48.60,16.2000,,,true
-2027-01-01,20270101-manual,makro-arroz-1,Makro,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true
-2027-01-01,20270101-manual,makro-atun-6,Makro,Filete de atún Florida en aceite vegetal,6,pack,33.00,5.5000,,,true
-2027-01-01,20270101-manual,makro-atun-6,Makro,Filete de atún Florida en aceite vegetal,12,escalon,60.00,5.0000,,,true
-2027-01-01,20270101-manual,makro-fideos-1,Makro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true
-2027-01-01,20270101-manual,makro-fideos-1,Makro,Fideos Don Vittorio spaghetti,3,escalon,15.30,5.1000,,,true
-2027-01-01,20270101-manual,makro-leche-6,Makro,Leche evaporada entera Gloria,6,pack,22.90,3.8167,,,true
-2027-01-01,20270101-manual,makro-leche-6,Makro,Leche evaporada entera Gloria,12,escalon,44.56,3.7133,,,true
-2027-01-01,20270101-manual,metro-aceite-1,Metro,Aceite Primor Clásico,1,unidad,17.50,17.5000,,,true
-2027-01-01,20270101-manual,metro-arroz-1,Metro,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true
-2027-01-01,20270101-manual,metro-atun-1,Metro,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,,,true
-2027-01-01,20270101-manual,metro-atun-4,Metro,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,,,true
-2027-01-01,20270101-manual,metro-fideos-1,Metro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true
-2027-01-01,20270101-manual,metro-fideos-2,Metro,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,,,true
-2027-01-01,20270101-manual,metro-fideos-3,Metro,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,,,true
-2027-01-01,20270101-manual,metro-fideos-6,Metro,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,,,true
-2027-01-01,20270101-manual,metro-leche-1,Metro,Leche evaporada entera Gloria,1,unidad,4.20,4.2000,,,true
-2027-01-01,20270101-manual,plazavea-aceite-1,Plaza Vea,Aceite Primor Clásico,1,unidad,17.10,17.1000,,,true
-2027-01-01,20270101-manual,plazavea-arroz-1,Plaza Vea,Arroz Extra Costeño,1,unidad,23.70,23.7000,,,true
-2027-01-01,20270101-manual,plazavea-atun-1,Plaza Vea,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,,,true
-2027-01-01,20270101-manual,plazavea-fideos-1,Plaza Vea,Fideos Don Vittorio spaghetti,1,unidad,5.00,5.0000,,,true
-2027-01-01,20270101-manual,plazavea-leche-6,Plaza Vea,Leche evaporada entera Gloria,6,pack,22.60,3.7667,,,true
-2027-01-01,20270101-manual,tottus-aceite-1,Tottus,Aceite Primor Clásico,1,unidad,17.90,17.9000,,,true
-2027-01-01,20270101-manual,tottus-arroz-1,Tottus,Arroz Extra Costeño,1,unidad,22.40,22.4000,,,true
-2027-01-01,20270101-manual,tottus-atun-1,Tottus,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,,,true
-2027-01-01,20270101-manual,tottus-fideos-1,Tottus,Fideos Don Vittorio spaghetti,1,unidad,4.80,4.8000,,,true
-2027-01-01,20270101-manual,tottus-leche-1,Tottus,Leche evaporada entera Gloria,1,unidad,3.99,3.9900,,,true
-2027-01-01,20270101-manual,tottus-leche-6,Tottus,Leche evaporada entera Gloria,6,pack,22.60,3.7667,,,true
-2027-01-01,20270101-manual,wong-aceite-1,Wong,Aceite Primor Clásico,1,unidad,19.90,19.9000,,,true
-2027-01-01,20270101-manual,wong-arroz-1,Wong,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true
-2027-01-01,20270101-manual,wong-atun-1,Wong,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,,,true
-2027-01-01,20270101-manual,wong-atun-4,Wong,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,,,true
-2027-01-01,20270101-manual,wong-fideos-1,Wong,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true
-2027-01-01,20270101-manual,wong-fideos-2,Wong,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,,,true
-2027-01-01,20270101-manual,wong-fideos-3,Wong,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,,,true
-2027-01-01,20270101-manual,wong-fideos-6,Wong,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,,,true
+fecha,tienda,producto,cantidad,tipo,precio_total,precio_unidad,precio_regular,precio_tarjeta,disponible,publicacion_id,carga_id
+2027-01-01,Makro,Aceite Primor Clásico,1,unidad,17.00,17.0000,,,true,makro-aceite-1,20270101-manual
+2027-01-01,Makro,Aceite Primor Clásico,3,escalon,48.60,16.2000,,,true,makro-aceite-1,20270101-manual
+2027-01-01,Makro,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true,makro-arroz-1,20270101-manual
+2027-01-01,Makro,Filete de atún Florida en aceite vegetal,6,pack,33.00,5.5000,,,true,makro-atun-6,20270101-manual
+2027-01-01,Makro,Filete de atún Florida en aceite vegetal,12,escalon,60.00,5.0000,,,true,makro-atun-6,20270101-manual
+2027-01-01,Makro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true,makro-fideos-1,20270101-manual
+2027-01-01,Makro,Fideos Don Vittorio spaghetti,3,escalon,15.30,5.1000,,,true,makro-fideos-1,20270101-manual
+2027-01-01,Makro,Leche evaporada entera Gloria,6,pack,22.90,3.8167,,,true,makro-leche-6,20270101-manual
+2027-01-01,Makro,Leche evaporada entera Gloria,12,escalon,44.56,3.7133,,,true,makro-leche-6,20270101-manual
+2027-01-01,Metro,Aceite Primor Clásico,1,unidad,17.50,17.5000,,,true,metro-aceite-1,20270101-manual
+2027-01-01,Metro,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true,metro-arroz-1,20270101-manual
+2027-01-01,Metro,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,,,true,metro-atun-1,20270101-manual
+2027-01-01,Metro,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,,,true,metro-atun-4,20270101-manual
+2027-01-01,Metro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true,metro-fideos-1,20270101-manual
+2027-01-01,Metro,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,,,true,metro-fideos-2,20270101-manual
+2027-01-01,Metro,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,,,true,metro-fideos-3,20270101-manual
+2027-01-01,Metro,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,,,true,metro-fideos-6,20270101-manual
+2027-01-01,Metro,Leche evaporada entera Gloria,1,unidad,4.20,4.2000,,,true,metro-leche-1,20270101-manual
+2027-01-01,Plaza Vea,Aceite Primor Clásico,1,unidad,17.10,17.1000,,,true,plazavea-aceite-1,20270101-manual
+2027-01-01,Plaza Vea,Arroz Extra Costeño,1,unidad,23.70,23.7000,,,true,plazavea-arroz-1,20270101-manual
+2027-01-01,Plaza Vea,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,,,true,plazavea-atun-1,20270101-manual
+2027-01-01,Plaza Vea,Fideos Don Vittorio spaghetti,1,unidad,5.00,5.0000,,,true,plazavea-fideos-1,20270101-manual
+2027-01-01,Plaza Vea,Leche evaporada entera Gloria,6,pack,22.60,3.7667,,,true,plazavea-leche-6,20270101-manual
+2027-01-01,Tottus,Aceite Primor Clásico,1,unidad,17.90,17.9000,,,true,tottus-aceite-1,20270101-manual
+2027-01-01,Tottus,Arroz Extra Costeño,1,unidad,22.40,22.4000,,,true,tottus-arroz-1,20270101-manual
+2027-01-01,Tottus,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,,,true,tottus-atun-1,20270101-manual
+2027-01-01,Tottus,Fideos Don Vittorio spaghetti,1,unidad,4.80,4.8000,,,true,tottus-fideos-1,20270101-manual
+2027-01-01,Tottus,Leche evaporada entera Gloria,1,unidad,3.99,3.9900,,,true,tottus-leche-1,20270101-manual
+2027-01-01,Tottus,Leche evaporada entera Gloria,6,pack,22.60,3.7667,,,true,tottus-leche-6,20270101-manual
+2027-01-01,Wong,Aceite Primor Clásico,1,unidad,19.90,19.9000,,,true,wong-aceite-1,20270101-manual
+2027-01-01,Wong,Arroz Extra Costeño,1,unidad,23.90,23.9000,,,true,wong-arroz-1,20270101-manual
+2027-01-01,Wong,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,,,true,wong-atun-1,20270101-manual
+2027-01-01,Wong,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,,,true,wong-atun-4,20270101-manual
+2027-01-01,Wong,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,,,true,wong-fideos-1,20270101-manual
+2027-01-01,Wong,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,,,true,wong-fideos-2,20270101-manual
+2027-01-01,Wong,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,,,true,wong-fideos-3,20270101-manual
+2027-01-01,Wong,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,,,true,wong-fideos-6,20270101-manual

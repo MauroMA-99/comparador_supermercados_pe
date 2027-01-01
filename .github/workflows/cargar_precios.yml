@@ -1,0 +1,44 @@
+name: Carga de precios
+
+on:
+  schedule:
+    - cron: "23 12 * * *"  # todos los días, 7:23 a. m. en Perú (GitHub usa la hora UTC)
+  workflow_dispatch:       # a mano: pestaña Actions, botón "Run workflow"
+
+permissions:
+  contents: write  # para guardar los precios del día y el README
+
+concurrency: carga  # si se lanzan dos a la vez, la segunda espera
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+
+      - name: Leer las tiendas y pasar los precios por las tres capas
+        shell: bash
+        run: |
+          python correr.py | tee resumen.txt
+          { echo '```'; cat resumen.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Conservar bronze (las respuestas completas) por 90 días
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bronze
+          path: datos/bronze/
+          retention-days: 90
+
+      - name: Guardar los precios del día y el README
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add datos/precios README.md
+          git diff --cached --quiet || git commit -m "Precios del $(TZ=America/Lima date +%Y-%m-%d)"
+          git push
