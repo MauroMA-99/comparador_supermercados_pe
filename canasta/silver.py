@@ -15,31 +15,27 @@ def dinero(valor):
     return Decimal(str(valor)).quantize(Decimal("0.01"), ROUND_HALF_UP)
 
 
-def sin_tildes(texto):
-    return "".join(c for c in unicodedata.normalize("NFD", texto.lower()) if not unicodedata.combining(c))
-
-
 def compacto(texto):
     """Minúsculas, sin tildes ni espacios: 'Bolsa 5 Kg' -> 'bolsa5kg'."""
-    return "".join(sin_tildes(texto).split())
+    sin_tildes = unicodedata.normalize("NFD", texto.lower())
+    return "".join(c for c in sin_tildes if not unicodedata.combining(c) and not c.isspace())
 
 
-def unidades_en_nombre(nombre):
-    texto = compacto(nombre)
+def unidades_en_nombre(nombre, contenido):
+    """Cuántas unidades trae. Primero quita el contenido: 'Paquete 950 g' es una bolsa, no 950."""
+    texto = re.sub(rf"(?<![\d.]){re.escape(compacto(contenido))}", " ", compacto(nombre))
     for palabra, n in PALABRAS_PACK.items():
         if palabra in texto:
             return n
-    # "Paquete 6un" son 6 unidades; "Paquete 950 g" es una sola.
-    pack = re.search(r"(?:paquete|pack)\s*x?\s*(\d+)(?!\d|\.\d|\s*(?:kg|g|ml|l)\b)", sin_tildes(nombre))
+    pack = re.search(r"(?:paquete|pack)x?(\d+)", texto)
     return int(pack.group(1)) if pack else 1
 
 
 def validar(nombre, codigo, pub):
     """El nombre y el código de barras deben ser los del producto que buscamos."""
-    contenido = compacto(pub["contenido"])
-    if not re.search(rf"(?<![\d.]){re.escape(contenido)}", compacto(nombre)):
+    if not re.search(rf"(?<![\d.]){re.escape(compacto(pub['contenido']))}", compacto(nombre)):
         raise Rechazo(f"peso distinto: se esperaba {pub['contenido']} y dice '{nombre}'")
-    n = unidades_en_nombre(nombre)
+    n = unidades_en_nombre(nombre, pub["contenido"])
     if n != int(pub["unidades_por_pack"]):
         raise Rechazo(f"pack distinto: se esperaban {pub['unidades_por_pack']} unidades y son {n}")
     if pub["codigo_barras"] and codigo and codigo != pub["codigo_barras"]:

@@ -83,8 +83,19 @@ def test_tottus_rechaza_lo_que_no_es_el_producto(respuesta, pub, texto, id_pub, 
         leer_tottus(texto if texto.startswith("<") else respuesta(texto), pub(id_pub))
 
 
-def test_unidades_y_peso():
-    nombres = {"Paquete 6un": 6, "Sixpack Leche 390g": 6, "Fourpack Atún": 4, "Atún Pack 3 Und": 3, "Pack 6 Latas": 6,
-               "Leche 390g": 1, "Spaguetti Paquete 950 g": 1, "Aceite Pack 1.8 L": 1}
-    assert {n: unidades_en_nombre(n) for n in nombres} == nombres
+@pytest.mark.parametrize("nombre, contenido, unidades", [
+    ("Leche Evaporada Lata 390g Paquete 6un", "390g", 6),
+    ("Sixpack Leche 390g", "390g", 6),
+    ("Atún Pack 3 Und", "140g", 3),
+    ("Twopack Avena Quaker Tradicional 900g", "900g", 2),
+    ("Leche 390g", "390g", 1),
+    ("Spaguetti Paquete 950 g", "950g", 1),  # 950 es el peso
+    ("Nescafé Tradición Doypack 230g", "230g", 1),
+    ("Papel Higiénico Doble Hoja 50 metros Paquete 12un", "12un", 1),  # el paquete de 12 rollos es la unidad
+])
+def test_unidades_en_el_nombre(nombre, contenido, unidades):
+    assert unidades_en_nombre(nombre, contenido) == unidades
+
+
+def test_compacto():
     assert compacto("Bolsa 5 Kg Costeño") == "bolsa5kgcosteno"

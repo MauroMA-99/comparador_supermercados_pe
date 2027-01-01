@@ -33,17 +33,17 @@ def precio_desde_csv(f):
 
 
 def preparar(motor, raiz):
-    """Crea las tablas y carga la configuración y el historial guardado."""
+    """Crea las tablas y carga la configuración y el historial. Devuelve (publicaciones, {nombre: datos del producto})."""
     motor.guion(raiz / "sql/tablas.sql")
     publicaciones = leer_csv(raiz / "config/publicaciones.csv")
-    canasta = leer_csv(raiz / "config/canasta.csv")
+    productos = leer_csv(raiz / "config/productos.csv")
     motor.agregar("canasta_silver.publicaciones",
                   [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
     motor.agregar("canasta_silver.canasta",
-                  [{"producto": c["producto"], "cantidad": int(c["cantidad_canasta"])} for c in canasta])
+                  [{"producto": p["producto"], "cantidad": int(p["cantidad_canasta"])} for p in productos if p["cantidad_canasta"]])
     for ruta in sorted((raiz / "datos/precios").glob("*.csv")):
         motor.agregar("canasta_silver.precios", [precio_desde_csv(f) for f in leer_csv(ruta)])
-    return publicaciones, {c["producto"]: [int(n) for n in c["cantidades_cuadro"].split()] for c in canasta}
+    return publicaciones, {p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades_cuadro"].split()]} for p in productos}
 
 
 def guardar_respuestas(raiz, carga_id, respuestas):

@@ -26,7 +26,7 @@ CREATE TABLE IF NOT EXISTS canasta_silver.rechazados (
   fecha DATE, carga_id STRING, publicacion_id STRING, tienda STRING, producto STRING, motivo STRING
 );
 
--- Silver: cuánto lleva la canasta fija de cada producto (config/canasta.csv).
+-- Silver: cuánto lleva la canasta fija de cada producto (config/productos.csv).
 CREATE TABLE IF NOT EXISTS canasta_silver.canasta (producto STRING, cantidad INT);
 
 CREATE TABLE IF NOT EXISTS canasta_gold.costo_por_cantidad (
