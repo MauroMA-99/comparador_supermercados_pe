@@ -1,0 +1,32 @@
+name: Primera corrida (prueba)
+
+on:
+  push:
+    branches: [primera-corrida]
+
+permissions:
+  contents: write
+
+jobs:
+  cargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python correr.py | tee salida.txt
+      - run: python muestra.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: respuestas
+          path: datos/bronze/
+      - name: Guardar el resultado en la rama
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add datos/precios README.md salida.txt muestra.json
+          git commit -q -m "Resultado de la primera corrida de prueba"
+          git push
