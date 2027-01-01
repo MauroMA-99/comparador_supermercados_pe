@@ -1,0 +1,69 @@
+62 páginas con precio, 0 con problema
+historial: 71 precios en 1 día(s)
+  Makro      S/ 107.20  +0.00 %
+  Tottus     S/ 107.30  +0.00 %
+  Plaza Vea  S/ 108.80  +0.00 %
+  Metro      S/ 111.30  +0.00 %
+  Wong       incompleta
+makro-arroz-1 | 7755139246890 | Arroz Extra COSTEÑO Bolsa 5Kg
+makro-aceite-1 | 7750243059381 | Aceite Vegetal PRIMOR Clásico Botella 1.8L
+makro-fideos-1 | 7750243072588 | Fideos DON VITTORIO Spaghetti Bolsa 950g
+makro-leche-6 | 7751271034128 | Leche Evaporada Entera GLORIA Lata 390g Paquete 6un
+makro-atun-6 | 7751158012027 | Filete de Atún FLORIDA en Aceite Vegetal Lata 140g Paquete 6un
+makro-avena-1 | 7758574002816 | Avena QUAKER Tradicional Bolsa 900g
+makro-cafe-1 | 8445291886087 | Café Instantáneo Liofilizado NESCAFÉ Tradición Doypack 230g
+makro-mayonesa-1 |  | Mayonesa ALACENA Doypack 475g
+makro-milo-1 | 8445290634146 | Fortificante Granulado MILO Doypack 700g
+makro-papel-1 | 7751493011235 | Papel Higiénico SUAVE Cuidado Completo Doble Hoja 50 metros Paquete 12un
+plazavea-arroz-1 | 7755139246890 | Arroz Extra COSTEÑO Bolsa 5Kg
+plazavea-aceite-1 | 7750243059381 | Aceite Vegetal PRIMOR Clásico Botella 1.8L
+plazavea-fideos-1 | 7750243072588 | Fideos DON VITTORIO Spaghetti Bolsa 950g
+plazavea-leche-6 | 7751271034128 | Leche Evaporada Entera GLORIA Lata 390g Paquete 6un
+plazavea-atun-1 | 7751158011969 | Filete de Atún en Aceite Vegetal FLORIDA Lata 140g
+plazavea-avena-1 | 7758574002816 | Avena QUAKER Tradicional Bolsa 900g
+plazavea-cafe-1 | 8445291886087 | Café Instantáneo Liofilizado NESCAFÉ Tradición Doypack 230g
+plazavea-mayonesa-1 |  | Mayonesa ALACENA Doypack 475g
+plazavea-milo-1 | 8445290634146 | Fortificante Granulado MILO Doypack 700g
+plazavea-papel-1 | 7751493011235 | Papel Higiénico SUAVE Cuidado Completo Doble Hoja 50 metros Paquete 12un
+metro-arroz-1 | 7758003000147 | Arroz Extra Costeño 5kg
+metro-aceite-1 | 7750243059381 | Aceite Vegetal Primor Clásico Botella 1.8L
+metro-fideos-1 | 7750243072588 | Spaghetti Don Vittorio 950g
+metro-fideos-2 | 2050044298312 | Twopack Fideo Spaghetti Don Vittorio 950g
+metro-fideos-3 | 2050044482100 | Tripack Spaghetti Don Vittorio 950g
+metro-fideos-6 | 2050044419335 | Sixpack Spaghetti Don Vittorio 950g
+metro-leche-1 | 7751271032834 | Leche Evaporada Entera Gloria Lata 390g
+metro-atun-1 | 7751158011969 | Filete de Atún en Aceite Vegetal Florida 140g
+metro-atun-4 | 7751158014021 | Fourpack Filete de Atún en Aceite Florida 140g
+metro-avena-1 | 7758574002311 | Avena Tradicional Quaker 900g
+metro-avena-2 | 2050044339176 | Twopack Avena Quaker Tradicional 900g
+metro-cafe-1 | 7613038710310 | Café Instantáneo Nescafé Tradición 230g
+metro-mayonesa-1 | 7750243046114 | Mayonesa AlaCena 475g
+metro-mayonesa-2 | 2050044298350 | Twopack Mayonesa AlaCena 475g
+metro-milo-1 | 8445290634146 | Alimento Granulado Milo Activ-Go 700g
+metro-papel-1 | 7751493011235 | Papel Higiénico Suave Cuidado Completo 12un
+wong-arroz-1 | 7755139246890 | Arroz Extra Costeño 5kg
+wong-aceite-1 | 7750243059381 | Aceite Vegetal Primor Clásico Botella 1.8L
+wong-fideos-1 | 7750243072588 | Spaghetti Don Vittorio 950g
+wong-fideos-2 | 2050044298312 | Twopack Fideo Spaghetti Don Vittorio 950g
+wong-fideos-3 | 2050044482100 | Tripack Spaghetti Don Vittorio 950g
+wong-fideos-6 | 2050044419335 | Sixpack Spaghetti Don Vittorio 950g
+wong-atun-1 | 7751158011655 | Filete de Atún en Aceite Vegetal Florida 140g
+wong-atun-4 | 7751158014021 | Fourpack Filete de Atún en Aceite Florida 140g
+wong-avena-1 | 7758574002816 | Avena Tradicional Quaker 900g
+wong-avena-2 | 2050044339176 | Twopack Avena Quaker Tradicional 900g
+wong-cafe-1 | 8445291886087 | Café Instantáneo Nescafé Tradición 230g
+wong-mayonesa-1 | 7750243514521 | Mayonesa AlaCena 475g
+wong-mayonesa-2 | 2050044298350 | Twopack Mayonesa AlaCena 475g
+wong-milo-1 | 8445290634146 | Alimento Granulado Milo Activ-Go 700g
+wong-papel-1 | 7751493011235 | Papel Higiénico Suave Cuidado Completo 12un
+tottus-arroz-1 | ['7755139246890'] | Arroz Extra Costeño Bolsa 5 Kg | [['internetPrice', '22.40'], ['normalPrice', '24.90']] | ['PRECIO EXCLUSIVO ONLINE']
+tottus-aceite-1 | ['7750243059381'] | Aceite Vegetal Primor Clásico Botella 1.8 L | [['internetPrice', '17.90'], ['normalPrice', '18.78']] | []
+tottus-fideos-1 | ['7750243072588'] | Spaguetti Don Vittorio Paquete 950 g | [['internetPrice', '4.80'], ['normalPrice', '6']] | []
+tottus-leche-1 | ['7751271034111'] | Leche Gloria Evaporada Entera 390 g | [['internetPrice', '3.99'], ['normalPrice', '4.20']] | []
+tottus-leche-6 | ['7751271034128'] | Leche Gloria Evaporada Entera Sixpack Lata 390 g | [['internetPrice', '22.60'], ['normalPrice', '24.60']] | ['PRECIO EXCLUSIVO ONLINE']
+tottus-atun-1 | ['7751158011969'] | Filete de Atún Florida en Aceite Vegetal Lata 140 g | [['internetPrice', '5.80'], ['normalPrice', '7.30']] | ['PRECIO EXCLUSIVO ONLINE']
+tottus-avena-1 | ['7758574002816'] | Avena Quaker Tradicional Bolsa 900 g | [['cmrPrice', '11.50'], ['internetPrice', '12.50'], ['normalPrice', '14.50']] | []
+tottus-cafe-1 | ['8445291886087'] | Café Instantáneo Nescafé Tradición Zipper Doypack 230 g | [['internetPrice', '28.50'], ['normalPrice', '33.40']] | ['PRECIO EXCLUSIVO ONLINE']
+tottus-mayonesa-1 | ['7750243046114'] | Mayonesa Alacena Doypack 475 g | [['internetPrice', '12.10'], ['normalPrice', '14']] | []
+tottus-milo-1 | ['8445290634146'] | Alimento Granulado Milo Malta Cacao Doypack 700 g | [['internetPrice', '26.80'], ['normalPrice', '30.90']] | []
+tottus-papel-1 | ['7751493011235'] | Papel Higiénico Cuidado Completo Suave Empaque 12 Und | [['internetPrice', '24.21'], ['normalPrice', '28']] | []
