@@ -1,0 +1,4559 @@
+{
+ "archivo": "20270101-182051.jsonl.gz",
+ "respuestas": [
+  [
+   "makro-arroz-1",
+   200,
+   15400
+  ],
+  [
+   "makro-aceite-1",
+   200,
+   11010
+  ],
+  [
+   "makro-fideos-1",
+   200,
+   12299
+  ],
+  [
+   "makro-leche-6",
+   200,
+   10929
+  ],
+  [
+   "makro-atun-6",
+   200,
+   10491
+  ],
+  [
+   "plazavea-arroz-1",
+   200,
+   19487
+  ],
+  [
+   "plazavea-aceite-1",
+   200,
+   12706
+  ],
+  [
+   "plazavea-fideos-1",
+   200,
+   15515
+  ],
+  [
+   "plazavea-leche-6",
+   200,
+   12570
+  ],
+  [
+   "plazavea-atun-1",
+   200,
+   12324
+  ],
+  [
+   "metro-arroz-1",
+   200,
+   56071
+  ],
+  [
+   "metro-aceite-1",
+   200,
+   48145
+  ],
+  [
+   "metro-fideos-1",
+   200,
+   32565
+  ],
+  [
+   "metro-fideos-2",
+   200,
+   48389
+  ],
+  [
+   "metro-fideos-3",
+   200,
+   30292
+  ],
+  [
+   "metro-fideos-6",
+   200,
+   35281
+  ],
+  [
+   "metro-leche-1",
+   200,
+   19169
+  ],
+  [
+   "metro-atun-1",
+   200,
+   82429
+  ],
+  [
+   "metro-atun-4",
+   200,
+   31998
+  ],
+  [
+   "wong-arroz-1",
+   200,
+   96487
+  ],
+  [
+   "wong-aceite-1",
+   200,
+   48138
+  ],
+  [
+   "wong-fideos-1",
+   200,
+   40371
+  ],
+  [
+   "wong-fideos-2",
+   200,
+   53691
+  ],
+  [
+   "wong-fideos-3",
+   200,
+   36272
+  ],
+  [
+   "wong-fideos-6",
+   200,
+   40508
+  ],
+  [
+   "wong-atun-1",
+   200,
+   65335
+  ],
+  [
+   "wong-atun-4",
+   200,
+   37355
+  ],
+  [
+   "tottus-arroz-1",
+   200,
+   1816433
+  ],
+  [
+   "tottus-aceite-1",
+   200,
+   1819790
+  ],
+  [
+   "tottus-fideos-1",
+   200,
+   1815389
+  ],
+  [
+   "tottus-leche-1",
+   200,
+   1793956
+  ],
+  [
+   "tottus-leche-6",
+   200,
+   1793956
+  ],
+  [
+   "tottus-atun-1",
+   200,
+   1823210
+  ]
+ ],
+ "tottus": {
+  "tottus-arroz-1": {
+   "largo": 1816433,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 33",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 37",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 68",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 24",
+    "initialQuestionsKey": "str 24",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 709"
+   },
+   "resultados": [
+    {
+     "productId": "124763714",
+     "skuId": "124763716",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Costeño Extra Añejo Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/124763714/arroz-costeno-extra-anejo-bolsa-5-kg",
+     "brand": "COSTENO",
+     "media": {
+      "id": "124763716",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43166081_1/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-9%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.70"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "124763716",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113707306",
+     "skuId": "113707307",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Extra Costeño Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707306/arroz-extra-costeno-bolsa-5-kg",
+     "brand": "COSTENO",
+     "media": {
+      "id": "113707307",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/10472604_1/public",
+      "https://media.tottus.com.pe/tottusPE/10472604_2/public",
+      "https://media.tottus.com.pe/tottusPE/10472604_3/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-10%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.40"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113707307",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "136951377",
+     "skuId": "136951379",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Costeño Extra Añejo Bolsa 10 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/136951377/arroz-costeno-extra-anejo-bolsa-10-kg",
+     "brand": "COSTENO",
+     "media": {
+      "id": "136951379",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43406235_1/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 10 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-7%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "40.90"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "43.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "136951379",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "128324231",
+     "skuId": "128324232",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Pacasmayo Extra Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/128324231/arroz-pacasmayo-extra-bolsa-5-kg",
+     "brand": "PACASMAYO",
+     "media": {
+      "id": "128324232",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43254711_1/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-18%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "20.90"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "25.50"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "128324232",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113706045",
+     "skuId": "113706046",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Extra Tottus Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706045/arroz-extra-tottus-bolsa-5-kg",
+     "brand": "TOTTUS",
+     "media": {
+      "id": "113706046",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/40275956_2/public",
+      "https://media.tottus.com.pe/tottusPE/40275956_1/public",
+      "https://media.tottus.com.pe/tottusPE/40275956_4/public",
+      "https://media.tottus.com.pe/tottusPE/40275956_3/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-14%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "17.60"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "20.55"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113706046",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113707314",
+     "skuId": "113707315",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Extra Valle Norte Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707314/arroz-extra-valle-norte-bolsa-5-kg",
+     "brand": "VALLENORTE",
+     "media": {
+      "id": "113707315",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/10472602_1/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.50"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "26.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113707315",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "115806525",
+     "skuId": "115806526",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Extra Añejo Tottus Premium Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806525/arroz-extra-anejo-tottus-premium-bolsa-5-kg",
+     "brand": "TOTTUS PREMIUM",
+     "media": {
+      "id": "115806526",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/40737787_1/public",
+      "https://media.tottus.com.pe/tottusPE/40737787_2/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 6,
+      "limit": "Máximo 6 Un."
+     },
+     "discountBadge": {
+      "label": "-12%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "21.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.20"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115806526",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113706394",
+     "skuId": "113706395",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010203",
+     "displayName": "Arroz Extra Gran Chalán Bolsa 5 Kg",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706394/arroz-extra-gran-chalan-bolsa-5-kg",
+     "brand": "GRAN CHALAN",
+     "media": {
+      "id": "113706395",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/40701687_01/public",
+      "https://media.tottus.com.pe/tottusPE/40701687_1/public",
+      "https://media.tottus.com.pe/tottusPE/40701687_2/public",
+      "https://media.tottus.com.pe/tottusPE/40701687_3/public",
+      "https://media.tottus.com.pe/tottusPE/40701687_4/public",
+      "https://media.tottus.com.pe/tottusPE/40701687_5/public"
+     ],
+     "measurements": {
+      "format": "Bolsa 5 Kg",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 6,
+      "limit": "Máximo 6 Un."
+     },
+     "discountBadge": {
+      "label": "-8%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "21.50"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "23.40"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113706395",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-124763714\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"22.70\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  22.70  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--9%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-9%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"24.90\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  24.90  </span><span id=\"\" class=\"copy3 p",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-113707306\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"22.40\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  22.40  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--10%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-10%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"24.90\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  24.90  </span><span id=\"\" class=\"copy3",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-136951377\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"40.90\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  40.90  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--7%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-7%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"43.90\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  43.90  </span><span id=\"\" class=\"copy3 p"
+   ]
+  },
+  "tottus-aceite-1": {
+   "largo": 1819790,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 29",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 31",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 64",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 25",
+    "initialQuestionsKey": "str 25",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 703"
+   },
+   "resultados": [
+    {
+     "productId": "119580635",
+     "skuId": "119580636",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010104",
+     "displayName": "Aceite Vegetal Primor Clásico Botella 1.8 L",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119580635/aceite-vegetal-primor-clasico-botella-1-8-l",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "119580636",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42737351_01/public",
+      "https://media.tottus.com.pe/tottusPE/42737351_1/public"
+     ],
+     "measurements": {
+      "format": "Botella 1.8 L",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 3,
+      "limit": "Máximo 3 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "17.90"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "18.78"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "119580636",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113706444",
+     "skuId": "113706446",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010104",
+     "displayName": "Aceite Vegetal Primor Clásico Botella 900 mL",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706444/aceite-vegetal-primor-clasico-botella-900-ml",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "113706446",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42757360_2/public",
+      "https://media.tottus.com.pe/tottusPE/42757360_1/public",
+      "https://media.tottus.com.pe/tottusPE/42757360_3/public",
+      "https://media.tottus.com.pe/tottusPE/42757360_4/public",
+      "https://media.tottus.com.pe/tottusPE/42757360_5/public",
+      "https://media.tottus.com.pe/tottusPE/42757360_6/public"
+     ],
+     "measurements": {
+      "format": "Botella 900 mL",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 3,
+      "limit": "Máximo 3 Un."
+     },
+     "discountBadge": {
+      "label": "-3%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "9.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "10.10"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113706446",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113706602",
+     "skuId": "113706603",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010104",
+     "displayName": "Aceite Vegetal Primor Premium Botella 900 mL",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706602/aceite-vegetal-primor-premium-botella-900-ml",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "113706603",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42757359_2/public",
+      "https://media.tottus.com.pe/tottusPE/42757359_1/public",
+      "https://media.tottus.com.pe/tottusPE/42757359_3/public",
+      "https://media.tottus.com.pe/tottusPE/42757359_4/public",
+      "https://media.tottus.com.pe/tottusPE/42757359_5/public",
+      "https://media.tottus.com.pe/tottusPE/42757359_6/public"
+     ],
+     "measurements": {
+      "format": "Botella 900 mL  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 6,
+      "limit": "Máximo 6 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "9.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "11"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113706603",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "115878270",
+     "skuId": "115878271",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Trozos de Atún en Aceite Primor Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115878270/trozos-de-atun-en-aceite-primor-lata-140-g",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "115878271",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42912206_01/public",
+      "https://media.tottus.com.pe/tottusPE/42912206_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "id": "sticker-mxn",
+       "position": 1,
+       "label": "Agregar 2x S/10.4",
+       "styles": {
+        "backgroundColor": "#FFEB3A",
+        "textColor": "#3C3C44"
+       },
+       "promotionData": {
+        "totalQuantityToBuy": "2",
+        "variants": [
+         "115878271",
+         "115473749"
+        ]
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "6.50"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115878271",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "115473747",
+     "skuId": "115473749",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Primor Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115473747/filete-de-atun-primor-lata-140-g",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "115473749",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42912207_1/public",
+      "https://media.tottus.com.pe/tottusPE/42912207_2/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "id": "sticker-mxn",
+       "position": 1,
+       "label": "Agregar 2x S/10.4",
+       "styles": {
+        "backgroundColor": "#FFEB3A",
+        "textColor": "#3C3C44"
+       },
+       "promotionData": {
+        "totalQuantityToBuy": "2",
+        "variants": [
+         "115878271",
+         "115473749"
+        ]
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "6.70"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115473749",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "115891118",
+     "skuId": "115891119",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010102",
+     "displayName": "Aceite de Oliva Extra Virgen El Olivar Botella 200 mL",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115891118/aceite-de-oliva-extra-virgen-el-olivar-botella-200-ml",
+     "brand": "EL OLIVAR",
+     "media": {
+      "id": "115891119",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/10421889_1/public",
+      "https://media.tottus.com.pe/tottusPE/10421889_2/public"
+     ],
+     "measurements": {
+      "format": "Botella 200 mL",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 3,
+      "limit": "Máximo 3 Un."
+     },
+     "discountBadge": {
+      "label": "-24%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "14.30"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "18.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115891119",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "119041289",
+     "skuId": "119041290",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún en Agua Primor Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/119041289/filete-de-atun-en-agua-primor-lata-140-g",
+     "brand": "PRIMOR",
+     "media": {
+      "id": "119041290",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43046699_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "id": "sticker-mxn",
+       "position": 1,
+       "label": "Agregar 2x S/10.4",
+       "styles": {
+        "backgroundColor": "#FFEB3A",
+        "textColor": "#3C3C44"
+       },
+       "promotionData": {
+        "totalQuantityToBuy": "2",
+        "variants": [
+         "119041290"
+        ]
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "6.70"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "119041290",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113707527",
+     "skuId": "113707528",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010102",
+     "displayName": "Aceite de Oliva Extra Virgen El Olivar Botella 1 L",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707527/aceite-de-oliva-extra-virgen-el-olivar-botella-1-l",
+     "brand": "EL OLIVAR",
+     "media": {
+      "id": "113707528",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/10421883_1/public",
+      "https://media.tottus.com.pe/tottusPE/10421883_2/public"
+     ],
+     "measurements": {
+      "format": "Botella 1 L",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 3,
+      "limit": "Máximo 3 Un."
+     },
+     "discountBadge": {
+      "label": "-29%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "48.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "67.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113707528",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-119580635\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"17.90\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  17.90  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--5%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-5%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"18.78\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  18.78  </span><span id=\"\" class=\"copy3 p",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-113706444\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"9.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  9.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--3%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-3%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"10.10\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  10.10  </span><span id=\"\" class=\"copy3 pri",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-113706602\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"9.20\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  9.20  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--16%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-16%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"11\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  11  </span><span id=\"\" class=\"copy3 primary"
+   ]
+  },
+  "tottus-fideos-1": {
+   "largo": 1815389,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 30",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 32",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 65",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 26",
+    "initialQuestionsKey": "str 26",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 704"
+   },
+   "resultados": [
+    {
+     "productId": "115807056",
+     "skuId": "115807059",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Spaguetti Don Vittorio Paquete 950 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807056/spaguetti-don-vittorio-paquete-950-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "115807059",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42722378_1/public",
+      "https://media.tottus.com.pe/tottusPE/42722378_2/public",
+      "https://media.tottus.com.pe/tottusPE/42722378_3/public",
+      "https://media.tottus.com.pe/tottusPE/42722378_4/public",
+      "https://media.tottus.com.pe/tottusPE/42722378_5/public",
+      "https://media.tottus.com.pe/tottusPE/42722378_6/public"
+     ],
+     "measurements": {
+      "format": "Paquete 950 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-20%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115807059",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "115807071",
+     "skuId": "115807073",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Linguini Grosso Don Vittorio Paquete 950 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/115807071/linguini-grosso-don-vittorio-paquete-950-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "115807073",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42795108_1/public",
+      "https://media.tottus.com.pe/tottusPE/42795108_2/public",
+      "https://media.tottus.com.pe/tottusPE/42795108_3/public",
+      "https://media.tottus.com.pe/tottusPE/42795108_4/public",
+      "https://media.tottus.com.pe/tottusPE/42795108_5/public",
+      "https://media.tottus.com.pe/tottusPE/42795108_6/public"
+     ],
+     "measurements": {
+      "format": "Paquete 950 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-20%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "115807073",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "126990899",
+     "skuId": "126990900",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Fetuccini Don Vittorio Paquete 950 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/126990899/fetuccini-don-vittorio-paquete-950-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "126990900",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43220588_1/public",
+      "https://media.tottus.com.pe/tottusPE/43220588_2/public",
+      "https://media.tottus.com.pe/tottusPE/43220588_3/public"
+     ],
+     "measurements": {
+      "format": "Paquete 950 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-20%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "126990900",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "142707076",
+     "skuId": "142707078",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Spaguetti Don Vittorio Paquete 500 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707076/spaguetti-don-vittorio-paquete-500-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "142707078",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43503732_1/public",
+      "https://media.tottus.com.pe/tottusPE/43503732_2/public",
+      "https://media.tottus.com.pe/tottusPE/43503732_3/public"
+     ],
+     "measurements": {
+      "format": "Paquete 500 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "3.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "142707078",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "113708765",
+     "skuId": "113708766",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010804",
+     "displayName": "Tornillo Don Vittorio Paquete 500 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708765/tornillo-don-vittorio-paquete-500-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "113708766",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42006415_1/public",
+      "https://media.tottus.com.pe/tottusPE/42006415_2/public",
+      "https://media.tottus.com.pe/tottusPE/42006415_3/public",
+      "https://media.tottus.com.pe/tottusPE/42006415_5/public"
+     ],
+     "measurements": {
+      "format": "Paquete 500 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-11%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.40"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "3.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "113708766",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "142707050",
+     "skuId": "142707051",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Linguini Grosso Don Vittorio Paquete 500 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707050/linguini-grosso-don-vittorio-paquete-500-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "142707051",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43503733_1/public",
+      "https://media.tottus.com.pe/tottusPE/43503733_2/public",
+      "https://media.tottus.com.pe/tottusPE/43503733_3/public"
+     ],
+     "measurements": {
+      "format": "Paquete 500 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "3.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "142707051",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "142707019",
+     "skuId": "142707020",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Linguini Don Vittorio Paquete 500 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707019/linguini-don-vittorio-paquete-500-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "142707020",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43503734_1/public",
+      "https://media.tottus.com.pe/tottusPE/43503734_2/public",
+      "https://media.tottus.com.pe/tottusPE/43503734_3/public"
+     ],
+     "measurements": {
+      "format": "Paquete 500 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "3.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "142707020",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "142707030",
+     "skuId": "142707031",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101010801",
+     "displayName": "Pasta Trigo Fettuccini Don Vittorio Empaque 500 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707030/pasta-trigo-fettuccini-don-vittorio-empaque-500-g",
+     "brand": "DON VITTORIO",
+     "media": {
+      "id": "142707031",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43503735_1/public",
+      "https://media.tottus.com.pe/tottusPE/43503735_2/public",
+      "https://media.tottus.com.pe/tottusPE/43503735_3/public"
+     ],
+     "measurements": {
+      "format": "Empaque 500 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "3.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "142707031",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-115807056\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"4.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  4.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--20%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-20%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"6\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  6  </span><span id=\"\" class=\"copy3 primary m",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-115807071\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"4.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  4.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--20%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-20%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"6\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  6  </span><span id=\"\" class=\"copy3 primary m",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-126990899\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"4.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  4.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--20%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-20%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"6\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  6  </span><span id=\"\" class=\"copy3 primary m"
+   ]
+  },
+  "tottus-leche-1": {
+   "largo": 1793956,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 39",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 45",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 74",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 35",
+    "initialQuestionsKey": "str 35",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 717"
+   },
+   "resultados": [
+    {
+     "productId": "129087939",
+     "skuId": "129087940",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Evaporada Entera 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087940",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273633_1/public"
+     ],
+     "measurements": {
+      "format": "Envase x 390 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.99"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.20"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087940",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087930",
+     "skuId": "129087931",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Evaporada Entera Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087931",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273634_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-8%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.60"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087931",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087921",
+     "skuId": "129087922",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Reconstituida Entera Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087921/leche-gloria-reconstituida-entera-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087922",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273629_01/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.99"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.20"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087922",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087923",
+     "skuId": "129087926",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070407",
+     "displayName": "Leche Gloria Light Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087923/leche-gloria-light-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087926",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273631_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.39"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.40"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087926",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087750",
+     "skuId": "129087754",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070404",
+     "displayName": "Leche Gloria Zero Lacto Sin Lactosa Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087750/leche-gloria-zero-lacto-sin-lactosa-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087754",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273656_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087754",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087764",
+     "skuId": "129087768",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070404",
+     "displayName": "Leche Gloria Zero Lacto Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087764/leche-gloria-zero-lacto-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087768",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273657_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-7%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "25.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "27"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087768",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087935",
+     "skuId": "129087937",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070407",
+     "displayName": "Leche Gloria Light Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087935/leche-gloria-light-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087937",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273632_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "21.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "25.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087937",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087924",
+     "skuId": "129087925",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Reconstituida Entera Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087924/leche-gloria-reconstituida-entera-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087925",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273630_1/public",
+      "https://media.tottus.com.pe/tottusPE/43273630_8/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "23.30"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087925",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087939\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"3.99\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  3.99  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--5%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-5%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"4.20\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  4.20  </span><span id=\"\" class=\"copy3 prima",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087930\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"22.60\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  22.60  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--8%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-8%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"24.60\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  24.60  </span><span id=\"\" class=\"copy3 p",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087921\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"3.99\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  3.99  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--5%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-5%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"4.20\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  4.20  </span><span id=\"\" class=\"copy3 prima"
+   ]
+  },
+  "tottus-leche-6": {
+   "largo": 1793956,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 39",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 45",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 74",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 35",
+    "initialQuestionsKey": "str 35",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 717"
+   },
+   "resultados": [
+    {
+     "productId": "129087939",
+     "skuId": "129087940",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Evaporada Entera 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087940",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273633_1/public"
+     ],
+     "measurements": {
+      "format": "Envase x 390 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.99"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.20"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087940",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087930",
+     "skuId": "129087931",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Evaporada Entera Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087930/leche-gloria-evaporada-entera-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087931",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273634_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-8%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "22.60"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087931",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087921",
+     "skuId": "129087922",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Reconstituida Entera Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087921/leche-gloria-reconstituida-entera-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087922",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273629_01/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "3.99"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.20"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087922",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087923",
+     "skuId": "129087926",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070407",
+     "displayName": "Leche Gloria Light Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087923/leche-gloria-light-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087926",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273631_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.39"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "4.40"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087926",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087750",
+     "skuId": "129087754",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070404",
+     "displayName": "Leche Gloria Zero Lacto Sin Lactosa Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087750/leche-gloria-zero-lacto-sin-lactosa-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087754",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273656_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 390 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "4.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087754",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087764",
+     "skuId": "129087768",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070404",
+     "displayName": "Leche Gloria Zero Lacto Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087764/leche-gloria-zero-lacto-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087768",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273657_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-7%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "25.20"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "27"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087768",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087935",
+     "skuId": "129087937",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070407",
+     "displayName": "Leche Gloria Light Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087935/leche-gloria-light-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087937",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273632_1/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-16%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "21.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "25.80"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087937",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "129087924",
+     "skuId": "129087925",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101070405",
+     "displayName": "Leche Gloria Reconstituida Entera Sixpack Lata 390 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087924/leche-gloria-reconstituida-entera-sixpack-lata-390-g",
+     "brand": "GLORIA",
+     "media": {
+      "id": "129087925",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43273630_1/public",
+      "https://media.tottus.com.pe/tottusPE/43273630_8/public"
+     ],
+     "measurements": {
+      "format": "Sixpack Lata 390 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-5%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "23.30"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "24.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "129087925",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087939\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"3.99\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  3.99  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--5%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-5%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"4.20\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  4.20  </span><span id=\"\" class=\"copy3 prima",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087930\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"22.60\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  22.60  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--8%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-8%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"24.60\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  24.60  </span><span id=\"\" class=\"copy3 p",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-129087921\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"3.99\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  3.99  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--5%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-5%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"4.20\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  4.20  </span><span id=\"\" class=\"copy3 prima"
+   ]
+  },
+  "tottus-atun-1": {
+   "largo": 1823210,
+   "titulo": "tottus.com.pe",
+   "claves": {
+    "results": "list 48",
+    "layout": "dict 2",
+    "facets": "list 4",
+    "baseFacetsURL": "str 42",
+    "appliedFacets": "list 0",
+    "searchTerm": "str 48",
+    "pagination": "dict 4",
+    "sortOptions": "list 3",
+    "autoCorrections": "list 0",
+    "availabilityFacets": "list 1",
+    "currentLocationId": "str 36",
+    "site": "str 9",
+    "keywordRelatedBannerHtml": "str 0",
+    "currentUrl": "str 77",
+    "store": "str 6",
+    "metadata": "dict 1",
+    "normalizedQuery": "str 38",
+    "initialQuestionsKey": "str 38",
+    "isShopPage": "bool False",
+    "pageName": "str 6",
+    "attributeBanner": "NoneType None",
+    "customAttributeBanner": "NoneType None",
+    "autopartsData": "NoneType None",
+    "listingUrl": "str 720"
+   },
+   "resultados": [
+    {
+     "productId": "116902429",
+     "skuId": "116902430",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Florida en Aceite Vegetal Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116902429/filete-de-atun-florida-en-aceite-vegetal-lata-140-g",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "116902430",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42951131_1/public",
+      "https://media.tottus.com.pe/tottusPE/42951131_2/public",
+      "https://media.tottus.com.pe/tottusPE/42951131_3/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 9,
+      "limit": "Máximo 9 Un."
+     },
+     "discountBadge": {
+      "label": "-21%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "7.30"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "116902430",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "121214526",
+     "skuId": "121214528",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Florida en Aceite de Girasol Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/121214526/filete-de-atun-florida-en-aceite-de-girasol-lata-140-g",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "121214528",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43105017_1/public",
+      "https://media.tottus.com.pe/tottusPE/43105017_2/public",
+      "https://media.tottus.com.pe/tottusPE/43105017_3/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 9,
+      "limit": "Máximo 9 Un."
+     },
+     "discountBadge": {
+      "label": "-27%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "7.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "121214528",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "116029481",
+     "skuId": "116029482",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Trozos de Atún Florida Aceite Vegetal Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116029481/trozos-de-atun-florida-aceite-vegetal-lata-140-g",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "116029482",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42327028_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 9,
+      "limit": "Máximo 9 Un."
+     },
+     "discountBadge": {
+      "label": "-14%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.70"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6.60"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "116029482",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "130750285",
+     "skuId": "130750287",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Florida en Aceite Vegetal Pack 3 Und",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/130750285/filete-de-atun-florida-en-aceite-vegetal-pack-3-und",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "130750287",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/41174646_1/public",
+      "https://media.tottus.com.pe/tottusPE/41174646_2/public"
+     ],
+     "measurements": {
+      "format": "Pack 3 Und",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "12.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "130750287",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "116136881",
+     "skuId": "116136883",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Florida en Agua y Sal Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116136881/filete-de-atun-florida-en-agua-y-sal-lata-140-g",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "116136883",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42094295_1/public",
+      "https://media.tottus.com.pe/tottusPE/42094295_2/public",
+      "https://media.tottus.com.pe/tottusPE/42094295_3/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-21%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [
+      {
+       "position": 1,
+       "label": "PRECIO EXCLUSIVO ONLINE",
+       "styles": {
+        "backgroundColor": "#3FAE2A",
+        "textColor": "#FFFFFF"
+       }
+      }
+     ],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.80"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "7.30"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "116136883",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "136002363",
+     "skuId": "136002364",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Compass en Aceite Vegetal Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/136002363/filete-de-atun-compass-en-aceite-vegetal-lata-140-g",
+     "brand": "COMPASS",
+     "media": {
+      "id": "136002364",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43396776_1/public",
+      "https://media.tottus.com.pe/tottusPE/43396776_2/public",
+      "https://media.tottus.com.pe/tottusPE/43396776_3/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 3,
+      "limit": "Máximo 3 Un."
+     },
+     "discountBadge": {
+      "label": "-7%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.50"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "5.90"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "136002364",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "116004828",
+     "skuId": "116004830",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Filete de Atún Real en Aceite Girasol Lata 140 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/116004828/filete-de-atun-real-en-aceite-girasol-lata-140-g",
+     "brand": "REAL",
+     "media": {
+      "id": "116004830",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/42840488_1/public"
+     ],
+     "measurements": {
+      "format": "Lata 140 g  ",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "discountBadge": {
+      "label": "-14%",
+      "styles": {
+       "backgroundColor": "#19ce4d",
+       "textColor": "#343e49"
+      }
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "5.50"
+       ]
+      },
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": true,
+       "type": "normalPrice",
+       "price": [
+        "6.40"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "116004830",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    },
+    {
+     "productId": "157271211",
+     "skuId": "157271214",
+     "topSpecifications": [],
+     "merchantCategoryId": "J0101020403",
+     "displayName": "Sólido de Atún Florida en Aceite de Girasol Caja 170 g",
+     "productType": "REGULAR",
+     "viewTemplate": "NORMAL",
+     "url": "https://www.tottus.com.pe/tottus-pe/articulo/157271211/solido-de-atun-florida-en-aceite-de-girasol-caja-170-g",
+     "brand": "FLORIDA",
+     "media": {
+      "id": "157271214",
+      "type": "PRODUCT",
+      "onImageHover": "FETCH_SECOND_IMAGE"
+     },
+     "mediaUrls": [
+      "https://media.tottus.com.pe/tottusPE/43725620_1/public"
+     ],
+     "measurements": {
+      "format": "Caja 170 g",
+      "unit": "UN",
+      "minUnits": 1,
+      "maxUnits": 12,
+      "limit": "Máximo 12 Un."
+     },
+     "badges": [],
+     "multipurposeBadges": [],
+     "meatStickers": [],
+     "prices": [
+      {
+       "label": "",
+       "icons": "",
+       "symbol": "S/ ",
+       "crossed": false,
+       "type": "internetPrice",
+       "price": [
+        "8.50"
+       ]
+      }
+     ],
+     "availability": {
+      "homeDeliveryShipping": "",
+      "pickUpFromStoreShipping": "",
+      "internationalShipping": "",
+      "primeShipping": "",
+      "expressShipping": "Envío <b style='font-weight:700'>rápido</b>"
+     },
+     "expressDeliveryLimit": 0,
+     "variants": [
+      {
+       "type": "COLOR",
+       "options": []
+      },
+      {
+       "type": "SIZES",
+       "options": []
+      }
+     ],
+     "sellerId": "TOTTUS_PERU",
+     "sellerName": "Tottus",
+     "offeringId": "157271214",
+     "isBestSeller": false,
+     "isSponsored": false,
+     "GSCCategoryId": "",
+     "promotions": [],
+     "installmentsWithoutInterest": [],
+     "isFrequentProduct": false
+    }
+   ],
+   "alrededor": [
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-116902429\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"5.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  5.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--21%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-21%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"7.30\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  7.30  </span><span id=\"\" class=\"copy3 pri",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-121214526\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"5.80\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  5.80  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--27%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-27%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"7.90\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  7.90  </span><span id=\"\" class=\"copy3 pri",
+    "13542 csicon-my-list tottus\"></i></button></div></div></div><div class=\"jsx-1146123939 jsx-3413643269 pod-summary pod-summary-4_GRID tottus\"><div id=\"testId-pod-prices-116029481\" class=\"jsx-2054980935 prices prices-4_GRID\"><ol class=\"jsx-2054980935 ol-4_GRID pod-prices fa--prices li-separation\"><li data-internet-price=\"5.70\" class=\"jsx-2054980935 prices-0\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \">S/  5.70  </span><span id=\"\" class=\"copy10 primary medium jsx-233704000 normal       line-height-22 \"> <!-- -->UN</span> <div class=\"jsx-3475638340 discount-badge\"><span id=\"testId-Pod-badges--14%\" style=\"background-color:#19ce4d;color:#343e49\" class=\"jsx-3475638340 copy5 primary  jsx-233704000 bold         discount-badge-item\">-14%</span></div><div class=\"jsx-2054980935 price-extras\"></div></div></li><li data-normal-price=\"6.60\" class=\"jsx-2054980935 prices-1\"><div data-variant=\"DESKTOP_4_GRID\" class=\"jsx-2054980935 cmr-icon-container\"><span id=\"\" class=\"copy3 primary medium jsx-233704000 normal     crossed  line-height-17 \">S/  6.60  </span><span id=\"\" class=\"copy3 pri"
+   ]
+  }
+ }
+}
