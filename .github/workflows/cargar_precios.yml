@@ -5,15 +5,16 @@ on:
     - cron: "23 12 * * *"  # todos los días, 7:23 a. m. en Perú (GitHub usa la hora UTC)
   workflow_dispatch:       # a mano: pestaña Actions, botón "Run workflow"
 
-permissions:
-  contents: write  # para guardar los precios del día y el README
-
 concurrency: carga  # si se lanzan dos a la vez, la segunda espera
 
 jobs:
   cargar:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write  # para guardar los precios del día y el README
+    outputs:
+      con_databricks: ${{ secrets.DATABRICKS_HOST != '' && secrets.DATABRICKS_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -42,3 +43,24 @@ jobs:
           git add datos/precios README.md
           git diff --cached --quiet || git commit -m "Precios del $(TZ=America/Lima date +%Y-%m-%d)"
           git push
+
+  databricks:
+    needs: cargar
+    if: needs.cargar.outputs.con_databricks == 'true'  # sin esos dos secretos se omite y lo demás funciona igual
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: {}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: bronze
+          path: bronze
+      - uses: databricks/setup-cli@v1.34.0
+
+      - name: Enviar bronze y actualizar las tablas con notebooks/cargar_tablas.py
+        env:
+          DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+        run: |
+          databricks fs cp --recursive --overwrite bronze/ dbfs:/Volumes/workspace/canasta_bronze/archivos/respuestas/
+          databricks jobs run-now 795680580409891 -o json | jq -e '.state.result_state == "SUCCESS"'
