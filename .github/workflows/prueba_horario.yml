@@ -1,0 +1,12 @@
+name: Prueba de horario (se borra hoy)
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"  # cada 5 minutos, para ver si GitHub lanza algo solo en este repositorio
+
+jobs:
+  hora:
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: TZ=America/Lima date
