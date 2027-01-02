@@ -28,7 +28,7 @@ ARCHIVOS = f"/Volumes/{CATALOGO}/canasta_bronze/archivos"
 # MAGIC %md
 # MAGIC ## Tablas y configuración
 # MAGIC
-# MAGIC Crea lo que falte y actualiza `publicaciones` y `canasta` con los archivos de `config`.
+# MAGIC Crea lo que falte y actualiza `publicaciones` y `canastas` con los archivos de `config`.
 
 # COMMAND ----------
 
@@ -103,7 +103,7 @@ motor.guion(RAIZ / "sql/gold.sql")
 
 # COMMAND ----------
 
-TABLAS = ["canasta_bronze.respuestas", "canasta_silver.publicaciones", "canasta_silver.precios", "canasta_silver.rechazados", "canasta_silver.canasta",
+TABLAS = ["canasta_bronze.respuestas", "canasta_silver.publicaciones", "canasta_silver.precios", "canasta_silver.rechazados", "canasta_silver.canastas",
           "canasta_gold.costo_por_cantidad", "canasta_gold.historial_precios", "canasta_gold.packs", "canasta_gold.canasta_diaria"]
 display(spark.sql(" UNION ALL ".join(f"SELECT '{t}' AS tabla, COUNT(*) AS filas FROM {t}" for t in TABLAS)))
 
@@ -112,4 +112,4 @@ display(spark.sql(" UNION ALL ".join(f"SELECT '{t}' AS tabla, COUNT(*) AS filas 
 # MAGIC %sql
 # MAGIC SELECT * FROM canasta_gold.canasta_diaria
 # MAGIC WHERE fecha = (SELECT MAX(fecha) FROM canasta_gold.canasta_diaria)
-# MAGIC ORDER BY costo NULLS LAST
+# MAGIC ORDER BY grupo, costo NULLS LAST

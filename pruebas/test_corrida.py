@@ -6,8 +6,9 @@ from decimal import Decimal as D
 
 import correr
 
-PAGINAS = len(correr.leer_csv(correr.RAIZ / "config/publicaciones.csv"))
-CUADROS = sum(len(c["cantidades_cuadro"].split()) for c in correr.leer_csv(correr.RAIZ / "config/productos.csv")) * 5
+CONFIG = correr.RAIZ / "pruebas/config"
+PAGINAS = len(correr.leer_csv(CONFIG / "publicaciones.csv"))
+COSTOS = sum(len(c["cantidades"].split()) for c in correr.leer_csv(CONFIG / "productos.csv")) * 5
 
 
 def tiendas(respuestas, caidas=False):
@@ -33,9 +34,13 @@ def corre(copia, dia, respuestas):
 
 def test_dia_1_sin_red(copia):
     motor, _, _ = correr.correr(copia, sin_red=True)
-    assert motor.consultar("SELECT COUNT(*) n FROM canasta_gold.costo_por_cantidad")[0]["n"] == CUADROS
-    canasta = {c["tienda"]: c["costo"] for c in motor.consultar("SELECT * FROM canasta_gold.canasta_diaria")}
-    assert canasta == {"Makro": D("107.20"), "Tottus": D("107.30"), "Plaza Vea": D("108.80"), "Metro": D("111.30"), "Wong": None}
+    assert motor.consultar("SELECT COUNT(*) n FROM canasta_gold.costo_por_cantidad")[0]["n"] == COSTOS
+    canastas = {(c["grupo"], c["tienda"]): (c["costo"], c["pct_mas_caro"]) for c in motor.consultar("SELECT * FROM canasta_gold.canasta_diaria")}
+    assert {t: canastas["Canasta básica", t][0] for t in ("Makro", "Tottus", "Plaza Vea", "Metro", "Wong")} == {
+        "Makro": D("107.20"), "Tottus": D("107.30"), "Plaza Vea": D("108.80"), "Metro": D("111.30"), "Wong": None}
+    # Enlatados: 6 leches y 6 atunes. 22.90 + 33.00 en Makro; en Wong no está esa leche. 60.00 / 55.90 = 1.0733
+    assert canastas["Enlatados", "Makro"] == (D("55.90"), D("0.0")) and canastas["Enlatados", "Metro"] == (D("60.00"), D("7.3"))
+    assert canastas["Enlatados", "Wong"] == (None, None)
     packs = motor.consultar("SELECT * FROM canasta_gold.packs ORDER BY ahorro")
     assert len(packs) == 9 and (packs[0]["tienda"], packs[0]["unidades"], packs[0]["ahorro"], packs[0]["conviene"]) == ("Metro", 4, D("-0.40"), False)
 

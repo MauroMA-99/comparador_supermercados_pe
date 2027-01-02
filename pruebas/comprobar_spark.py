@@ -18,15 +18,15 @@ from canasta import gold, readme  # noqa: E402
 from canasta.motor import MotorDatabricks  # noqa: E402
 
 copia = Path(tempfile.mkdtemp()) / "copia"
-for carpeta in ("config", "sql"):
-    shutil.copytree(RAIZ / carpeta, copia / carpeta)
+shutil.copytree(RAIZ / "pruebas/config", copia / "config")
+shutil.copytree(RAIZ / "sql", copia / "sql")
 shutil.copytree(RAIZ / "pruebas/datos", copia / "datos/precios")
 motor, _, _ = correr.correr(copia, sin_red=True)
 # Segundo día inventado (5 % más caro) solo para comparar los cambios entre fechas.
 dia_2 = [{**f, "fecha": date(2027, 1, 2), "precio_total": round(f["precio_total"] * Decimal("1.05"), 2),
           "precio_unidad": round(f["precio_unidad"] * Decimal("1.05"), 4)} for f in motor.consultar("SELECT * FROM canasta_silver.precios")]
 motor.agregar("canasta_silver.precios", dia_2)
-productos = {p["producto"]: {"cantidades": [int(n) for n in p["cantidades_cuadro"].split()]} for p in correr.leer_csv(RAIZ / "config/productos.csv")}
+productos = {p["producto"]: {"cantidades": [int(n) for n in p["cantidades"].split()]} for p in correr.leer_csv(copia / "config/productos.csv")}
 gold.cargar(motor, date(2027, 1, 2), productos, list(readme.TIENDAS))
 
 almacen = tempfile.mkdtemp()
@@ -35,7 +35,7 @@ spark = (SparkSession.builder.master("local[2]").config("spark.ui.enabled", "fal
 spark.sparkContext.setLogLevel("ERROR")
 en_spark = MotorDatabricks(spark)
 en_spark.guion(RAIZ / "sql/tablas.sql")
-for tabla in ("canasta_silver.precios", "canasta_silver.canasta", "canasta_gold.costo_por_cantidad"):
+for tabla in ("canasta_silver.precios", "canasta_silver.canastas", "canasta_gold.costo_por_cantidad"):
     en_spark.agregar(tabla, motor.consultar(f"SELECT * FROM {tabla}"))
 en_spark.guion(RAIZ / "sql/gold.sql")
 

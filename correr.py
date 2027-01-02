@@ -39,9 +39,10 @@ def preparar(motor, raiz):
     productos = leer_csv(raiz / "config/productos.csv")
     motor.reemplazar("canasta_silver.publicaciones",
                      [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
-    motor.reemplazar("canasta_silver.canasta",
-                     [{"producto": p["producto"], "cantidad": int(p["cantidad_canasta"])} for p in productos if p["cantidad_canasta"]])
-    return publicaciones, {p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades_cuadro"].split()]} for p in productos}
+    canastas = [("Canasta básica", p["producto"], p["cantidad_canasta"]) for p in productos if p["cantidad_canasta"]]
+    canastas += [(p["grupo"], p["producto"], p["cantidad_grupo"]) for p in productos if p["grupo"]]
+    motor.reemplazar("canasta_silver.canastas", [{"grupo": g, "producto": p, "cantidad": int(n)} for g, p, n in canastas])
+    return publicaciones, {p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades"].split()]} for p in productos}
 
 
 def ultimas_cargas(motor):
@@ -109,6 +110,10 @@ if __name__ == "__main__":
             sys.exit("Ninguna página dio precio. El historial queda como estaba.")
     dias = motor.consultar("SELECT COUNT(DISTINCT fecha) AS dias, COUNT(*) AS filas FROM canasta_silver.precios")[0]
     print(f"historial: {dias['filas']} precios en {dias['dias']} día(s)")
+    grupo = None
     for c in motor.consultar("""SELECT * FROM canasta_gold.canasta_diaria
-                                WHERE fecha = (SELECT MAX(fecha) FROM canasta_gold.canasta_diaria) ORDER BY costo"""):
-        print(f"  {c['tienda']:<10}", f"S/ {c['costo']}  {c['cambio_pct']:+.2f} %" if c["completa"] else "incompleta")
+                                WHERE fecha = (SELECT MAX(fecha) FROM canasta_gold.canasta_diaria) ORDER BY grupo, costo"""):
+        if c["grupo"] != grupo:
+            grupo = c["grupo"]
+            print(grupo)
+        print(f"  {c['tienda']:<10}", f"S/ {c['costo']:>6}  {c['pct_mas_caro']:+.1f} % sobre el más barato" if c["completa"] else "le falta algún producto")
