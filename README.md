@@ -9,7 +9,7 @@
 
 **Ir a:** [Qué productos entran](#qué-productos-entran) · [Por tipo de artículo](#por-tipo-de-artículo) · [Producto por producto](#producto-por-producto) · [Según cuántos lleves](#según-cuántos-lleves) · [Cómo funciona](#cómo-funciona)
 
-<sub>Las imágenes tienen los precios del 1 de enero de 2027. Los cuadros se actualizan solos todos los días.</sub>
+**Todos los cuadros tienen los precios del 2 de enero de 2027.** Se vuelven a escribir solos en cada carga.
 
 ## Qué productos entran
 
@@ -19,81 +19,118 @@
 
 ## Por tipo de artículo
 
-<img src="docs/imagenes/grupos.webp" width="600" alt="Cada supermercado es el más barato en algo: menestras y enlatados en Makro, lácteos en Plaza Vea, galletas en Tottus, limpieza en Metro y Wong">
+Son 5 grupos de 5 productos. El monto es lo que pagas por los cinco juntos, con los precios del 2 de enero de 2027. El porcentaje es cuánto más caro sale frente al más barato.
 
-Son 5 grupos de 5 productos. El monto es lo que pagas por los cinco juntos. El porcentaje es cuánto más caro sale frente al más barato.
+| Grupo | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/arveja.svg" width="64" alt="Menestras"><br>[**Menestras**](#menestras) | 🟢 <b>30.80</b> | —<br><sub>tiene 4 de 5</sub> | 31.50<br><sub>+2.3 %</sub> | —<br><sub>tiene 2 de 5</sub> | 32.30<br><sub>+4.9 %</sub> |
+| <img src="docs/dibujos/leche.svg" width="64" alt="Lácteos"><br>[**Lácteos**](#lácteos) | 74.30<br><sub>+2.8 %</sub> | 🟢 <b>72.30</b> | 87.90<br><sub>+21.6 %</sub> | 79.50<br><sub>+10.0 %</sub> | 87.90<br><sub>+21.6 %</sub> |
+| <img src="docs/dibujos/atun.svg" width="64" alt="Enlatados"><br>[**Enlatados**](#enlatados) | 🟢 <b>90.40</b> | 93.10<br><sub>+3.0 %</sub> | 95.10<br><sub>+5.2 %</sub> | 93.90<br><sub>+3.9 %</sub> | 96.10<br><sub>+6.3 %</sub> |
+| <img src="docs/dibujos/galletas-de-soda.svg" width="64" alt="Galletas"><br>[**Galletas**](#galletas) | 27.80<br><sub>+6.9 %</sub> | 26.20<br><sub>+0.8 %</sub> | 28.10<br><sub>+8.1 %</sub> | 🟢 <b>26.00</b> | 28.10<br><sub>+8.1 %</sub> |
+| <img src="docs/dibujos/lejia.svg" width="64" alt="Limpieza"><br>[**Limpieza**](#limpieza) | 113.30<br><sub>+3.6 %</sub> | 118.00<br><sub>+7.9 %</sub> | 🟢 <b>109.40</b> | 130.30<br><sub>+19.1 %</sub> | 🟢 <b>109.40</b> |
+
+🟢 lo más barato de la fila &nbsp;·&nbsp; «tiene 4 de 5»: le falta algún producto, así que no lleva total
 
 **Por qué esos productos:** de cada tipo entró el más vendido que está en los cinco supermercados. El orden de ventas es el que dan las webs de Makro, Plaza Vea, Metro y Wong. Las excepciones se explican en cada grupo.
 
-**Así va hoy:**
-
-| Grupo | El más barato | El más caro |
-|:--|:--|:--|
-| **Menestras** | Makro<br>S/ 30.80 | Wong<br>S/ 32.30 <sub>(+4.9 %)</sub> |
-| **Lácteos** | Plaza Vea<br>S/ 72.30 | Metro y Wong<br>S/ 87.90 <sub>(+21.6 %)</sub> |
-| **Enlatados** | Makro<br>S/ 90.40 | Wong<br>S/ 96.10 <sub>(+6.3 %)</sub> |
-| **Galletas** | Tottus<br>S/ 26.00 | Metro y Wong<br>S/ 28.10 <sub>(+8.1 %)</sub> |
-| **Limpieza** | Metro y Wong<br>S/ 109.40 | Tottus<br>S/ 130.30 <sub>(+19.1 %)</sub> |
-
-<sub>Solo cuentan los supermercados que tienen los cinco productos ese día.</sub>
-
 ### Menestras
 
-<img src="docs/imagenes/menestras.webp" width="600" alt="Precio de cinco menestras Costeño en cinco supermercados">
+| Producto | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/arveja.svg" width="64" alt="Arveja partida Costeño, 500 g"><br><b>Arveja partida</b><br><sub>Costeño, 500 g</sub> | 🟢 <b>3.60</b> | 🟢 <b>3.60</b> | 3.80 | 3.70 | 3.90 |
+| <img src="docs/dibujos/lenteja.svg" width="64" alt="Lenteja Costeño, 500 g"><br><b>Lenteja</b><br><sub>Costeño, 500 g</sub> | 5.40 | 🟢 <b>4.90</b> | 5.20 | —<br><sub>no está en su web</sub> | 5.50 |
+| <img src="docs/dibujos/frijol-canario.svg" width="64" alt="Frijol canario Costeño, 500 g"><br><b>Frijol canario</b><br><sub>Costeño, 500 g</sub> | 🟢 <b>7.90</b> | 🟢 <b>7.90</b> | 8.50 | —<br><sub>no está en su web</sub> | 8.50 |
+| <img src="docs/dibujos/garbanzo.svg" width="64" alt="Garbanzo Costeño, 500 g"><br><b>Garbanzo</b><br><sub>Costeño, 500 g</sub> | 6.90 | 7.40 | 🟢 <b>6.50</b> | 7.40 | 🟢 <b>6.50</b> |
+| <img src="docs/dibujos/pallar.svg" width="64" alt="Pallar Costeño, 500 g"><br><b>Pallar</b><br><sub>Costeño, 500 g</sub> | 🟢 <b>7.00</b> | —<br><sub>agotado</sub> | 7.50 | —<br><sub>no está en su web</sub> | 7.90 |
+| <b>Los cinco juntos</b> | 🟢 <b>30.80</b> | —<br><sub>tiene 4 de 5</sub> | 31.50<br><sub>+2.3 %</sub> | —<br><sub>tiene 2 de 5</sub> | 32.30<br><sub>+4.9 %</sub> |
 
-**Qué entró:** arveja partida, lenteja, frijol canario, garbanzo y pallar, todos Costeño de 500 g.
-
-**Por qué:** Costeño es la marca que más veces sale primera en ventas. Tottus solo tiene la arveja y el garbanzo, por eso no lleva total.
+**Por qué estos:** Costeño es la marca que más veces sale primera en ventas. Tottus solo tiene la arveja y el garbanzo, por eso no lleva total.
 
 ### Lácteos
 
-<img src="docs/imagenes/lacteos.webp" width="600" alt="Precio de cinco lácteos en cinco supermercados">
+| Producto | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/leche-6.svg" width="64" alt="Leche Gloria reconstituida entera (lata azul), 390 g"><br><b>Leche (6 latas)</b><br><sub>Gloria, 390 g</sub> | 🟢 <b>22.90</b><br><sub>3.82 c/u</sub> | 🟢 <b>22.90</b><br><sub>3.82 c/u ↓</sub> | 24.60<br><sub>4.10 c/u ↓</sub> | 23.30<br><sub>3.88 c/u ↓</sub> | 24.60<br><sub>4.10 c/u ↓</sub> |
+| <img src="docs/dibujos/queso.svg" width="64" alt="Queso edam Braedt, 440 g"><br><b>Queso edam</b><br><sub>Braedt, 440 g</sub> | 19.60 | 🟢 <b>17.30</b> | 28.50 | 19.60 | 28.50 |
+| <img src="docs/dibujos/yogurt.svg" width="64" alt="Yogurt Gloria fresa, 1.6 kg"><br><b>Yogurt de fresa</b><br><sub>Gloria, 1.6 kg</sub> | 🟢 <b>9.00</b> | 9.20 | 9.90 | 9.20 | 9.90 |
+| <img src="docs/dibujos/mantequilla.svg" width="64" alt="Mantequilla Gloria, 350 g"><br><b>Mantequilla</b><br><sub>Gloria, 350 g</sub> | 🟢 <b>16.30</b> | 16.90 | 17.90 | 21.50 | 17.90 |
+| <img src="docs/dibujos/leche-condensada.svg" width="64" alt="Leche condensada Nestlé, 393 g"><br><b>Leche condensada</b><br><sub>Nestlé, 393 g</sub> | 6.50 | 6.00 | 7.00 | 🟢 <b>5.90</b> | 7.00 |
+| <b>Los cinco juntos</b> | 74.30<br><sub>+2.8 %</sub> | 🟢 <b>72.30</b> | 87.90<br><sub>+21.6 %</sub> | 79.50<br><sub>+10.0 %</sub> | 87.90<br><sub>+21.6 %</sub> |
 
-**Qué entró:** queso edam Braedt (440 g), yogurt de fresa Gloria (1.6 kg), mantequilla Gloria (350 g), leche Gloria de lata azul (6 latas de 390 g) y leche condensada Nestlé (393 g).
-
-**Por qué:** es el más vendido de cada tipo. En queso, Braedt y Laive van parejos y entró Braedt. Con Laive, el más barato del grupo sería Makro.
+**Por qué estos:** es el más vendido de cada tipo. En queso, Braedt y Laive van parejos y entró Braedt. El 1 de enero, con Laive, el más barato del grupo habría sido Makro.
 
 ### Enlatados
 
-<img src="docs/imagenes/enlatados.webp" width="600" alt="Precio de cinco enlatados en cinco supermercados">
+| Producto | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/atun-6.svg" width="64" alt="Filete de atún Florida en aceite vegetal, 140 g"><br><b>Filete de atún (6 latas)</b><br><sub>Florida, 140 g</sub> | 🟢 <b>33.00</b><br><sub>5.50 c/u</sub> | 35.40<br><sub>5.90 c/u</sub> | 34.80<br><sub>5.80 c/u</sub> | 34.80<br><sub>5.80 c/u</sub> | 35.40<br><sub>5.90 c/u</sub> |
+| <img src="docs/dibujos/trozos-de-atun-6.svg" width="64" alt="Trozos de atún Primor en aceite vegetal, 140 g"><br><b>Trozos de atún (6 latas)</b><br><sub>Primor, 140 g</sub> | 🟢 <b>29.80</b><br><sub>4.97 c/u</sub> | 30.60<br><sub>5.10 c/u</sub> | 31.20<br><sub>5.20 c/u ↓</sub> | 31.50<br><sub>5.25 c/u ↓</sub> | 30.90<br><sub>5.15 c/u ↓</sub> |
+| <img src="docs/dibujos/duraznos.svg" width="64" alt="Duraznos en mitades Aconcagua, 822 g"><br><b>Duraznos</b><br><sub>Aconcagua, 822 g</sub> | 9.90 | 🟢 <b>8.70</b> | 🟢 <b>8.70</b> | 9.10 | 9.40 |
+| <img src="docs/dibujos/pina.svg" width="64" alt="Piña en rodajas Arica, 565 g"><br><b>Piña</b><br><sub>Arica, 565 g</sub> | 🟢 <b>8.90</b> | 🟢 <b>8.90</b> | 9.90 | 9.00 | 9.90 |
+| <img src="docs/dibujos/choclo.svg" width="64" alt="Choclo desgranado Valle Fértil, 432 g"><br><b>Choclo</b><br><sub>Valle Fértil, 432 g</sub> | 🟢 <b>8.80</b> | 9.50 | 10.50 | 9.50 | 10.50 |
+| <b>Los cinco juntos</b> | 🟢 <b>90.40</b> | 93.10<br><sub>+3.0 %</sub> | 95.10<br><sub>+5.2 %</sub> | 93.90<br><sub>+3.9 %</sub> | 96.10<br><sub>+6.3 %</sub> |
 
-**Qué entró:** filete de atún Florida y trozos de atún Primor (6 latas de 140 g de cada uno), duraznos Aconcagua (822 g), piña Arica (565 g) y choclo Valle Fértil (432 g).
-
-**Por qué:** el grated de atún no entró porque Tottus y Wong no lo tienen en su web. Los atunes van de a 6 latas porque Makro solo los vende en pack.
+**Por qué estos:** el grated de atún no entró porque Tottus y Wong no lo tienen en su web. Los atunes van de a 6 latas porque Makro solo los vende en pack.
 
 ### Galletas
 
-<img src="docs/imagenes/galletas.webp" width="600" alt="Precio de cinco galletas en cinco supermercados">
+| Producto | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/galletas-de-soda.svg" width="64" alt="Galletas de soda San Jorge, 7 paquetes"><br><b>Soda San Jorge</b><br><sub>7 paquetes</sub> | 3.80 | 3.80 | 3.90 | 🟢 <b>3.60</b> | 3.90 |
+| <img src="docs/dibujos/galletas-saladas.svg" width="64" alt="Galletas saladas Ritz, 6 paquetes"><br><b>Ritz</b><br><sub>6 paquetes</sub> | 4.40 | 4.30 | 4.40 | 🟢 <b>4.20</b> | 4.40 |
+| <img src="docs/dibujos/galletas-de-vainilla.svg" width="64" alt="Galletas de vainilla Field, 6 paquetes"><br><b>Vainilla Field</b><br><sub>6 paquetes</sub> | 5.00 | 4.90 | 4.90 | 🟢 <b>4.80</b> | 4.90 |
+| <img src="docs/dibujos/galletas-de-chocolate.svg" width="64" alt="Galletas Oreo original, 12 paquetes"><br><b>Oreo</b><br><sub>12 paquetes</sub> | 9.90 | 🟢 <b>8.50</b> | 10.00 | 8.70 | 10.00 |
+| <img src="docs/dibujos/galletas-de-naranja.svg" width="64" alt="Galletas Tentación naranja, 6 paquetes"><br><b>Tentación</b><br><sub>6 paquetes</sub> | 🟢 <b>4.70</b> | 🟢 <b>4.70</b> | 4.90 | 🟢 <b>4.70</b> | 4.90 |
+| <b>Los cinco juntos</b> | 27.80<br><sub>+6.9 %</sub> | 26.20<br><sub>+0.8 %</sub> | 28.10<br><sub>+8.1 %</sub> | 🟢 <b>26.00</b> | 28.10<br><sub>+8.1 %</sub> |
 
-**Qué entró:** soda San Jorge (7 paquetes), salada Ritz (6), vainilla Field (6), chocolate Oreo (12) y naranja Tentación (6).
-
-**Por qué:** es la más vendida de cada sabor.
+**Por qué estos:** es la más vendida de cada sabor.
 
 ### Limpieza
 
-<img src="docs/imagenes/limpieza.webp" width="600" alt="Precio de cinco productos de limpieza en cinco supermercados">
+| Producto | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/lejia.svg" width="64" alt="Lejía Clorox Tradicional, 4 kg"><br><b>Lejía</b><br><sub>Clorox, 4 kg</sub> | 10.40 | 🟢 <b>10.10</b> | 11.40 | 10.30 | 11.40 |
+| <img src="docs/dibujos/detergente-en-polvo.svg" width="64" alt="Detergente en polvo Bolívar Cuidado Total Floral, 730 g"><br><b>Detergente Bolívar</b><br><sub>730 g</sub> | 9.50 | 9.50 | 9.50 | 🟢 <b>9.40</b> | 9.50 |
+| <img src="docs/dibujos/detergente-liquido.svg" width="64" alt="Detergente líquido Ariel Limpieza Profunda, 3.7 L"><br><b>Ariel líquido</b><br><sub>3.7 L</sub> | 67.90 | 71.90 | 🟢 <b>59.90</b> | 80.90 | 🟢 <b>59.90</b> |
+| <img src="docs/dibujos/lavavajilla-en-pasta.svg" width="64" alt="Lavavajilla en pasta Sapolio limón, 800 g"><br><b>Lavavajilla Sapolio</b><br><sub>800 g</sub> | 🟢 <b>5.50</b> | 6.60 | 6.70 | 6.70 | 6.70 |
+| <img src="docs/dibujos/suavizante-en-bolsa.svg" width="64" alt="Suavizante Suavitel Fresca Primavera, 2.3 L"><br><b>Suavizante Suavitel</b><br><sub>2.3 L</sub> | 20.00 | 🟢 <b>19.90</b> | 21.90 | 23.00 | 21.90 |
+| <b>Los cinco juntos</b> | 113.30<br><sub>+3.6 %</sub> | 118.00<br><sub>+7.9 %</sub> | 🟢 <b>109.40</b> | 130.30<br><sub>+19.1 %</sub> | 🟢 <b>109.40</b> |
 
-**Qué entró:** lejía Clorox (4 kg), detergente en polvo Bolívar (730 g), detergente líquido Ariel (3.7 L), lavavajilla Sapolio (800 g) y suavizante Suavitel (2.3 L).
-
-**Por qué:** la lejía Sapolio de 4.5 kg y el detergente líquido Bolívar de 3 L se venden más, pero Tottus no los tiene. Entraron Clorox y Ariel. El Ariel decide el grupo: sin él, el más barato sería Makro.
+**Por qué estos:** la lejía Sapolio de 4.5 kg y el detergente líquido Bolívar de 3 L se venden más, pero Tottus no los tiene. Entraron Clorox y Ariel. El Ariel pesa mucho en el total: el 1 de enero, sin él, el más barato habría sido Makro.
 
 ## Producto por producto
 
-<img src="docs/imagenes/productos.webp" width="600" alt="La misma avena cuesta 33 % más según dónde la compres: precio de 15 productos en cinco supermercados">
+Son 15 productos de despensa y limpieza, una unidad de cada uno, con los precios del 2 de enero de 2027. Van de mayor a menor diferencia entre el más barato y el más caro. En 9 de ellos pasa de 10 %.
 
-Son 15 productos de despensa y limpieza, una unidad de cada uno. En 9 de ellos, la diferencia entre el más barato y el más caro pasa de 10 %.
+**La mayor diferencia.** Avena Quaker: S/ 10.90 en Makro y S/ 14.50 en Metro y Wong.
+
+| 1 unidad | <img src="https://plazavea.vteximg.com.br/arquivos/logo-makro-blue-inactive.svg" width="84" alt="Makro"> | <img src="https://plazavea.vteximg.com.br/arquivos/LogoPlazaVeaV2.svg" width="84" alt="Plaza Vea"> | <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/Logo_Metro_Cencosud.png" width="54" alt="Metro"> | <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Tottus.png" width="92" alt="Tottus"> | <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Logo_Wong_Cencosud.png" width="54" alt="Wong"> | Diferencia |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| <img src="docs/dibujos/avena.svg" width="64" alt="Avena Quaker Tradicional, 900 g"><br><b>Avena</b><br><sub>Quaker, 900 g</sub> | 🟢 <b>10.90</b> | 11.50 | 14.50 | 12.50 | 14.50 | <b>33 %</b> |
+| <img src="docs/dibujos/detergente-grande.svg" width="64" alt="Detergente Ace Limpieza Completa, 1.7 kg"><br><b>Detergente</b><br><sub>Ace, 1.7 kg</sub> | 🟢 <b>21.90</b> | 25.90 | 25.90 | 25.90 | 25.90 | <b>18 %</b> |
+| <img src="docs/dibujos/cocoa.svg" width="64" alt="Milo, 700 g"><br><b>Milo</b><br><sub>700 g</sub> | 26.90 | 🟢 <b>26.80</b> | 31.60 | 🟢 <b>26.80</b> | 31.60 | <b>18 %</b> |
+| <img src="docs/dibujos/aceite.svg" width="64" alt="Aceite Primor Clásico, 1.8 L"><br><b>Aceite</b><br><sub>Primor, 1.8 L</sub> | 🟢 <b>17.00</b> | 17.10 | 17.50 | 17.90 | 19.90 | <b>17 %</b> |
+| <img src="docs/dibujos/lavavajilla.svg" width="64" alt="Lavavajilla Ayudín 3X Poder, 900 ml"><br><b>Lavavajilla</b><br><sub>Ayudín, 900 ml</sub> | 🟢 <b>15.90</b> | 18.60 | 16.60 | 18.40 | 18.60 | <b>17 %</b> |
+| <img src="docs/dibujos/cafe.svg" width="64" alt="Café Nescafé Tradición, 230 g"><br><b>Café</b><br><sub>Nescafé, 230 g</sub> | 🟢 <b>28.50</b> | 🟢 <b>28.50</b> | 32.40 | 🟢 <b>28.50</b> | 32.40 | <b>14 %</b> |
+| <img src="docs/dibujos/lejia.svg" width="64" alt="Lejía Clorox Tradicional, 4 kg"><br><b>Lejía</b><br><sub>Clorox, 4 kg</sub> | 10.40 | 🟢 <b>10.10</b> | 11.40 | 10.30 | 11.40 | <b>13 %</b> |
+| <img src="docs/dibujos/leche.svg" width="64" alt="Leche Gloria reconstituida entera (lata azul), 390 g"><br><b>Leche</b><br><sub>Gloria, 390 g</sub> | —<br><sub>solo pack de 6</sub> | 4.00 | 4.50 | 🟢 <b>3.99</b> | 4.50 | <b>13 %</b> |
+| <img src="docs/dibujos/papel-higienico.svg" width="64" alt="Papel higiénico Suave Cuidado Completo, 12 rollos"><br><b>Papel higiénico</b><br><sub>Suave, 12 rollos</sub> | 26.50 | 24.80 | 24.21 | 24.21 | 🟢 <b>23.67</b> | <b>12 %</b> |
+| <img src="docs/dibujos/limpiador.svg" width="64" alt="Limpiador Poett Frescura de Lavanda, 4.5 L"><br><b>Limpiador</b><br><sub>Poett, 4.5 L</sub> | 17.30 | 16.60 | 17.90 | 🟢 <b>16.30</b> | 17.90 | <b>10 %</b> |
+| <img src="docs/dibujos/fideos.svg" width="64" alt="Fideos Don Vittorio spaghetti, 950 g"><br><b>Fideos</b><br><sub>Don Vittorio, 950 g</sub> | 5.20 | 5.00 | 5.20 | 🟢 <b>4.80</b> | 5.20 | <b>8 %</b> |
+| <img src="docs/dibujos/suavizante.svg" width="64" alt="Suavizante Downy Intense Floral, 2.6 L"><br><b>Suavizante</b><br><sub>Downy, 2.6 L</sub> | 25.90 | 🟢 <b>24.90</b> | 26.90 | 🟢 <b>24.90</b> | 26.90 | <b>8 %</b> |
+| <img src="docs/dibujos/arroz.svg" width="64" alt="Arroz Extra Costeño, 5 kg"><br><b>Arroz</b><br><sub>Costeño, 5 kg</sub> | 23.90 | 23.70 | 23.90 | 🟢 <b>22.40</b> | 23.90 | <b>7 %</b> |
+| <img src="docs/dibujos/mayonesa.svg" width="64" alt="Mayonesa AlaCena, 475 g"><br><b>Mayonesa</b><br><sub>AlaCena, 475 g</sub> | 12.90 | 12.40 | 12.90 | 🟢 <b>12.10</b> | 12.90 | <b>7 %</b> |
+| <img src="docs/dibujos/atun.svg" width="64" alt="Filete de atún Florida en aceite vegetal, 140 g"><br><b>Filete de atún</b><br><sub>Florida, 140 g</sub> | —<br><sub>solo pack de 6</sub> | 5.90 | 🟢 <b>5.80</b> | 🟢 <b>5.80</b> | 5.90 | <b>2 %</b> |
 
 ## Según cuántos lleves
 
-<img src="docs/imagenes/leche.webp" width="600" alt="La misma leche Gloria, a S/ 3.71 o a S/ 4.50 la lata, según dónde la compres y cuántas lleves">
+La misma lata de leche Gloria cuesta S/ 4.50 en Metro y Wong si llevas una, y S/ 3.71 en Makro si llevas 12.
 
-La misma lata cuesta S/ 4.50 suelta en Metro y Wong, y S/ 3.71 en el pack de 12 de Makro.
-
-Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los 37 del proyecto. Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad, combinando unidades sueltas, packs y precios por cantidad.
+Aquí están **los 10 productos más vendidos** de los 37 del proyecto, con los precios del 2 de enero de 2027. Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad, combinando unidades sueltas, packs y precios por cantidad.
 
 🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más
 
-**Ir a:** [Leche](#leche-gloria-reconstituida-entera-lata-azul-390-g) · [Fideos](#fideos-don-vittorio-spaghetti-950-g) · [Soda San Jorge](#galletas-de-soda-san-jorge-7-paquetes) · [Mantequilla](#mantequilla-gloria-350-g) · [Duraznos](#duraznos-en-mitades-aconcagua-822-g) · [Lenteja](#lenteja-costeño-500-g) · [Leche condensada](#leche-condensada-nestlé-393-g) · [Atún](#filete-de-atún-florida-en-aceite-vegetal-140-g) · [Arroz](#arroz-extra-costeño-5-kg) · [Mayonesa](#mayonesa-alacena-475-g)
+**Ir a:** [Leche](#leche-gloria-reconstituida-entera-lata-azul-390-g) · [Fideos](#fideos-don-vittorio-spaghetti-950-g) · [Soda San Jorge](#galletas-de-soda-san-jorge-7-paquetes) · [Mantequilla](#mantequilla-gloria-350-g) · [Duraznos](#duraznos-en-mitades-aconcagua-822-g) · [Lenteja](#lenteja-costeño-500-g) · [Leche condensada](#leche-condensada-nestlé-393-g) · [Filete de atún](#filete-de-atún-florida-en-aceite-vegetal-140-g) · [Arroz](#arroz-extra-costeño-5-kg) · [Mayonesa](#mayonesa-alacena-475-g)
 
 <sub>En el celular, desliza cada cuadro hacia un lado para ver las cinco tiendas.</sub>
 
@@ -204,7 +241,15 @@ Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los 37 d
 
 ## Cómo funciona
 
-<img src="docs/imagenes/recorrido.webp" width="600" alt="Recorrido de un precio: GitHub Actions, bronze, silver, gold y el resultado">
+Así viaja un precio, de la web de la tienda al cuadro que lees:
+
+| Paso | Qué hace | Ejemplo: mayonesa AlaCena en Metro |
+|:--|:--|:--|
+| **GitHub Actions**<br><sub>Python</sub> | Abre las 211 páginas de producto, sin que nadie lo lance. | |
+| **Bronze**<br><sub>crudo</sub> | Guarda la respuesta tal como llega. | `{"Price": 12.9, "ListPrice": 14.0}` |
+| **Silver**<br><sub>limpio</sub> | Saca un precio limpio por cada cantidad. | 1 unidad: 12.90<br>pack de 2: 28.00 |
+| **Gold**<br><sub>calculado</sub> | Calcula lo mínimo que pagas. | 2 mayonesas: 25.80, sueltas |
+| **Resultado**<br><sub>publicado</sub> | El cuadro del día en este README y el historial en Databricks. | |
 
 Todos los días, cerca de la 1 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. Si se atrasa o una tienda no responde, lo intenta otra vez a las 2, 3 y 4 a. m. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 

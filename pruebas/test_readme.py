@@ -36,12 +36,27 @@ def test_enlaces_e_imagenes_del_readme(tmp_path):
     assert set(re.findall(r"\]\((#[^)]+)\)", texto)) <= titulos
     for ruta in re.findall(r'(?:src="|\]\()(?!https?:|#)([^")]+)', texto):
         assert (correr.RAIZ / ruta).exists(), ruta
-    assert texto.count("| Llevas |") == 10
+    assert [texto.count(f"| {t} |") for t in ("Llevas", "Producto", "Grupo", "1 unidad")] == [10, 5, 1, 1]
+    assert ".webp" not in texto  # los precios van en texto, para que cambien en cada carga
 
 
-def test_resumen_de_grupos():
-    fila = lambda tienda, costo, pct: {"grupo": "Limpieza", "tienda": tienda, "costo": costo, "completa": costo is not None, "pct_mas_caro": pct}
-    filas = [fila("Wong", D("109.40"), D("0.0")), fila("Metro", D("109.40"), D("0.0")), fila("Tottus", D("130.30"), D("19.1")), fila("Makro", None, None)]
-    ultima = readme.resumen_de_grupos(filas).splitlines()[-1]
-    assert ultima == "| **Limpieza** | Metro y Wong<br>S/\u00a0109.40 | Tottus<br>S/\u00a0130.30 <sub>(+19.1\u00a0%)</sub> |"
-    assert "sin datos completos" in readme.resumen_de_grupos([fila("Makro", None, None)])
+def test_totales_de_un_grupo():
+    fila = lambda costo, pct: {"costo": costo, "completa": costo is not None, "pct_mas_caro": pct}
+    canasta = {"Makro": fila(None, None), "Plaza Vea": fila(D("118.00"), D("7.9")), "Metro": fila(D("109.40"), D("0.0")),
+               "Tottus": fila(D("109.44"), D("0.0")), "Wong": fila(D("109.40"), D("0.0"))}
+    assert [c.replace("\u00a0", " ") for c in readme.totales(canasta, {"Makro": 4}, 5)] == [
+        "—<br><sub>tiene 4 de 5</sub>", "118.00<br><sub>+7.9 %</sub>", "🟢 <b>109.40</b>", "109.44<br><sub>+0.0 %</sub>", "🟢 <b>109.40</b>"]
+
+
+def test_celda_dice_por_que_no_hay_precio():
+    fila = {"costo_total": None, "cantidad": 1}
+    celdas = [readme.celda(fila, False, None), readme.celda(fila, True, None, agotado=True),
+              readme.celda(fila, True, None), readme.celda(fila, True, (6, D("3.82")))]
+    assert [re.search("<sub>(.+)</sub>", c)[1].replace("\u00a0", " ") for c in celdas] == [
+        "no está en su web", "agotado", "sin dato hoy", "solo pack de 6"]
+
+
+def test_precio_en_nombra_a_todas_las_que_empatan():
+    costos = {"Wong": D("14.50"), "Metro": D("14.50"), "Makro": D("10.90")}
+    assert readme.precio_en(costos, max).replace("\u00a0", " ") == "S/ 14.50 en Metro y Wong"
+    assert readme.precio_en({}, min) == "sin dato"

@@ -4,9 +4,15 @@
 
 Los precios pasan por tres capas: bronze, silver y gold. Cada una parte de lo que dejó la anterior y lo entrega más listo para usar. A este orden se le llama [arquitectura medallion](https://docs.databricks.com/aws/en/lakehouse/medallion).
 
-<p><img src="docs/capas.svg" width="520" alt="Recorrido de un precio: las cinco tiendas en línea, bronze, silver, gold y el README"></p>
+| Paso | Qué pasa | Ejemplo: aceite Primor Clásico 1.8 L en Makro |
+|:--|:--|:--|
+| **Tiendas en línea** | Se abre cada página de Makro, Plaza Vea, Metro, Tottus y Wong. | |
+| **Bronze** | Se guarda la respuesta de la tienda, sin tocar. | `{"Price": 17.0, … "Value": "0.80"}` |
+| **Silver** | Se revisa y se pasa a precios limpios, con un mismo formato. | 1 botella: 17.00<br>3 botellas: 48.60 (16.20 c/u) |
+| **Gold** | Se calcula lo mínimo que pagas por cada cantidad. | 1 botella: 17.00<br>2 botellas: 34.00<br>3 botellas: 48.60 |
+| **README** | Se publican los cuadros, con lo más barato marcado. | |
 
-Aquí está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 11:13 p. m. Si un ejemplo es inventado, lo dice.
+Aquí está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 11:13 p. m. Son ejemplos fijos, para explicar cada columna: los precios del día están en el [README](README.md). Si un ejemplo es inventado, lo dice.
 
 Cuatro palabras que se repiten:
 
@@ -475,7 +481,10 @@ Las mismas tablas existen en Databricks, con los mismos nombres. Las llena [`not
 
 No hace falta tocar el código:
 
-1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, dibujo (un archivo de [`docs/dibujos`](docs/dibujos), sin el `.svg`) y las cantidades que se comparan. Con un número en `orden_cuadro`, su cuadro sale en el README; sin número, solo se guardan sus precios.
+1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, marca, dibujo (un archivo de [`docs/dibujos`](docs/dibujos), sin el `.svg`) y las cantidades que se comparan. Otras tres columnas deciden dónde sale en el README. Si van vacías, solo se guardan sus precios:
+   - `grupo`: en el cuadro de ese grupo, como Menestras.
+   - `en_lista`: con `sí`, en la comparación producto por producto.
+   - `orden_cuadro`: con un número, tiene su propio cuadro por cantidad.
 2. Una fila por cada página en [`config/publicaciones.csv`](config/publicaciones.csv): tienda, unidades por pack, peso, código de barras y dirección.
 
 Cada página lleva su propio código de barras, porque algunas tiendas usan otro para el mismo producto.

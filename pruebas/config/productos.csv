@@ -1,6 +1,6 @@
-producto,corto,titulo,singular,plural,cantidades,orden_cuadro,cantidad_canasta,grupo,cantidad_grupo,dibujo
-Arroz Extra Costeño,Arroz,"Arroz Extra Costeño, 5 kg",bolsa,bolsas,1 2 3,2,1,Menestras,1,arroz
-Aceite Primor Clásico,Aceite,"Aceite Primor Clásico, 1.8 L",botella,botellas,1 2 3,,1,,,aceite
-Fideos Don Vittorio spaghetti,Fideos,"Fideos Don Vittorio spaghetti, 950 g",bolsa,bolsas,1 2 3 6,,2,Menestras,3,fideos
-Leche evaporada entera Gloria,Leche,"Leche evaporada entera Gloria, 390 g",lata,latas,1 2 3 6 12,1,6,Enlatados,6,leche
-Filete de atún Florida en aceite vegetal,Atún,"Filete de atún Florida en aceite vegetal, 140 g",lata,latas,1 2 3 6 12,,6,Enlatados,6,atun
+producto,corto,marca,titulo,singular,plural,cantidades,orden_cuadro,en_lista,cantidad_canasta,grupo,cantidad_grupo,dibujo
+Arroz Extra Costeño,Arroz,Costeño,"Arroz Extra Costeño, 5 kg",bolsa,bolsas,1 2 3,2,sí,1,Menestras,1,arroz
+Aceite Primor Clásico,Aceite,Primor,"Aceite Primor Clásico, 1.8 L",botella,botellas,1 2 3,,sí,1,,,aceite
+Fideos Don Vittorio spaghetti,Fideos,Don Vittorio,"Fideos Don Vittorio spaghetti, 950 g",bolsa,bolsas,1 2 3 6,,sí,2,Menestras,3,fideos
+Leche evaporada entera Gloria,Leche,Gloria,"Leche evaporada entera Gloria, 390 g",lata,latas,1 2 3 6 12,1,sí,6,Enlatados,6,leche
+Filete de atún Florida en aceite vegetal,Filete de atún,Florida,"Filete de atún Florida en aceite vegetal, 140 g",lata,latas,1 2 3 6 12,,sí,6,Enlatados,6,atun

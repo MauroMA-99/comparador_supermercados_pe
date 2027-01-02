@@ -1,38 +1,38 @@
-producto,corto,titulo,singular,plural,cantidades,orden_cuadro,cantidad_canasta,grupo,cantidad_grupo,dibujo
-Arroz Extra Costeño,Arroz,"Arroz Extra Costeño, 5 kg",bolsa,bolsas,1 2 3,9,1,,,arroz
-Aceite Primor Clásico,Aceite,"Aceite Primor Clásico, 1.8 L",botella,botellas,1 2 3,,1,,,aceite
-Fideos Don Vittorio spaghetti,Fideos,"Fideos Don Vittorio spaghetti, 950 g",bolsa,bolsas,1 2 3 6,2,2,,,fideos
-Leche reconstituida entera Gloria,Leche,"Leche Gloria reconstituida entera (lata azul), 390 g",lata,latas,1 2 3 6 12,1,6,Lácteos,6,leche
-Filete de atún Florida en aceite vegetal,Atún,"Filete de atún Florida en aceite vegetal, 140 g",lata,latas,1 2 3 6 12,8,6,Enlatados,6,atun
-Avena Quaker Tradicional,Avena,"Avena Quaker Tradicional, 900 g",bolsa,bolsas,1 2 3,,,,,avena
-Café Nescafé Tradición,Café,"Café Nescafé Tradición, 230 g",bolsa,bolsas,1 2 3,,,,,cafe
-Mayonesa AlaCena,Mayonesa,"Mayonesa AlaCena, 475 g",bolsa,bolsas,1 2 3,10,,,,mayonesa
-Milo,Milo,"Milo, 700 g",bolsa,bolsas,1 2 3,,,,,cocoa
-Papel higiénico Suave Cuidado Completo,Papel higiénico,"Papel higiénico Suave Cuidado Completo, 12 rollos",paquete,paquetes,1 2 3,,,,,papel-higienico
-Detergente Ace Limpieza Completa,Detergente,"Detergente Ace Limpieza Completa, 1.7 kg",bolsa,bolsas,1 2 3,,,,,detergente-grande
-Lavavajilla Ayudín 3X Poder,Lavavajilla,"Lavavajilla Ayudín 3X Poder, 900 ml",botella,botellas,1 2 3,,,,,lavavajilla
-Lejía Clorox Tradicional,Lejía,"Lejía Clorox Tradicional, 4 kg",botella,botellas,1 2 3,,,Limpieza,1,lejia
-Limpiador Poett Frescura de Lavanda,Limpiador,"Limpiador Poett Frescura de Lavanda, 4.5 L",botella,botellas,1 2 3,,,,,limpiador
-Suavizante Downy Intense Floral,Suavizante,"Suavizante Downy Intense Floral, 2.6 L",botella,botellas,1 2 3,,,,,suavizante
-Arveja partida Costeño,Arveja,"Arveja partida Costeño, 500 g",bolsa,bolsas,1 2 3,,,Menestras,1,arveja
-Lenteja Costeño,Lenteja,"Lenteja Costeño, 500 g",bolsa,bolsas,1 2 4,6,,Menestras,1,lenteja
-Frijol canario Costeño,Frijol canario,"Frijol canario Costeño, 500 g",bolsa,bolsas,1 2 3,,,Menestras,1,frijol-canario
-Garbanzo Costeño,Garbanzo,"Garbanzo Costeño, 500 g",bolsa,bolsas,1 2 3,,,Menestras,1,garbanzo
-Pallar Costeño,Pallar,"Pallar Costeño, 500 g",bolsa,bolsas,1 2 3,,,Menestras,1,pallar
-Queso edam Braedt,Queso edam,"Queso edam Braedt, 440 g",paquete,paquetes,1 2 3,,,Lácteos,1,queso
-Yogurt Gloria fresa,Yogurt,"Yogurt Gloria fresa, 1.6 kg",botella,botellas,1 2 3,,,Lácteos,1,yogurt
-Mantequilla Gloria,Mantequilla,"Mantequilla Gloria, 350 g",pote,potes,1 2 3,4,,Lácteos,1,mantequilla
-Leche condensada Nestlé,Leche condensada,"Leche condensada Nestlé, 393 g",lata,latas,1 2 3,7,,Lácteos,1,leche-condensada
-Trozos de atún Primor en aceite vegetal,Trozos de atún,"Trozos de atún Primor en aceite vegetal, 140 g",lata,latas,1 2 3 6,,,Enlatados,6,trozos-de-atun
-Duraznos en mitades Aconcagua,Duraznos,"Duraznos en mitades Aconcagua, 822 g",lata,latas,1 2 3,5,,Enlatados,1,duraznos
-Piña en rodajas Arica,Piña,"Piña en rodajas Arica, 565 g",lata,latas,1 2 3,,,Enlatados,1,pina
-Choclo desgranado Valle Fértil,Choclo,"Choclo desgranado Valle Fértil, 432 g",lata,latas,1 2 3,,,Enlatados,1,choclo
-Galletas de soda San Jorge,Soda San Jorge,"Galletas de soda San Jorge, 7 paquetes",pack,packs,1 2 3,3,,Galletas,1,galletas-de-soda
-Galletas saladas Ritz,Ritz,"Galletas saladas Ritz, 6 paquetes",pack,packs,1 2 3,,,Galletas,1,galletas-saladas
-Galletas de vainilla Field,Vainilla Field,"Galletas de vainilla Field, 6 paquetes",pack,packs,1 2 3,,,Galletas,1,galletas-de-vainilla
-Galletas Oreo original,Oreo,"Galletas Oreo original, 12 paquetes",pack,packs,1 2 3,,,Galletas,1,galletas-de-chocolate
-Galletas Tentación naranja,Tentación,"Galletas Tentación naranja, 6 paquetes",pack,packs,1 2 3,,,Galletas,1,galletas-de-naranja
-Detergente en polvo Bolívar Cuidado Total Floral,Detergente Bolívar,"Detergente en polvo Bolívar Cuidado Total Floral, 730 g",bolsa,bolsas,1 2 3,,,Limpieza,1,detergente-en-polvo
-Detergente líquido Ariel Limpieza Profunda,Ariel líquido,"Detergente líquido Ariel Limpieza Profunda, 3.7 L",botella,botellas,1 2 3,,,Limpieza,1,detergente-liquido
-Lavavajilla en pasta Sapolio limón,Lavavajilla Sapolio,"Lavavajilla en pasta Sapolio limón, 800 g",pote,potes,1 2 3,,,Limpieza,1,lavavajilla-en-pasta
-Suavizante Suavitel Fresca Primavera,Suavizante Suavitel,"Suavizante Suavitel Fresca Primavera, 2.3 L",bolsa,bolsas,1 2 3,,,Limpieza,1,suavizante-en-bolsa
+producto,corto,marca,titulo,singular,plural,cantidades,orden_cuadro,en_lista,cantidad_canasta,grupo,cantidad_grupo,dibujo
+Arroz Extra Costeño,Arroz,Costeño,"Arroz Extra Costeño, 5 kg",bolsa,bolsas,1 2 3,9,sí,1,,,arroz
+Aceite Primor Clásico,Aceite,Primor,"Aceite Primor Clásico, 1.8 L",botella,botellas,1 2 3,,sí,1,,,aceite
+Fideos Don Vittorio spaghetti,Fideos,Don Vittorio,"Fideos Don Vittorio spaghetti, 950 g",bolsa,bolsas,1 2 3 6,2,sí,2,,,fideos
+Leche reconstituida entera Gloria,Leche,Gloria,"Leche Gloria reconstituida entera (lata azul), 390 g",lata,latas,1 2 3 6 12,1,sí,6,Lácteos,6,leche
+Filete de atún Florida en aceite vegetal,Filete de atún,Florida,"Filete de atún Florida en aceite vegetal, 140 g",lata,latas,1 2 3 6 12,8,sí,6,Enlatados,6,atun
+Avena Quaker Tradicional,Avena,Quaker,"Avena Quaker Tradicional, 900 g",bolsa,bolsas,1 2 3,,sí,,,,avena
+Café Nescafé Tradición,Café,Nescafé,"Café Nescafé Tradición, 230 g",bolsa,bolsas,1 2 3,,sí,,,,cafe
+Mayonesa AlaCena,Mayonesa,AlaCena,"Mayonesa AlaCena, 475 g",bolsa,bolsas,1 2 3,10,sí,,,,mayonesa
+Milo,Milo,Milo,"Milo, 700 g",bolsa,bolsas,1 2 3,,sí,,,,cocoa
+Papel higiénico Suave Cuidado Completo,Papel higiénico,Suave,"Papel higiénico Suave Cuidado Completo, 12 rollos",paquete,paquetes,1 2 3,,sí,,,,papel-higienico
+Detergente Ace Limpieza Completa,Detergente,Ace,"Detergente Ace Limpieza Completa, 1.7 kg",bolsa,bolsas,1 2 3,,sí,,,,detergente-grande
+Lavavajilla Ayudín 3X Poder,Lavavajilla,Ayudín,"Lavavajilla Ayudín 3X Poder, 900 ml",botella,botellas,1 2 3,,sí,,,,lavavajilla
+Lejía Clorox Tradicional,Lejía,Clorox,"Lejía Clorox Tradicional, 4 kg",botella,botellas,1 2 3,,sí,,Limpieza,1,lejia
+Limpiador Poett Frescura de Lavanda,Limpiador,Poett,"Limpiador Poett Frescura de Lavanda, 4.5 L",botella,botellas,1 2 3,,sí,,,,limpiador
+Suavizante Downy Intense Floral,Suavizante,Downy,"Suavizante Downy Intense Floral, 2.6 L",botella,botellas,1 2 3,,sí,,,,suavizante
+Arveja partida Costeño,Arveja partida,Costeño,"Arveja partida Costeño, 500 g",bolsa,bolsas,1 2 3,,,,Menestras,1,arveja
+Lenteja Costeño,Lenteja,Costeño,"Lenteja Costeño, 500 g",bolsa,bolsas,1 2 4,6,,,Menestras,1,lenteja
+Frijol canario Costeño,Frijol canario,Costeño,"Frijol canario Costeño, 500 g",bolsa,bolsas,1 2 3,,,,Menestras,1,frijol-canario
+Garbanzo Costeño,Garbanzo,Costeño,"Garbanzo Costeño, 500 g",bolsa,bolsas,1 2 3,,,,Menestras,1,garbanzo
+Pallar Costeño,Pallar,Costeño,"Pallar Costeño, 500 g",bolsa,bolsas,1 2 3,,,,Menestras,1,pallar
+Queso edam Braedt,Queso edam,Braedt,"Queso edam Braedt, 440 g",paquete,paquetes,1 2 3,,,,Lácteos,1,queso
+Yogurt Gloria fresa,Yogurt de fresa,Gloria,"Yogurt Gloria fresa, 1.6 kg",botella,botellas,1 2 3,,,,Lácteos,1,yogurt
+Mantequilla Gloria,Mantequilla,Gloria,"Mantequilla Gloria, 350 g",pote,potes,1 2 3,4,,,Lácteos,1,mantequilla
+Leche condensada Nestlé,Leche condensada,Nestlé,"Leche condensada Nestlé, 393 g",lata,latas,1 2 3,7,,,Lácteos,1,leche-condensada
+Trozos de atún Primor en aceite vegetal,Trozos de atún,Primor,"Trozos de atún Primor en aceite vegetal, 140 g",lata,latas,1 2 3 6,,,,Enlatados,6,trozos-de-atun
+Duraznos en mitades Aconcagua,Duraznos,Aconcagua,"Duraznos en mitades Aconcagua, 822 g",lata,latas,1 2 3,5,,,Enlatados,1,duraznos
+Piña en rodajas Arica,Piña,Arica,"Piña en rodajas Arica, 565 g",lata,latas,1 2 3,,,,Enlatados,1,pina
+Choclo desgranado Valle Fértil,Choclo,Valle Fértil,"Choclo desgranado Valle Fértil, 432 g",lata,latas,1 2 3,,,,Enlatados,1,choclo
+Galletas de soda San Jorge,Soda San Jorge,San Jorge,"Galletas de soda San Jorge, 7 paquetes",pack,packs,1 2 3,3,,,Galletas,1,galletas-de-soda
+Galletas saladas Ritz,Ritz,Ritz,"Galletas saladas Ritz, 6 paquetes",pack,packs,1 2 3,,,,Galletas,1,galletas-saladas
+Galletas de vainilla Field,Vainilla Field,Field,"Galletas de vainilla Field, 6 paquetes",pack,packs,1 2 3,,,,Galletas,1,galletas-de-vainilla
+Galletas Oreo original,Oreo,Oreo,"Galletas Oreo original, 12 paquetes",pack,packs,1 2 3,,,,Galletas,1,galletas-de-chocolate
+Galletas Tentación naranja,Tentación,Tentación,"Galletas Tentación naranja, 6 paquetes",pack,packs,1 2 3,,,,Galletas,1,galletas-de-naranja
+Detergente en polvo Bolívar Cuidado Total Floral,Detergente Bolívar,Bolívar,"Detergente en polvo Bolívar Cuidado Total Floral, 730 g",bolsa,bolsas,1 2 3,,,,Limpieza,1,detergente-en-polvo
+Detergente líquido Ariel Limpieza Profunda,Ariel líquido,Ariel,"Detergente líquido Ariel Limpieza Profunda, 3.7 L",botella,botellas,1 2 3,,,,Limpieza,1,detergente-liquido
+Lavavajilla en pasta Sapolio limón,Lavavajilla Sapolio,Sapolio,"Lavavajilla en pasta Sapolio limón, 800 g",pote,potes,1 2 3,,,,Limpieza,1,lavavajilla-en-pasta
+Suavizante Suavitel Fresca Primavera,Suavizante Suavitel,Suavitel,"Suavizante Suavitel Fresca Primavera, 2.3 L",bolsa,bolsas,1 2 3,,,,Limpieza,1,suavizante-en-bolsa

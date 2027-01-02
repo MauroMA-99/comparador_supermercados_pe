@@ -9,7 +9,7 @@
 
 **Ir a:** [Qué productos entran](#qué-productos-entran) · [Por tipo de artículo](#por-tipo-de-artículo) · [Producto por producto](#producto-por-producto) · [Según cuántos lleves](#según-cuántos-lleves) · [Cómo funciona](#cómo-funciona)
 
-<sub>Las imágenes tienen los precios del 1 de enero de 2027. Los cuadros se actualizan solos todos los días.</sub>
+**Todos los cuadros tienen los precios del {{dia}}.** Se vuelven a escribir solos en cada carga.
 
 ## Qué productos entran
 
@@ -19,71 +19,57 @@
 
 ## Por tipo de artículo
 
-<img src="docs/imagenes/grupos.webp" width="600" alt="Cada supermercado es el más barato en algo: menestras y enlatados en Makro, lácteos en Plaza Vea, galletas en Tottus, limpieza en Metro y Wong">
+Son 5 grupos de 5 productos. El monto es lo que pagas por los cinco juntos, con los precios del {{dia}}. El porcentaje es cuánto más caro sale frente al más barato.
 
-Son 5 grupos de 5 productos. El monto es lo que pagas por los cinco juntos. El porcentaje es cuánto más caro sale frente al más barato.
+{{cuadro_de_grupos}}
+
+🟢 lo más barato de la fila &nbsp;·&nbsp; «tiene 4 de 5»: le falta algún producto, así que no lleva total
 
 **Por qué esos productos:** de cada tipo entró el más vendido que está en los cinco supermercados. El orden de ventas es el que dan las webs de Makro, Plaza Vea, Metro y Wong. Las excepciones se explican en cada grupo.
 
-**Así va hoy:**
-
-{{resumen_de_grupos}}
-
-<sub>Solo cuentan los supermercados que tienen los cinco productos ese día.</sub>
-
 ### Menestras
 
-<img src="docs/imagenes/menestras.webp" width="600" alt="Precio de cinco menestras Costeño en cinco supermercados">
+{{cuadro_menestras}}
 
-**Qué entró:** arveja partida, lenteja, frijol canario, garbanzo y pallar, todos Costeño de 500 g.
-
-**Por qué:** Costeño es la marca que más veces sale primera en ventas. Tottus solo tiene la arveja y el garbanzo, por eso no lleva total.
+**Por qué estos:** Costeño es la marca que más veces sale primera en ventas. Tottus solo tiene la arveja y el garbanzo, por eso no lleva total.
 
 ### Lácteos
 
-<img src="docs/imagenes/lacteos.webp" width="600" alt="Precio de cinco lácteos en cinco supermercados">
+{{cuadro_lácteos}}
 
-**Qué entró:** queso edam Braedt (440 g), yogurt de fresa Gloria (1.6 kg), mantequilla Gloria (350 g), leche Gloria de lata azul (6 latas de 390 g) y leche condensada Nestlé (393 g).
-
-**Por qué:** es el más vendido de cada tipo. En queso, Braedt y Laive van parejos y entró Braedt. Con Laive, el más barato del grupo sería Makro.
+**Por qué estos:** es el más vendido de cada tipo. En queso, Braedt y Laive van parejos y entró Braedt. El 1 de enero, con Laive, el más barato del grupo habría sido Makro.
 
 ### Enlatados
 
-<img src="docs/imagenes/enlatados.webp" width="600" alt="Precio de cinco enlatados en cinco supermercados">
+{{cuadro_enlatados}}
 
-**Qué entró:** filete de atún Florida y trozos de atún Primor (6 latas de 140 g de cada uno), duraznos Aconcagua (822 g), piña Arica (565 g) y choclo Valle Fértil (432 g).
-
-**Por qué:** el grated de atún no entró porque Tottus y Wong no lo tienen en su web. Los atunes van de a 6 latas porque Makro solo los vende en pack.
+**Por qué estos:** el grated de atún no entró porque Tottus y Wong no lo tienen en su web. Los atunes van de a 6 latas porque Makro solo los vende en pack.
 
 ### Galletas
 
-<img src="docs/imagenes/galletas.webp" width="600" alt="Precio de cinco galletas en cinco supermercados">
+{{cuadro_galletas}}
 
-**Qué entró:** soda San Jorge (7 paquetes), salada Ritz (6), vainilla Field (6), chocolate Oreo (12) y naranja Tentación (6).
-
-**Por qué:** es la más vendida de cada sabor.
+**Por qué estos:** es la más vendida de cada sabor.
 
 ### Limpieza
 
-<img src="docs/imagenes/limpieza.webp" width="600" alt="Precio de cinco productos de limpieza en cinco supermercados">
+{{cuadro_limpieza}}
 
-**Qué entró:** lejía Clorox (4 kg), detergente en polvo Bolívar (730 g), detergente líquido Ariel (3.7 L), lavavajilla Sapolio (800 g) y suavizante Suavitel (2.3 L).
-
-**Por qué:** la lejía Sapolio de 4.5 kg y el detergente líquido Bolívar de 3 L se venden más, pero Tottus no los tiene. Entraron Clorox y Ariel. El Ariel decide el grupo: sin él, el más barato sería Makro.
+**Por qué estos:** la lejía Sapolio de 4.5 kg y el detergente líquido Bolívar de 3 L se venden más, pero Tottus no los tiene. Entraron Clorox y Ariel. El Ariel pesa mucho en el total: el 1 de enero, sin él, el más barato habría sido Makro.
 
 ## Producto por producto
 
-<img src="docs/imagenes/productos.webp" width="600" alt="La misma avena cuesta 33 % más según dónde la compres: precio de 15 productos en cinco supermercados">
+Son {{lista}} productos de despensa y limpieza, una unidad de cada uno, con los precios del {{dia}}. Van de mayor a menor diferencia entre el más barato y el más caro. En {{pasan_de_10}} de ellos pasa de 10 %.
 
-Son 15 productos de despensa y limpieza, una unidad de cada uno. En 9 de ellos, la diferencia entre el más barato y el más caro pasa de 10 %.
+**La mayor diferencia.** {{mayor_diferencia}}.
+
+{{cuadro_de_la_lista}}
 
 ## Según cuántos lleves
 
-<img src="docs/imagenes/leche.webp" width="600" alt="La misma leche Gloria, a S/ 3.71 o a S/ 4.50 la lata, según dónde la compres y cuántas lleves">
+La misma lata de leche Gloria cuesta {{leche_una}} si llevas una, y {{leche_varias}}.
 
-La misma lata cuesta S/ 4.50 suelta en Metro y Wong, y S/ 3.71 en el pack de 12 de Makro.
-
-Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los {{productos}} del proyecto. Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad, combinando unidades sueltas, packs y precios por cantidad.
+Aquí están **los 10 productos más vendidos** de los {{productos}} del proyecto, con los precios del {{dia}}. Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad, combinando unidades sueltas, packs y precios por cantidad.
 
 🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más
 
@@ -95,7 +81,15 @@ Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los {{pr
 
 ## Cómo funciona
 
-<img src="docs/imagenes/recorrido.webp" width="600" alt="Recorrido de un precio: GitHub Actions, bronze, silver, gold y el resultado">
+Así viaja un precio, de la web de la tienda al cuadro que lees:
+
+| Paso | Qué hace | Ejemplo: mayonesa AlaCena en Metro |
+|:--|:--|:--|
+| **GitHub Actions**<br><sub>Python</sub> | Abre las {{paginas}} páginas de producto, sin que nadie lo lance. | |
+| **Bronze**<br><sub>crudo</sub> | Guarda la respuesta tal como llega. | `{"Price": 12.9, "ListPrice": 14.0}` |
+| **Silver**<br><sub>limpio</sub> | Saca un precio limpio por cada cantidad. | 1 unidad: 12.90<br>pack de 2: 28.00 |
+| **Gold**<br><sub>calculado</sub> | Calcula lo mínimo que pagas. | 2 mayonesas: 25.80, sueltas |
+| **Resultado**<br><sub>publicado</sub> | El cuadro del día en este README y el historial en Databricks. | |
 
 Todos los días, cerca de la 1 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. Si se atrasa o una tienda no responde, lo intenta otra vez a las 2, 3 y 4 a. m. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 
