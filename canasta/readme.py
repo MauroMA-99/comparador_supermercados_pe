@@ -1,24 +1,23 @@
-"""Escribe el README.md con un cuadro por producto, a partir de gold."""
+"""Escribe el README.md. Los textos salen de plantilla_readme.md y las cifras, de gold."""
 import re
 from datetime import datetime
+from pathlib import Path
 
+PLANTILLA = Path(__file__).parent / "plantilla_readme.md"
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 NB = "\u00a0"  # espacio que no se parte en dos líneas
 COMMONS = "https://upload.wikimedia.org/wikipedia/commons"
 VEA = "https://plazavea.vteximg.com.br/arquivos"
 
-TIENDAS = {  # tienda: (logo, ancho en pixeles, web). Este es el orden de las columnas.
-    "Makro": (f"{VEA}/logo-makro-blue-inactive.svg", 84, "https://www.makro.plazavea.com.pe"),
-    "Plaza Vea": (f"{VEA}/LogoPlazaVeaV2.svg", 84, "https://www.plazavea.com.pe"),
-    "Metro": (f"{COMMONS}/c/c0/Logo_Metro_Cencosud.png", 54, "https://www.metro.pe"),
-    "Tottus": (f"{COMMONS}/d/d4/Logo_Tottus.png", 92, "https://www.tottus.com.pe"),
-    "Wong": (f"{COMMONS}/7/76/Logo_Wong_Cencosud.png", 54, "https://www.wong.pe"),
+TIENDAS = {  # tienda: (logo, ancho en pixeles). Este es el orden de las columnas.
+    "Makro": (f"{VEA}/logo-makro-blue-inactive.svg", 84),
+    "Plaza Vea": (f"{VEA}/LogoPlazaVeaV2.svg", 84),
+    "Metro": (f"{COMMONS}/c/c0/Logo_Metro_Cencosud.png", 54),
+    "Tottus": (f"{COMMONS}/d/d4/Logo_Tottus.png", 92),
+    "Wong": (f"{COMMONS}/7/76/Logo_Wong_Cencosud.png", 54),
 }
-COMO_SE_ACTUALIZA = (
-    "todos los días, cerca de las 7:23 a. m., GitHub Actions abre la página de cada producto, guarda los precios en "
-    "[`datos/precios`](datos/precios) y vuelve a escribir este README. "
-    "[Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).")
+GRUPOS = ["Menestras", "Lácteos", "Enlatados", "Galletas", "Limpieza"]  # el orden en que salen
 
 
 def celda(fila, publicada, menor_venta):
@@ -57,12 +56,48 @@ def fuente(paginas):
     partes = []
     for tienda in TIENDAS:
         if paginas.get(tienda):
-            (_, primera), *packs = paginas[tienda]
-            texto = f"[{tienda}]({primera})"
-            if packs:
-                texto += " (" + ", ".join(f"[pack{NB}de{NB}{n}]({pagina})" for n, pagina in packs) + ")"
-            partes.append(texto)
+            sueltas = [f"[{tienda}]({pagina})" for n, pagina in paginas[tienda] if n == 1] or [tienda]
+            packs = [f"[pack{NB}de{NB}{n}]({pagina})" for n, pagina in paginas[tienda] if n > 1]
+            partes.append(sueltas[0] + (f" ({', '.join(packs)})" if packs else ""))
     return f"<sub>Fuente: {' · '.join(partes)}</sub>"
+
+
+def y_lista(textos):
+    return textos[0] if len(textos) == 1 else f"{', '.join(textos[:-1])} y {textos[-1]}"
+
+
+def resumen_de_grupos(filas):
+    """Por cada grupo, la tienda más barata y la más cara del día. Solo cuentan las que tienen los cinco productos."""
+    grupos = {}
+    for f in filas:
+        grupos.setdefault(f["grupo"], []).append(f)
+    lineas = ["| Grupo | El más barato | El más caro |", "|:--|:--|:--|"]
+    for grupo, tiendas in grupos.items():
+        completas = [t for t in tiendas if t["completa"]]
+        if not completas:
+            lineas.append(f"| **{grupo}** | sin datos completos | |")
+            continue
+        extremos = []
+        for costo in (min(t["costo"] for t in completas), max(t["costo"] for t in completas)):
+            iguales = [t for t in completas if t["costo"] == costo]
+            nombres = y_lista([n for n in TIENDAS if n in {t["tienda"] for t in iguales}])
+            sobre = f" <sub>(+{iguales[0]['pct_mas_caro']}{NB}%)</sub>" if iguales[0]["pct_mas_caro"] else ""
+            extremos.append(f"{nombres}<br>S/{NB}{costo:.2f}{sobre}")
+        lineas.append(f"| **{grupo}** | {extremos[0]} | {extremos[1]} |")
+    return "\n".join(lineas)
+
+
+def cuadro(p, costos, paginas, menores):
+    """El cuadro de un producto: una fila por cantidad y una columna por tienda."""
+    logos = " | ".join(f'<img src="{url}" width="{ancho}" alt="{t}">' for t, (url, ancho) in TIENDAS.items())
+    filas = [f"### {p['titulo']}", "", f"| Llevas | {logos} |", "|:--:|" + ":--:|" * len(TIENDAS)]
+    for n in p["cantidades"]:
+        imagen = p["foto_pack"] if p["foto_pack"] and n >= 6 else p["foto"]
+        nombre = p["singular"] if n == 1 else p["plural"]
+        celdas = [celda(costos[(p["producto"], n, t)], t in paginas, menores.get((p["producto"], t))) for t in TIENDAS]
+        filas.append(f'| <img src="{imagen}" width="84" alt="{p["titulo"]}"><br><b>{n}{NB}{nombre}</b> | '
+                     + " | ".join(celdas) + " |")
+    return "\n".join(filas) + "\n\n" + fuente(paginas)
 
 
 def escribir(motor, ruta, productos):
@@ -70,7 +105,8 @@ def escribir(motor, ruta, productos):
     costos = {(f["producto"], f["cantidad"], f["tienda"]): f for f in motor.consultar(
         f"SELECT * FROM canasta_gold.costo_por_cantidad WHERE fecha = DATE '{fecha}'")}
     paginas = {producto: {} for producto in productos}
-    for f in motor.consultar("SELECT * FROM canasta_silver.publicaciones ORDER BY unidades_por_pack"):
+    publicaciones = motor.consultar("SELECT * FROM canasta_silver.publicaciones ORDER BY unidades_por_pack")
+    for f in publicaciones:
         paginas[f["producto"]].setdefault(f["tienda"], []).append((f["unidades_por_pack"], f["pagina"]))
     ultima = motor.consultar(f"SELECT MAX(carga_id) AS id FROM canasta_silver.precios WHERE fecha = DATE '{fecha}'")[0]["id"]
     menores = {}
@@ -78,35 +114,16 @@ def escribir(motor, ruta, productos):
                                  WHERE fecha = DATE '{fecha}' AND disponible AND tipo <> 'escalon' ORDER BY cantidad"""):
         menores.setdefault((f["producto"], f["tienda"]), (f["cantidad"], f["precio_unidad"]))
 
-    webs = [f"[{tienda}]({web})" for tienda, (_, _, web) in TIENDAS.items()]
-    partes = [
-        "# Comparador de precios de supermercados",
-        "**¿Dónde te sale más barato?** Cuánto pagas en total por el mismo producto "
-        "en cinco supermercados del Perú, según cuántas unidades lleves.",
-        "\n".join([
-            f"- **Última actualización:** {momento(ultima, fecha)}.",
-            f"- **Fuente:** las tiendas en línea de {', '.join(webs[:-1])} y {webs[-1]}. "
-            "Son los precios web en soles, sin descuento de tarjeta.",
-            f"- **Cómo se actualiza:** {COMO_SE_ACTUALIZA}",
-            "- **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).",
-        ]),
-        "**Ir a:** " + " · ".join(f"[{p['corto']}]({ancla(p['titulo'])})" for p in productos.values()),
-        "🟢 lo más barato de la fila &nbsp;·&nbsp; ↓ cada unidad ya sale a menos por llevar más",
-        "<sub>En el celular, desliza cada cuadro hacia un lado para ver las cinco tiendas.</sub>",
-    ]
-    logos = " | ".join(f'<img src="{url}" width="{ancho}" alt="{t}">' for t, (url, ancho, _) in TIENDAS.items())
-    for producto, p in productos.items():
-        filas = [f"## {p['titulo']}", "", f"| Llevas | {logos} |", "|:--:|" + ":--:|" * len(TIENDAS)]
-        for n in p["cantidades"]:
-            imagen = p["foto_pack"] if p["foto_pack"] and n >= 6 else p["foto"]
-            nombre = p["singular"] if n == 1 else p["plural"]
-            celdas = [celda(costos[(producto, n, t)], t in paginas[producto], menores.get((producto, t)))
-                      for t in TIENDAS]
-            filas.append(f'| <img src="{imagen}" width="84" alt="{p["titulo"]}"><br><b>{n}{NB}{nombre}</b> | '
-                         + " | ".join(celdas) + " |")
-        partes += ["\n".join(filas), fuente(paginas[producto])]
-    partes += ["---", "<sub>Cada casilla es lo mínimo que pagas en esa tienda por esa cantidad exacta, combinando "
-               "unidades sueltas, packs y precios por cantidad. Fotos: Plaza Vea y Tottus. "
-               "Logos: Plaza Vea y Wikimedia Commons.</sub>"]
+    grupos = [f for f in motor.consultar(f"SELECT * FROM canasta_gold.canasta_diaria WHERE fecha = DATE '{fecha}'") if f["grupo"] in GRUPOS]
+    con_cuadro = sorted((p for p in productos.values() if p["orden_cuadro"]), key=lambda p: int(p["orden_cuadro"]))
+    valores = {
+        "actualizado": momento(ultima, fecha),
+        "productos": len(productos),
+        "paginas": len(publicaciones),
+        "resumen_de_grupos": resumen_de_grupos(sorted(grupos, key=lambda f: GRUPOS.index(f["grupo"]))),
+        "indice_de_cuadros": " · ".join(f"[{p['corto']}]({ancla(p['titulo'])})" for p in con_cuadro),
+        "cuadros": "\n\n".join(cuadro(p, costos, paginas[p["producto"]], menores) for p in con_cuadro),
+    }
+    texto = re.sub(r"\{\{(\w+)\}\}", lambda m: str(valores[m.group(1)]), PLANTILLA.read_text(encoding="utf-8"))
     with open(ruta, "w", encoding="utf-8") as f:
-        f.write("\n\n".join(partes) + "\n")
+        f.write(texto)
