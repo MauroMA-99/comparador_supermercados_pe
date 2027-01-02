@@ -451,7 +451,7 @@ costo_por_cantidad  se vuelve a calcular en cada carga
 las tres vistas     se vuelven a calcular en cada carga
 ```
 
-El siguiente paso es llevarlas a Databricks con los mismos nombres. El SQL ya se probó en Spark, el motor que usa Databricks.
+Las mismas tablas existen en Databricks, con los mismos nombres. Las llena [`notebooks/cargar_tablas.py`](notebooks/cargar_tablas.py), que usa este mismo código.
 
 ## Para agregar un producto
 
