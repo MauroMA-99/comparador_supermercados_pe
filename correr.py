@@ -69,8 +69,20 @@ def con_precio(motor, fecha):
         f"SELECT DISTINCT publicacion_id FROM canasta_silver.precios WHERE fecha = DATE '{fecha}'")}
 
 
-def guardar_respuestas(raiz, carga_id, respuestas):
-    ruta = raiz / f"datos/bronze/{carga_id}.jsonl.gz"
+def leer(publicaciones, carga_id, fecha, **opciones):
+    """Lee las páginas de las tiendas. Si alguna llega a medias, la lee una vez más."""
+    respuestas = bronze.leer(publicaciones, carga_id, **opciones)
+    _, rechazados = silver.interpretar(respuestas, publicaciones, fecha)
+    a_medias = {r["publicacion_id"] for r in rechazados if r["motivo"].startswith(silver.INESPERADA)}
+    if not a_medias:
+        return respuestas
+    otra = bronze.leer([p for p in publicaciones if p["publicacion_id"] in a_medias], carga_id, **opciones)
+    return [r for r in respuestas if r["publicacion_id"] not in a_medias] + otra
+
+
+def guardar_respuestas(carpeta, carga_id, respuestas):
+    """Un archivo por carga, con una respuesta por línea."""
+    ruta = Path(carpeta) / f"{carga_id}.jsonl.gz"
     ruta.parent.mkdir(parents=True, exist_ok=True)
     with gzip.open(ruta, "wt", encoding="utf-8") as f:
         for r in respuestas:
@@ -97,15 +109,10 @@ def correr(raiz=RAIZ, sin_red=False, pendiente=False, ahora=None, **opciones):
     listas = con_precio(motor, fecha) if pendiente else set()
     por_leer = [] if sin_red else [p for p in publicaciones if p["publicacion_id"] not in listas]
     if por_leer:
-        respuestas = bronze.cargar(motor, por_leer, carga_id, **opciones)
-        guardar_respuestas(raiz, carga_id, respuestas)
+        respuestas = leer(por_leer, carga_id, fecha, **opciones)
+        guardar_respuestas(raiz / "datos/bronze", carga_id, respuestas)
+        motor.agregar("canasta_bronze.respuestas", respuestas)
         precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
-        a_medias = {r["publicacion_id"] for r in rechazados if r["motivo"].startswith(silver.INESPERADA)}
-        if a_medias:  # a veces una página llega incompleta: se lee una vez más
-            otra = bronze.cargar(motor, [p for p in publicaciones if p["publicacion_id"] in a_medias], carga_id, **opciones)
-            respuestas = [r for r in respuestas if r["publicacion_id"] not in a_medias] + otra
-            guardar_respuestas(raiz, carga_id, respuestas)
-            precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
         if precios:
             guardar_precios(motor, raiz, fecha)
     for f in motor.consultar("SELECT DISTINCT fecha FROM canasta_silver.precios ORDER BY fecha"):

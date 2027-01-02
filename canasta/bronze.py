@@ -31,8 +31,8 @@ def descargar(url, intentos=3):
     return estado, texto
 
 
-def cargar(motor, publicaciones, carga_id, descargar=descargar, pausa=PAUSA):
-    """Lee cada página una vez y agrega a bronze una fila por publicación."""
+def leer(publicaciones, carga_id, descargar=descargar, pausa=PAUSA):
+    """Lee cada página una vez. Devuelve una fila por publicación, como se guardan en canasta_bronze.respuestas."""
     fallas, filas = Counter(), []
     for p in publicaciones:
         tienda = p["tienda"]
@@ -46,5 +46,4 @@ def cargar(motor, publicaciones, carga_id, descargar=descargar, pausa=PAUSA):
         filas.append({"carga_id": carga_id, "capturado_en": datetime.now(LIMA).replace(tzinfo=None, microsecond=0),
                       "tienda": tienda, "publicacion_id": p["publicacion_id"], "url": p["url"],
                       "estado_http": estado, "respuesta": texto})
-    motor.agregar("canasta_bronze.respuestas", filas)
     return filas

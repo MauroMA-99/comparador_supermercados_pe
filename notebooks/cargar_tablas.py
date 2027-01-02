@@ -2,7 +2,7 @@
 # MAGIC %md
 # MAGIC # Comparador de precios: bronze, silver y gold
 # MAGIC
-# MAGIC GitHub Actions lee las tiendas cada madrugada. Este notebook pasa esos datos a tablas de Databricks, con el mismo código del repositorio.
+# MAGIC Hace todo el recorrido con el mismo código del repositorio: lee las tiendas, deja el archivo en el volumen y llena las tres capas.
 # MAGIC
 # MAGIC Si se corre dos veces, no duplica nada. Qué guarda cada tabla está en `CAPAS.md`.
 
@@ -17,7 +17,7 @@ RAIZ = Path(f"/Workspace{ruta}").parent.parent  # la carpeta del repositorio
 sys.path.insert(0, str(RAIZ))
 
 import correr
-from canasta import gold, readme, silver
+from canasta import bronze, gold, readme, silver
 from canasta.motor import MotorDatabricks
 
 CATALOGO = "workspace"
@@ -28,7 +28,7 @@ ARCHIVOS = f"/Volumes/{CATALOGO}/canasta_bronze/archivos"
 # MAGIC %md
 # MAGIC ## Tablas y configuración
 # MAGIC
-# MAGIC Crea lo que falte y actualiza `publicaciones` y `canastas` con los archivos de `config`.
+# MAGIC Crea lo que falte, actualiza `publicaciones` y `canastas` con los archivos de `config`, y completa el historial con los días de `datos/precios` que aún no estén.
 
 # COMMAND ----------
 
@@ -37,6 +37,30 @@ motor = MotorDatabricks(spark)
 publicaciones, productos = correr.preparar(motor, RAIZ)
 spark.sql("CREATE VOLUME IF NOT EXISTS canasta_bronze.archivos")
 dbutils.fs.mkdirs(f"{ARCHIVOS}/respuestas")
+fechas = set(correr.cargar_historial(motor, RAIZ))
+print("Días tomados de datos/precios:", ", ".join(map(str, sorted(fechas))) or "ninguno")
+
+# COMMAND ----------
+
+# MAGIC %md
+# MAGIC ## Lectura de las tiendas
+# MAGIC
+# MAGIC Abre cada página y deja las respuestas en un archivo del volumen, tal como llegan. Si no puede abrir ninguna, sigue con lo que ya hay.
+
+# COMMAND ----------
+
+ahora = datetime.now(bronze.LIMA)
+carga_id = ahora.strftime("%Y%m%d-%H%M%S")
+respuestas = correr.leer(publicaciones, carga_id, ahora.date())
+abiertas = [r for r in respuestas if r["estado_http"] in (200, 206)]
+if abiertas:
+    correr.guardar_respuestas(f"{ARCHIVOS}/respuestas", carga_id, respuestas)
+for tienda in readme.TIENDAS:
+    de_la_tienda = lambda filas: sum(r["tienda"] == tienda for r in filas)
+    print(f"{tienda}: {de_la_tienda(abiertas)} de {de_la_tienda(respuestas)} páginas abiertas")
+falla = next((r for r in respuestas if r not in abiertas), None)
+if falla:
+    print(f"Primera falla, en {falla['tienda']} (estado {falla['estado_http']}): {falla['respuesta'][:300]}")
 
 # COMMAND ----------
 
@@ -62,11 +86,11 @@ dbutils.fs.mkdirs(f"{ARCHIVOS}/respuestas")
 # MAGIC %md
 # MAGIC ## Silver
 # MAGIC
-# MAGIC Limpia las cargas que el historial aún no tiene. Si un día llegó sin bronze, toma sus precios de `datos/precios`.
+# MAGIC Limpia las cargas que el historial aún no tiene. Los precios nuevos reemplazan, página por página, a los que había de ese día.
 
 # COMMAND ----------
 
-ultimas, fechas = correr.ultimas_cargas(motor), set()
+ultimas = correr.ultimas_cargas(motor)
 for fila in motor.consultar("SELECT DISTINCT carga_id FROM canasta_bronze.respuestas ORDER BY carga_id"):
     carga_id = fila["carga_id"]
     fecha = datetime.strptime(carga_id[:8], "%Y%m%d").date()
@@ -75,9 +99,6 @@ for fila in motor.consultar("SELECT DISTINCT carga_id FROM canasta_bronze.respue
         precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
         print(f"carga {carga_id}: {len(precios)} precios y {len(rechazados)} rechazados, desde bronze")
         fechas.add(fecha)
-for fecha in correr.cargar_historial(motor, RAIZ):
-    print(f"{fecha}: desde datos/precios")
-    fechas.add(fecha)
 
 # COMMAND ----------
 

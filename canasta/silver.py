@@ -139,8 +139,8 @@ def filas_de_precio(lectura, pub, fecha, carga_id):
     return filas
 
 
-def cargar(motor, respuestas, publicaciones, fecha):
-    """Interpreta las respuestas de una carga. Si se repite el mismo día, reemplaza en vez de duplicar."""
+def interpretar(respuestas, publicaciones, fecha):
+    """Convierte las respuestas en (precios, rechazados), sin guardar nada."""
     por_id = {p["publicacion_id"]: p for p in publicaciones}
     precios, rechazados = [], []
     for r in respuestas:
@@ -156,6 +156,12 @@ def cargar(motor, respuestas, publicaciones, fecha):
             motivo = str(error) if isinstance(error, Rechazo) else f"{INESPERADA} ({type(error).__name__}: {error})"
             rechazados.append({"fecha": fecha, "carga_id": r["carga_id"], "publicacion_id": pub["publicacion_id"],
                                "tienda": pub["tienda"], "producto": pub["producto"], "motivo": motivo})
+    return precios, rechazados
+
+
+def cargar(motor, respuestas, publicaciones, fecha):
+    """Guarda los precios y los rechazos de una carga. Si se repite el mismo día, reemplaza en vez de duplicar."""
+    precios, rechazados = interpretar(respuestas, publicaciones, fecha)
     motor.reemplazar("canasta_silver.precios", precios, ("fecha", "publicacion_id"))
     leidas = ", ".join(f"'{r['publicacion_id']}'" for r in respuestas)
     if leidas:
