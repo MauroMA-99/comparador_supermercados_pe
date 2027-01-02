@@ -2,7 +2,7 @@
 # MAGIC %md
 # MAGIC # Comparador de precios: bronze, silver y gold
 # MAGIC
-# MAGIC GitHub Actions lee las tiendas cada mañana. Este notebook pasa esos datos a tablas de Databricks, con el mismo código del repositorio.
+# MAGIC GitHub Actions lee las tiendas cada madrugada. Este notebook pasa esos datos a tablas de Databricks, con el mismo código del repositorio.
 # MAGIC
 # MAGIC Si se corre dos veces, no duplica nada. Qué guarda cada tabla está en `CAPAS.md`.
 

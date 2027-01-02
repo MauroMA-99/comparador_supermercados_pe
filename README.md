@@ -4,12 +4,12 @@
 
 - **Última actualización:** 2 de enero de 2027, 10:17 a. m. (hora de Perú).
 - **Fuente:** las tiendas en línea de [Makro](https://www.makro.plazavea.com.pe), [Plaza Vea](https://www.plazavea.com.pe), [Metro](https://www.metro.pe), [Tottus](https://www.tottus.com.pe) y [Wong](https://www.wong.pe). Son los precios web en soles, sin descuento de tarjeta.
-- **Qué se lee:** 37 productos en 211 páginas, todas las mañanas cerca de las 7:23.
+- **Qué se lee:** 37 productos en 211 páginas, todos los días cerca de la 1 a. m.
 - **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).
 
 **Ir a:** [Qué productos entran](#qué-productos-entran) · [Por tipo de artículo](#por-tipo-de-artículo) · [Producto por producto](#producto-por-producto) · [Según cuántos lleves](#según-cuántos-lleves) · [Cómo funciona](#cómo-funciona)
 
-<sub>Las imágenes tienen los precios del 1 de enero de 2027. Los cuadros se actualizan solos cada mañana.</sub>
+<sub>Las imágenes tienen los precios del 1 de enero de 2027. Los cuadros se actualizan solos todos los días.</sub>
 
 ## Qué productos entran
 
@@ -206,7 +206,7 @@ Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los 37 d
 
 <img src="docs/imagenes/recorrido.webp" width="600" alt="Recorrido de un precio: GitHub Actions, bronze, silver, gold y el resultado">
 
-Todas las mañanas, cerca de las 7:23, GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
+Todos los días, cerca de la 1 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. Si se atrasa o una tienda no responde, lo intenta otra vez a las 2, 3 y 4 a. m. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 
 **Para comprobar un precio:** [`python enlaces.py`](enlaces.py) muestra en la terminal los enlaces de esos 10 productos en cada supermercado, sueltos y en pack, con el último precio guardado al lado. Con una palabra, solo los que la tengan: `python enlaces.py leche`.
 

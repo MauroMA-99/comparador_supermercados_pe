@@ -450,7 +450,7 @@ WHERE p.publicacion_id = 'makro-aceite-1' AND p.fecha = DATE '2027-01-01'
 ## Qué pasa si algo sale mal
 
 - **Dos cargas en un mismo día:** los precios nuevos reemplazan a los de ese día. No se duplican.
-- **Una tienda no responde:** tras dos páginas fallidas se la deja tranquila hasta la próxima carga. En el README sale «sin dato hoy» y los días anteriores no se tocan.
+- **Una tienda no responde:** tras dos páginas fallidas se la deja tranquila hasta el siguiente intento. Hay cuatro por día: 1:07, 2:07, 3:07 y 4:07 a. m. Cada uno lee solo lo que falte. Si ninguno lo consigue, en el README sale «sin dato hoy» y los días anteriores no se tocan.
 - **Una página llega a medias:** se lee una vez más. Si sigue mal, queda en `rechazados` y las demás continúan.
 - **La página cambió de producto:** no entra al historial. Queda en `rechazados` con el motivo.
 
@@ -489,6 +489,7 @@ Se edita [`canasta/plantilla_readme.md`](canasta/plantilla_readme.md). Lo que se
 ```
 pip install -r requirements.txt
 python correr.py              lee las tiendas y actualiza todo
+python correr.py --pendiente  lee solo las páginas que aún no tienen precio de hoy
 python correr.py --sin-red    rehace los cuadros con los precios ya guardados
 python enlaces.py             muestra los enlaces de los 10 productos de los cuadros
 python -m pytest pruebas      comprueba que todo funcione
