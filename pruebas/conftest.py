@@ -16,15 +16,16 @@ def respuesta():
 
 @pytest.fixture
 def pub():
-    with open(RAIZ / "config/publicaciones.csv", encoding="utf-8") as f:
+    """Las publicaciones de prueba: son fijas, así que agregar o quitar productos en config no cambia las pruebas."""
+    with open(RAIZ / "pruebas/config/publicaciones.csv", encoding="utf-8") as f:
         todas = {p["publicacion_id"]: p for p in csv.DictReader(f)}
     return todas.__getitem__
 
 
 @pytest.fixture
 def copia(tmp_path):
-    """Una copia del proyecto con un solo día de precios fijo: las pruebas no dependen del historial real ni lo tocan."""
-    for carpeta in ("config", "sql"):
-        shutil.copytree(RAIZ / carpeta, tmp_path / carpeta)
+    """Un proyecto de 5 productos con un solo día de precios: las pruebas no dependen del historial real ni lo tocan."""
+    shutil.copytree(RAIZ / "pruebas/config", tmp_path / "config")
+    shutil.copytree(RAIZ / "sql", tmp_path / "sql")
     shutil.copytree(RAIZ / "pruebas/datos", tmp_path / "datos/precios")
     return tmp_path

@@ -4,7 +4,7 @@ import re
 import unicodedata
 from decimal import ROUND_HALF_UP, Decimal
 
-PALABRAS_PACK = {"twopack": 2, "tripack": 3, "fourpack": 4, "sixpack": 6}
+PALABRAS_PACK = {"twopack": 2, "tripack": 3, "fourpack": 4, "sixpack": 6, "twelvepack": 12}
 
 
 class Rechazo(Exception):
@@ -27,8 +27,8 @@ def unidades_en_nombre(nombre, contenido):
     for palabra, n in PALABRAS_PACK.items():
         if palabra in texto:
             return n
-    pack = re.search(r"(?:paquete|pack)x?(\d+)|x(\d+)un", texto)  # "Paquete 6un", "Pack … x2un"
-    return int(pack.group(1) or pack.group(2)) if pack else 1
+    pack = re.search(r"(?:paquete|pack)x?(\d+)|x(\d+)un|(\d+)pack", texto)  # "Paquete 6un", "Pack … x2un", "6 Pack"
+    return int(next(filter(None, pack.groups()))) if pack else 1
 
 
 def validar(nombre, codigo, pub):

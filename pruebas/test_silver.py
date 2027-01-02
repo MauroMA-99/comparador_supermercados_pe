@@ -94,6 +94,10 @@ def test_tottus_rechaza_lo_que_no_es_el_producto(respuesta, pub, texto, id_pub, 
     ("Spaguetti Paquete 950 g", "950g", 1),  # 950 es el peso
     ("Nescafé Tradición Doypack 230g", "230g", 1),
     ("Papel Higiénico Doble Hoja 50 metros Paquete 12un", "12un", 1),  # el paquete de 12 rollos es la unidad
+    ("Twelvepack Leche Reconstituida Gloria Lata 390g", "390g", 12),
+    ("Trozos de Atún PRIMOR 6 Pack Lata 140g", "140g", 6),
+    ("Sixpack Galletas Saladas Ritz Original 20g", "sixpack", 1),  # en galletas, el paquete de 6 es la unidad
+    ("Pack 12 Galleta Oreo Rellena 432 g", "pack12", 1),
 ])
 def test_unidades_en_el_nombre(nombre, contenido, unidades):
     assert unidades_en_nombre(nombre, contenido) == unidades

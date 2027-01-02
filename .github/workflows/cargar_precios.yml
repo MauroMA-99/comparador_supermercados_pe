@@ -10,7 +10,7 @@ concurrency: carga  # si se lanzan dos a la vez, la segunda espera
 jobs:
   cargar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write  # para guardar los precios del día y el README
     outputs:
