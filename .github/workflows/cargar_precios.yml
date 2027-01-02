@@ -2,8 +2,13 @@ name: Carga de precios
 
 on:
   schedule:
-    - cron: "23 12 * * *"  # todos los días, 7:23 a. m. en Perú (GitHub usa la hora UTC)
-  workflow_dispatch:       # a mano: pestaña Actions, botón "Run workflow"
+    # Todos los días a la 1:07 a. m., hora de Perú. GitHub a veces atrasa o se salta una hora,
+    # así que se intenta otra vez a las 2:07, 3:07 y 4:07. Cada intento lee solo lo que falte del día.
+    - cron: "7 1-4 * * *"
+      timezone: "America/Lima"
+    - cron: "*/5 11-13 * * *"  # solo para probar hoy que el horario arranca
+      timezone: "America/Lima"
+  workflow_dispatch:  # a mano: pestaña Actions, botón "Run workflow". Lee todo de nuevo
 
 concurrency: carga  # si se lanzan dos a la vez, la segunda espera
 
@@ -14,9 +19,11 @@ jobs:
     permissions:
       contents: write  # para guardar los precios del día y el README
     outputs:
-      con_databricks: ${{ secrets.DATABRICKS_HOST != '' && secrets.DATABRICKS_TOKEN != '' }}
+      enviar_bronze: ${{ secrets.DATABRICKS_HOST != '' && secrets.DATABRICKS_TOKEN != '' && steps.bronze.outputs.artifact-id != '' }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}  # lo último del repositorio, aunque esta corrida haya esperado a otra
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -25,16 +32,18 @@ jobs:
       - name: Leer las tiendas y pasar los precios por las tres capas
         shell: bash
         run: |
-          python correr.py | tee resumen.txt
+          python correr.py ${{ github.event_name == 'schedule' && '--pendiente' || '' }} | tee resumen.txt
           { echo '```'; cat resumen.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Conservar bronze (las respuestas completas) por 90 días
+        id: bronze
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: bronze
           path: datos/bronze/
           retention-days: 90
+          if-no-files-found: ignore  # el intento no tuvo nada que leer
 
       - name: Guardar los precios del día y el README
         run: |
@@ -46,7 +55,7 @@ jobs:
 
   databricks:
     needs: cargar
-    if: needs.cargar.outputs.con_databricks == 'true'  # sin esos dos secretos se omite y lo demás funciona igual
+    if: needs.cargar.outputs.enviar_bronze == 'true'  # sin esos dos secretos se omite y lo demás funciona igual
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions: {}

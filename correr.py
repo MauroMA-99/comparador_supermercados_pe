@@ -1,7 +1,8 @@
 """Corre una carga completa: bronze -> silver -> gold -> README.md
 
-    python correr.py             lee las tiendas y actualiza todo
-    python correr.py --sin-red   rehace gold y el README con los precios ya guardados
+    python correr.py              lee las tiendas y actualiza todo
+    python correr.py --pendiente  lee solo las páginas que aún no tienen precio de hoy
+    python correr.py --sin-red    rehace gold y el README con los precios ya guardados
 
 El historial vive en datos/precios, un archivo por día. Con esos archivos se
 reconstruyen todas las tablas, así que no hace falta guardar la base.
@@ -62,6 +63,12 @@ def cargar_historial(motor, raiz):
     return fechas
 
 
+def con_precio(motor, fecha):
+    """Las páginas que ya tienen precio ese día."""
+    return {f["publicacion_id"] for f in motor.consultar(
+        f"SELECT DISTINCT publicacion_id FROM canasta_silver.precios WHERE fecha = DATE '{fecha}'")}
+
+
 def guardar_respuestas(raiz, carga_id, respuestas):
     ruta = raiz / f"datos/bronze/{carga_id}.jsonl.gz"
     ruta.parent.mkdir(parents=True, exist_ok=True)
@@ -79,16 +86,18 @@ def guardar_precios(motor, raiz, fecha):
         w.writerows({**r, "disponible": str(r["disponible"]).lower()} for r in filas)
 
 
-def correr(raiz=RAIZ, sin_red=False, ahora=None, **opciones):
+def correr(raiz=RAIZ, sin_red=False, pendiente=False, ahora=None, **opciones):
     """Devuelve (motor, precios, rechazados). opciones: descargar y pausa, para las pruebas."""
     motor = Motor()
     publicaciones, productos = preparar(motor, raiz)
     cargar_historial(motor, raiz)
     precios, rechazados = [], []
-    if not sin_red:
-        ahora = ahora or datetime.now(bronze.LIMA)
-        carga_id, fecha = ahora.strftime("%Y%m%d-%H%M%S"), ahora.date()
-        respuestas = bronze.cargar(motor, publicaciones, carga_id, **opciones)
+    ahora = ahora or datetime.now(bronze.LIMA)
+    carga_id, fecha = ahora.strftime("%Y%m%d-%H%M%S"), ahora.date()
+    listas = con_precio(motor, fecha) if pendiente else set()
+    por_leer = [] if sin_red else [p for p in publicaciones if p["publicacion_id"] not in listas]
+    if por_leer:
+        respuestas = bronze.cargar(motor, por_leer, carga_id, **opciones)
         guardar_respuestas(raiz, carga_id, respuestas)
         precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
         a_medias = {r["publicacion_id"] for r in rechazados if r["motivo"].startswith(silver.INESPERADA)}
@@ -107,12 +116,15 @@ def correr(raiz=RAIZ, sin_red=False, ahora=None, **opciones):
 
 
 if __name__ == "__main__":
-    motor, precios, rechazados = correr(sin_red="--sin-red" in sys.argv)
-    if "--sin-red" not in sys.argv:
+    sin_red, pendiente = "--sin-red" in sys.argv, "--pendiente" in sys.argv
+    motor, precios, rechazados = correr(sin_red=sin_red, pendiente=pendiente)
+    if pendiente and not precios and not rechazados:
+        print("Los precios de hoy ya están completos: no hay nada que leer.")
+    elif not sin_red:
         print(f"{len({p['publicacion_id'] for p in precios})} páginas con precio, {len(rechazados)} con problema")
         for r in rechazados:
             print(f"  {r['publicacion_id']}: {r['motivo']}")
-        if not precios:
+        if not precios and not (pendiente and con_precio(motor, rechazados[0]["fecha"])):
             sys.exit("Ninguna página dio precio. El historial queda como estaba.")
     dias = motor.consultar("SELECT COUNT(DISTINCT fecha) AS dias, COUNT(*) AS filas FROM canasta_silver.precios")[0]
     print(f"historial: {dias['filas']} precios en {dias['dias']} día(s)")

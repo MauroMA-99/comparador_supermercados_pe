@@ -65,6 +65,24 @@ def test_dos_cargas_el_mismo_dia_no_duplican(copia, respuesta, pub):
         assert [r["precio_total"] for r in csv.DictReader(f)] == ["5.30"]
 
 
+def test_el_intento_de_respaldo_lee_solo_lo_que_falta(copia, respuesta, pub):
+    metro, makro = pub("metro-fideos-1")["url"], pub("makro-atun-6")["url"]
+    corre(copia, 2, {metro: respuesta("metro_fideos_1")})  # en el primer intento solo respondió una página
+    web = tiendas({metro: fideos(respuesta, 9.9), makro: respuesta("makro_atun_6")})
+    correr.correr(copia, pendiente=True, ahora=datetime(2027, 1, 2, 9), descargar=web, pausa=0)
+    assert metro not in web.visitas and len(web.visitas) == PAGINAS - 1
+    with open(copia / "datos/precios/2027-01-02.csv", encoding="utf-8") as f:
+        cargas = {(r["publicacion_id"], r["carga_id"][-6:]) for r in csv.DictReader(f)}
+    assert cargas == {("metro-fideos-1", "080000"), ("makro-atun-6", "090000")}
+
+
+def test_si_el_dia_ya_esta_completo_no_abre_ninguna_pagina(copia):
+    antes, web = (copia / "datos/precios/2027-01-01.csv").read_bytes(), tiendas({})
+    _, precios, rechazados = correr.correr(copia, pendiente=True, ahora=datetime(2027, 1, 1, 9), descargar=web, pausa=0)
+    assert web.visitas == precios == rechazados == []
+    assert (copia / "datos/precios/2027-01-01.csv").read_bytes() == antes and not (copia / "datos/bronze").exists()
+
+
 def test_si_un_precio_por_cantidad_desaparece_no_queda_el_anterior(copia, respuesta, pub):
     url = pub("makro-atun-6")["url"]
     corre(copia, 2, {url: respuesta("makro_atun_6")})
