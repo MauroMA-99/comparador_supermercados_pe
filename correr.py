@@ -33,17 +33,23 @@ def precio_desde_csv(f):
             **{c: decimal(f[c]) for c in ("precio_total", "precio_unidad", "precio_regular", "precio_tarjeta")}}
 
 
-def preparar(motor, raiz):
-    """Crea las tablas y carga la configuración. Devuelve (publicaciones, {nombre: datos del producto})."""
-    motor.guion(raiz / "sql/tablas.sql")
-    publicaciones = leer_csv(raiz / "config/publicaciones.csv")
+def leer_configuracion(raiz):
+    """Los archivos de config. Devuelve (publicaciones, {nombre: datos del producto})."""
     productos = leer_csv(raiz / "config/productos.csv")
+    return leer_csv(raiz / "config/publicaciones.csv"), {
+        p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades"].split()]} for p in productos}
+
+
+def preparar(motor, raiz):
+    """Crea las tablas que falten y guarda en ellas la configuración. También la devuelve."""
+    motor.guion(raiz / "sql/tablas.sql")
+    publicaciones, productos = leer_configuracion(raiz)
     motor.reemplazar("canasta_silver.publicaciones",
                      [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
-    canastas = [("Canasta básica", p["producto"], p["cantidad_canasta"]) for p in productos if p["cantidad_canasta"]]
-    canastas += [(p["grupo"], p["producto"], p["cantidad_grupo"]) for p in productos if p["grupo"]]
+    canastas = [("Canasta básica", p["producto"], p["cantidad_canasta"]) for p in productos.values() if p["cantidad_canasta"]]
+    canastas += [(p["grupo"], p["producto"], p["cantidad_grupo"]) for p in productos.values() if p["grupo"]]
     motor.reemplazar("canasta_silver.canastas", [{"grupo": g, "producto": p, "cantidad": int(n)} for g, p, n in canastas])
-    return publicaciones, {p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades"].split()]} for p in productos}
+    return publicaciones, productos
 
 
 def ultimas_cargas(motor):

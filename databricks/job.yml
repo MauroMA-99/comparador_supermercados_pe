@@ -1,0 +1,46 @@
+# El job de Databricks: cinco bloques, todos los días a la 1:00 a. m. de Perú.
+# Para cargarlo: en el job, menú ⋮ al lado de "Run now" > "Switch to code version (YAML)", reemplazar todo y guardar.
+resources:
+  jobs:
+    comparador_supermercados_pe:
+      name: comparador_supermercados_pe
+      schedule:
+        quartz_cron_expression: "0 0 1 * * ?"
+        timezone_id: America/Lima
+      git_source:
+        git_url: https://github.com/MauroMA-99/comparador_supermercados_pe
+        git_provider: gitHub
+        git_branch: main
+      queue:
+        enabled: true
+      tasks:
+        - task_key: preparar
+          notebook_task:
+            notebook_path: notebooks/preparar
+            source: GIT
+        - task_key: leer_tiendas
+          depends_on:
+            - task_key: preparar
+          disable_auto_optimization: true # si las tiendas no abren, que no insista
+          notebook_task:
+            notebook_path: notebooks/leer_tiendas
+            source: GIT
+        - task_key: bronze
+          depends_on:
+            - task_key: leer_tiendas
+          run_if: ALL_DONE # aunque la lectura falle, se cargan los días que ya están en el repositorio
+          notebook_task:
+            notebook_path: notebooks/bronze
+            source: GIT
+        - task_key: silver
+          depends_on:
+            - task_key: bronze
+          notebook_task:
+            notebook_path: notebooks/silver
+            source: GIT
+        - task_key: gold
+          depends_on:
+            - task_key: silver
+          notebook_task:
+            notebook_path: notebooks/gold
+            source: GIT

@@ -475,7 +475,18 @@ costo_por_cantidad  se vuelve a calcular en cada carga
 las tres vistas     se vuelven a calcular en cada carga
 ```
 
-Las mismas tablas existen en Databricks, con los mismos nombres. Las llena [`notebooks/cargar_tablas.py`](notebooks/cargar_tablas.py), que usa este mismo código.
+Las mismas tablas existen en Databricks, con los mismos nombres. Las llena un job de cinco pasos, uno por notebook, que usa este mismo código:
+
+```
+paso          notebook                   qué hace
+preparar      notebooks/preparar.py      crea las tablas que falten y guarda la configuración
+leer_tiendas  notebooks/leer_tiendas.py  abre cada página y deja el archivo en el volumen
+bronze        notebooks/bronze.py        pasa los archivos nuevos a respuestas
+silver        notebooks/silver.py        saca los precios limpios
+gold          notebooks/gold.py          calcula los cuadros
+```
+
+Su configuración está en [`databricks/job.yml`](databricks/job.yml).
 
 ## Para agregar un producto
 
