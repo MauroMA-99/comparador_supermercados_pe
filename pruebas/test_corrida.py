@@ -1,5 +1,6 @@
 """Corridas completas con tiendas simuladas. Los precios del segundo día son inventados y solo viven aquí."""
 import csv
+import gzip
 import json
 from datetime import date, datetime
 from decimal import Decimal as D
@@ -71,6 +72,27 @@ def test_si_un_precio_por_cantidad_desaparece_no_queda_el_anterior(copia, respue
     sin_promo[0]["items"][0]["sellers"][0]["commertialOffer"]["PromotionTeasers"] = []
     motor, _, _ = corre(copia, 2, {url: json.dumps(sin_promo)})
     assert [f["tipo"] for f in motor.consultar("SELECT tipo FROM canasta_silver.precios WHERE fecha = DATE '2027-01-02'")] == ["pack"]
+
+
+def test_una_pagina_a_medias_se_lee_otra_vez_y_no_detiene_la_carga(copia, respuesta, pub):
+    fideos_tottus, fideos_metro = pub("tottus-fideos-1")["url"], pub("metro-fideos-1")["url"]
+    buena = respuesta("tottus_fideos_1")
+    a_medias = buena.replace('"primaryVariantId": "115807059"', '"primaryVariantId": "0"')
+    assert a_medias != buena
+    for segunda, precios_tottus, motivos in ((buena, [D("4.80")], []), (a_medias, [], ["sin el detalle del producto"])):
+        llegan = iter([a_medias, segunda])
+
+        def web(url):
+            return 200, next(llegan) if url == fideos_tottus else respuesta("metro_fideos_1") if url == fideos_metro else "[]"
+        motor, precios, rechazados = correr.correr(copia, ahora=datetime(2027, 1, 2, 8), descargar=web, pausa=0)
+        assert [p["precio_total"] for p in precios if p["tienda"] == "Tottus"] == precios_tottus
+        assert [p["precio_total"] for p in precios if p["tienda"] == "Metro"] == [D("5.20")]
+        raros = [r["motivo"] for r in rechazados if r["publicacion_id"] == "tottus-fideos-1"]
+        assert len(raros) == len(motivos) and all(m in r for m, r in zip(motivos, raros))
+        with gzip.open(copia / "datos/bronze/20270102-080000.jsonl.gz", "rt", encoding="utf-8") as f:
+            guardadas = [json.loads(linea) for linea in f]
+        assert len(guardadas) == PAGINAS  # una respuesta por página: la última
+        assert [r["respuesta"] for r in guardadas if r["publicacion_id"] == "tottus-fideos-1"] == [segunda]
 
 
 def test_tienda_caida_no_borra_ni_insiste(copia):

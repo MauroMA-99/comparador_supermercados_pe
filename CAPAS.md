@@ -451,6 +451,7 @@ WHERE p.publicacion_id = 'makro-aceite-1' AND p.fecha = DATE '2027-01-01'
 
 - **Dos cargas en un mismo día:** los precios nuevos reemplazan a los de ese día. No se duplican.
 - **Una tienda no responde:** tras dos páginas fallidas se la deja tranquila hasta la próxima carga. En el README sale «sin dato hoy» y los días anteriores no se tocan.
+- **Una página llega a medias:** se lee una vez más. Si sigue mal, queda en `rechazados` y las demás continúan.
 - **La página cambió de producto:** no entra al historial. Queda en `rechazados` con el motivo.
 
 ## Dónde se guarda cada tabla

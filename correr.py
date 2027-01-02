@@ -91,6 +91,12 @@ def correr(raiz=RAIZ, sin_red=False, ahora=None, **opciones):
         respuestas = bronze.cargar(motor, publicaciones, carga_id, **opciones)
         guardar_respuestas(raiz, carga_id, respuestas)
         precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
+        a_medias = {r["publicacion_id"] for r in rechazados if r["motivo"].startswith(silver.INESPERADA)}
+        if a_medias:  # a veces una página llega incompleta: se lee una vez más
+            otra = bronze.cargar(motor, [p for p in publicaciones if p["publicacion_id"] in a_medias], carga_id, **opciones)
+            respuestas = [r for r in respuestas if r["publicacion_id"] not in a_medias] + otra
+            guardar_respuestas(raiz, carga_id, respuestas)
+            precios, rechazados = silver.cargar(motor, respuestas, publicaciones, fecha)
         if precios:
             guardar_precios(motor, raiz, fecha)
     for f in motor.consultar("SELECT DISTINCT fecha FROM canasta_silver.precios ORDER BY fecha"):

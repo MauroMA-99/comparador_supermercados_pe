@@ -5,6 +5,7 @@ import unicodedata
 from decimal import ROUND_HALF_UP, Decimal
 
 PALABRAS_PACK = {"twopack": 2, "tripack": 3, "fourpack": 4, "sixpack": 6, "twelvepack": 12}
+INESPERADA = "respuesta inesperada"  # así empieza el motivo cuando la página llegó a medias o cambió de formato
 
 
 class Rechazo(Exception):
@@ -95,7 +96,9 @@ def leer_tottus(texto, pub):
     producto = json.loads(bloque.group(1))["props"]["pageProps"].get("productData") if bloque else None
     if not producto:
         raise Rechazo("la tienda no muestra el producto")
-    variante = next(v for v in producto["variants"] if v["id"] == producto["primaryVariantId"])
+    variante = next((v for v in producto["variants"] if v["id"] == producto["primaryVariantId"]), None)
+    if not variante:
+        raise ValueError("la página llegó sin el detalle del producto")
     codigos = variante.get("okayToShopBarcodes") or [None]
     validar(producto["name"], pub["codigo_barras"] if pub["codigo_barras"] in codigos else codigos[0], pub)
     if producto["sellerInfo"]["sellerId"] != "TOTTUS_PERU":
@@ -149,8 +152,8 @@ def cargar(motor, respuestas, publicaciones, fecha):
                 raise Rechazo(f"la página no cargó (estado {r['estado_http']}): {r['respuesta'][:120]}")
             leer = leer_tottus if pub["tienda"] == "Tottus" else leer_vtex
             precios += filas_de_precio(leer(r["respuesta"], pub), pub, fecha, r["carga_id"])
-        except (Rechazo, ValueError, KeyError, IndexError, TypeError) as error:
-            motivo = str(error) if isinstance(error, Rechazo) else f"respuesta inesperada ({type(error).__name__}: {error})"
+        except Exception as error:  # una página con problema no detiene a las demás: queda en rechazados
+            motivo = str(error) if isinstance(error, Rechazo) else f"{INESPERADA} ({type(error).__name__}: {error})"
             rechazados.append({"fecha": fecha, "carga_id": r["carga_id"], "publicacion_id": pub["publicacion_id"],
                                "tienda": pub["tienda"], "producto": pub["producto"], "motivo": motivo})
     motor.reemplazar("canasta_silver.precios", precios, ("fecha", "publicacion_id"))
