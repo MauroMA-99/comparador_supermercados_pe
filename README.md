@@ -1,3 +1,5 @@
+<!-- Este archivo se escribe solo en cada carga. Para cambiar un texto, edita canasta/plantilla_readme.md -->
+
 # Comparador de precios de supermercados
 
 **¿Dónde te sale más barato?** El mismo producto, de la misma marca y del mismo tamaño, en cinco supermercados del Perú.
@@ -5,7 +7,7 @@
 - **Última actualización:** 2 de enero de 2027, 10:17 a. m. (hora de Perú).
 - **Fuente:** las tiendas en línea de [Makro](https://www.makro.plazavea.com.pe), [Plaza Vea](https://www.plazavea.com.pe), [Metro](https://www.metro.pe), [Tottus](https://www.tottus.com.pe) y [Wong](https://www.wong.pe). Son los precios web en soles, sin descuento de tarjeta.
 - **Qué se lee:** 37 productos en 211 páginas, todos los días cerca de la 1 a. m.
-- **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).
+- **Cómo está hecho:** con Databricks, en tres capas: [bronze, silver y gold](CAPAS.md).
 
 **Ir a:** [Qué productos entran](#qué-productos-entran) · [Por tipo de artículo](#por-tipo-de-artículo) · [Producto por producto](#producto-por-producto) · [Según cuántos lleves](#según-cuántos-lleves) · [Cómo funciona](#cómo-funciona)
 
@@ -241,21 +243,19 @@ Aquí están **los 10 productos más vendidos** de los 37 del proyecto, con los 
 
 ## Cómo funciona
 
-Así viaja un precio, de la web de la tienda al cuadro que lees:
+Es un job de Databricks de cinco pasos, programado todos los días a la 1:00 a. m. de Perú. Así viaja un precio, de la web de la tienda al cuadro que lees:
 
 | Paso | Qué hace | Ejemplo: mayonesa AlaCena en Metro |
 |:--|:--|:--|
-| **GitHub Actions**<br><sub>Python</sub> | Abre las 211 páginas de producto, sin que nadie lo lance. | |
-| **Bronze**<br><sub>crudo</sub> | Guarda la respuesta tal como llega. | `{"Price": 12.9, "ListPrice": 14.0}` |
-| **Silver**<br><sub>limpio</sub> | Saca un precio limpio por cada cantidad. | 1 unidad: 12.90<br>pack de 2: 28.00 |
-| **Gold**<br><sub>calculado</sub> | Calcula lo mínimo que pagas. | 2 mayonesas: 25.80, sueltas |
-| **Resultado**<br><sub>publicado</sub> | El cuadro del día en este README y el historial en Databricks. | |
-
-Todos los días, cerca de la 1 a. m., GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. Si se atrasa o una tienda no responde, lo intenta otra vez a las 2, 3 y 4 a. m. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
-
-**Para comprobar un precio:** [`python enlaces.py`](enlaces.py) muestra en la terminal los enlaces de esos 10 productos en cada supermercado, sueltos y en pack, con el último precio guardado al lado. Con una palabra, solo los que la tengan: `python enlaces.py leche`.
+| **preparar** | Crea las tablas que falten y guarda la configuración. | |
+| **leer_tiendas** | Abre las 211 páginas de producto. | |
+| **bronze**<br><sub>crudo</sub> | Guarda la respuesta tal como llega. | `{"Price": 12.9, "ListPrice": 14.0}` |
+| **silver**<br><sub>limpio</sub> | Saca un precio limpio por cada cantidad. | 1 unidad: 12.90<br>pack de 2: 28.00 |
+| **gold**<br><sub>calculado</sub> | Calcula lo mínimo que pagas. | 2 mayonesas: 25.80, sueltas |
 
 Qué guarda cada tabla y cómo agregar un producto está en [CAPAS.md](CAPAS.md).
+
+**Para comprobar un precio:** [`python enlaces.py`](enlaces.py) muestra en la terminal los enlaces de esos 10 productos en cada supermercado, sueltos y en pack, con el último precio guardado al lado. Con una palabra, solo los que la tengan: `python enlaces.py leche`.
 
 ---
 

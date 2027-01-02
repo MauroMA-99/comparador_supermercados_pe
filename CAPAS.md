@@ -2,22 +2,26 @@
 
 [← Volver a los precios](README.md)
 
-Los precios pasan por tres capas: bronze, silver y gold. Cada una parte de lo que dejó la anterior y lo entrega más listo para usar. A este orden se le llama [arquitectura medallion](https://docs.databricks.com/aws/en/lakehouse/medallion).
+Los precios pasan por tres capas en Databricks: bronze, silver y gold. Cada una parte de lo que dejó la anterior y lo entrega más listo para usar. A este orden se le llama [arquitectura medallion](https://docs.databricks.com/aws/en/lakehouse/medallion).
 
-| Paso | Qué pasa | Ejemplo: aceite Primor Clásico 1.8 L en Makro |
+El recorrido lo hace un [job](https://docs.databricks.com/aws/en/jobs/) de cinco pasos. Cada paso es un notebook y empieza cuando termina el anterior:
+
+| Paso | Qué hace | Ejemplo: aceite Primor Clásico 1.8 L en Makro |
 |:--|:--|:--|
-| **Tiendas en línea** | Se abre cada página de Makro, Plaza Vea, Metro, Tottus y Wong. | |
-| **Bronze** | Se guarda la respuesta de la tienda, sin tocar. | `{"Price": 17.0, … "Value": "0.80"}` |
-| **Silver** | Se revisa y se pasa a precios limpios, con un mismo formato. | 1 botella: 17.00<br>3 botellas: 48.60 (16.20 c/u) |
-| **Gold** | Se calcula lo mínimo que pagas por cada cantidad. | 1 botella: 17.00<br>2 botellas: 34.00<br>3 botellas: 48.60 |
-| **README** | Se publican los cuadros, con lo más barato marcado. | |
+| [**preparar**](notebooks/preparar.py) | Crea los esquemas, las tablas y el volumen que falten, y guarda la configuración. | |
+| [**leer_tiendas**](notebooks/leer_tiendas.py) | Abre cada página de Makro, Plaza Vea, Metro, Tottus y Wong, y deja las respuestas en un archivo del volumen. | `20270101-231348.jsonl.gz` |
+| [**bronze**](notebooks/bronze.py) | Pasa ese archivo a una tabla, sin tocar nada. | `{"Price": 17.0, … "Value": "0.80"}` |
+| [**silver**](notebooks/silver.py) | Revisa cada respuesta y la deja en precios limpios, con un mismo formato. | 1 botella: 17.00<br>3 botellas: 48.60 (16.20 c/u) |
+| [**gold**](notebooks/gold.py) | Calcula lo mínimo que pagas por cada cantidad. | 1 botella: 17.00<br>2 botellas: 34.00<br>3 botellas: 48.60 |
 
-Aquí está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 11:13 p. m. Son ejemplos fijos, para explicar cada columna: los precios del día están en el [README](README.md). Si un ejemplo es inventado, lo dice.
+Está programado todos los días a la 1:00 a. m. de Perú. Su configuración está en [`databricks/job.yml`](databricks/job.yml).
+
+Abajo está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 11:13 p. m. Son ejemplos fijos, para explicar cada columna: los precios del día están en el [README](README.md). Si un ejemplo es inventado, lo dice.
 
 Cuatro palabras que se repiten:
 
 - **Publicación:** la página de un producto en una tienda. El aceite Primor tiene cinco, una por supermercado.
-- **Carga:** una corrida completa del programa. Su nombre es la fecha y la hora en que empezó. `20270101-231348` es la del 1 de enero de 2027 a las 11:13:48 p. m.
+- **Carga:** una corrida completa del job. Su nombre es la fecha y la hora en que empezó. `20270101-231348` es la del 1 de enero de 2027 a las 11:13:48 p. m.
 - **Clave:** las columnas que, juntas, no se repiten. Con ellas se ubica una sola fila.
 - **Vista:** una consulta guardada. Se calcula cada vez que se abre.
 
@@ -46,7 +50,9 @@ Las tres últimas son vistas. En SQL, cada nombre lleva adelante su capa: `canas
 
 Abre cada página y guarda la respuesta completa, sin corregir nada. El precio de ayer ya no está en la web: si aparece un error al leerlo, se vuelve a procesar esta copia.
 
-Código: [`canasta/bronze.py`](canasta/bronze.py)
+`leer_tiendas` deja un archivo por carga en el volumen `archivos`. Después, [Auto Loader](https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/) pasa a la tabla solo los archivos nuevos: recuerda cuáles ya leyó.
+
+Código: [`notebooks/leer_tiendas.py`](notebooks/leer_tiendas.py), [`notebooks/bronze.py`](notebooks/bronze.py) y [`canasta/bronze.py`](canasta/bronze.py)
 
 ### `respuestas`
 
@@ -60,7 +66,7 @@ carga_id        carga en la que se leyó                         STRING
 capturado_en    momento en que se leyó la página, hora de Perú  TIMESTAMP_NTZ
 tienda          supermercado                                    STRING
 publicacion_id  página leída                                    STRING
-url             dirección que abrió el programa                 STRING
+url             dirección que abrió el job                      STRING
 estado_http     cómo respondió la tienda: 200 si cargó bien     INT
 respuesta       todo lo que devolvió la página, sin tocar       STRING
 ```
@@ -124,7 +130,7 @@ Y así pasa a silver:
 
 Cada tienda responde a su manera. Aquí las cinco quedan con el mismo formato. `publicaciones` y `canastas` salen de archivos que se llenan a mano; `precios` y `rechazados` se llenan en cada carga.
 
-Código: [`canasta/silver.py`](canasta/silver.py)
+Código: [`notebooks/silver.py`](notebooks/silver.py) y [`canasta/silver.py`](canasta/silver.py)
 
 ### `publicaciones`
 
@@ -140,7 +146,7 @@ producto           a qué producto corresponde                           STRING
 unidades_por_pack  cuántas unidades trae: 1 si se vende suelta          INT
 contenido          peso, volumen o cantidad que debe decir el nombre    STRING
 codigo_barras      código de barras que le corresponde                  STRING
-url                dirección que lee el programa                        STRING
+url                dirección que lee el job                             STRING
 pagina             dirección que abre una persona                       STRING
 ```
 
@@ -291,7 +297,7 @@ Menestras       Pallar Costeño                                   1
 
 Cada tabla responde una pregunta, sin hacer más cuentas.
 
-Código: [`canasta/gold.py`](canasta/gold.py) para la tabla y [`sql/gold.sql`](sql/gold.sql) para las tres vistas.
+Código: [`notebooks/gold.py`](notebooks/gold.py), con [`canasta/gold.py`](canasta/gold.py) para la tabla y [`sql/gold.sql`](sql/gold.sql) para las tres vistas.
 
 ### `costo_por_cantidad`
 
@@ -456,37 +462,31 @@ WHERE p.publicacion_id = 'makro-aceite-1' AND p.fecha = DATE '2027-01-01'
 ## Qué pasa si algo sale mal
 
 - **Dos cargas en un mismo día:** los precios nuevos reemplazan a los de ese día. No se duplican.
-- **Una tienda no responde:** tras dos páginas fallidas se la deja tranquila hasta el siguiente intento. Hay cuatro por día: 1:07, 2:07, 3:07 y 4:07 a. m. Cada uno lee solo lo que falte. Si ninguno lo consigue, en el README sale «sin dato hoy» y los días anteriores no se tocan.
+- **Una tienda no responde:** tras dos páginas fallidas se la deja tranquila hasta la siguiente corrida. En el README sale «sin dato hoy» y los días anteriores no se tocan.
+- **Ninguna tienda responde:** `leer_tiendas` queda en rojo. Los pasos que siguen corren igual, con lo que ya había.
+- **Falla otro paso:** con [Repair run](https://docs.databricks.com/aws/en/jobs/repair-job-failures) se repite solo ese y los que vienen después.
 - **Una página llega a medias:** se lee una vez más. Si sigue mal, queda en `rechazados` y las demás continúan.
 - **La página cambió de producto:** no entra al historial. Queda en `rechazados` con el motivo.
 
-## Dónde se guarda cada tabla
+## Dónde se guarda cada cosa
 
-Hoy el programa corre en GitHub Actions:
-
-```
-tabla               dónde está hoy
-respuestas          archivo adjunto a cada carga, por 90 días
-publicaciones       config/publicaciones.csv
-precios             un archivo por día en datos/precios
-rechazados          resumen de cada carga
-canastas            config/productos.csv
-costo_por_cantidad  se vuelve a calcular en cada carga
-las tres vistas     se vuelven a calcular en cada carga
-```
-
-Las mismas tablas existen en Databricks, con los mismos nombres. Las llena un job de cinco pasos, uno por notebook, que usa este mismo código:
+Todo está en el catálogo `workspace` de Databricks:
 
 ```
-paso          notebook                   qué hace
-preparar      notebooks/preparar.py      crea las tablas que falten y guarda la configuración
-leer_tiendas  notebooks/leer_tiendas.py  abre cada página y deja el archivo en el volumen
-bronze        notebooks/bronze.py        pasa los archivos nuevos a respuestas
-silver        notebooks/silver.py        saca los precios limpios
-gold          notebooks/gold.py          calcula los cuadros
+qué                    dónde                                                   tipo
+archivo de cada carga  /Volumes/workspace/canasta_bronze/archivos/respuestas/  volumen
+respuestas             workspace.canasta_bronze.respuestas                     tabla Delta
+publicaciones          workspace.canasta_silver.publicaciones                  tabla Delta
+precios                workspace.canasta_silver.precios                        tabla Delta
+rechazados             workspace.canasta_silver.rechazados                     tabla Delta
+canastas               workspace.canasta_silver.canastas                       tabla Delta
+costo_por_cantidad     workspace.canasta_gold.costo_por_cantidad               tabla Delta
+historial_precios      workspace.canasta_gold.historial_precios                vista
+packs                  workspace.canasta_gold.packs                            vista
+canasta_diaria         workspace.canasta_gold.canasta_diaria                   vista
 ```
 
-Su configuración está en [`databricks/job.yml`](databricks/job.yml).
+`precios` guarda todos los días. Si en [`datos/precios`](datos/precios) hay un día que la tabla no tiene, `preparar` lo agrega.
 
 ## Para agregar un producto
 
@@ -500,17 +500,12 @@ No hace falta tocar el código:
 
 Cada página lleva su propio código de barras, porque algunas tiendas usan otro para el mismo producto.
 
-## Para cambiar un texto del README
-
-Se edita [`canasta/plantilla_readme.md`](canasta/plantilla_readme.md). Lo que se cambie directo en el README se pierde en la siguiente carga, porque se vuelve a escribir. Lo que va entre llaves dobles, como `{{cuadros}}`, lo llena el programa.
+En la siguiente corrida, `preparar` guarda el producto y `leer_tiendas` ya lee sus páginas.
 
 ## Para correrlo
 
-```
-pip install -r requirements.txt
-python correr.py              lee las tiendas y actualiza todo
-python correr.py --pendiente  lee solo las páginas que aún no tienen precio de hoy
-python correr.py --sin-red    rehace los cuadros con los precios ya guardados
-python enlaces.py             muestra los enlaces de los 10 productos de los cuadros
-python -m pytest pruebas      comprueba que todo funcione
-```
+1. En Databricks, crea un job y abre su menú **⋮** > [**Switch to code version (YAML)**](https://docs.databricks.com/aws/en/jobs/configure-job).
+2. Pega [`databricks/job.yml`](databricks/job.yml) y guarda.
+3. Toca **Run now**.
+
+El job toma los notebooks y el código directo de este repositorio, así que no hay que copiar nada más.
