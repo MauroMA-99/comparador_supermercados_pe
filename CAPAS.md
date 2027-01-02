@@ -474,7 +474,7 @@ Las mismas tablas existen en Databricks, con los mismos nombres. Las llena [`not
 
 No hace falta tocar el código:
 
-1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, foto y las cantidades que se comparan. Con un número en `orden_cuadro`, su cuadro sale en el README; sin número, solo se guardan sus precios.
+1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, dibujo (un archivo de [`docs/dibujos`](docs/dibujos), sin el `.svg`) y las cantidades que se comparan. Con un número en `orden_cuadro`, su cuadro sale en el README; sin número, solo se guardan sus precios.
 2. Una fila por cada página en [`config/publicaciones.csv`](config/publicaciones.csv): tienda, unidades por pack, peso, código de barras y dirección.
 
 Cada página lleva su propio código de barras, porque algunas tiendas usan otro para el mismo producto.
@@ -489,5 +489,6 @@ Se edita [`canasta/plantilla_readme.md`](canasta/plantilla_readme.md). Lo que se
 pip install -r requirements.txt
 python correr.py              lee las tiendas y actualiza todo
 python correr.py --sin-red    rehace los cuadros con los precios ya guardados
+python enlaces.py             muestra los enlaces de los 10 productos de los cuadros
 python -m pytest pruebas      comprueba que todo funcione
 ```

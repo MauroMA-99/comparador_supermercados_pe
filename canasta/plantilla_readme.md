@@ -99,8 +99,12 @@ Abajo está ese mismo cuadro para **los 10 productos más vendidos** de los {{pr
 
 Todas las mañanas, cerca de las 7:23, GitHub Actions abre la página de cada producto, guarda los precios en [`datos/precios`](datos/precios) y vuelve a escribir este README. [Ver las cargas](https://github.com/MauroMA-99/comparador_supermercados_pe/actions/workflows/cargar_precios.yml).
 
+**Para comprobar un precio:** [`python enlaces.py`](enlaces.py) muestra en la terminal los enlaces de esos 10 productos en cada supermercado, sueltos y en pack, con el último precio guardado al lado. Con una palabra, solo los que la tengan: `python enlaces.py leche`.
+
 Qué guarda cada tabla y cómo agregar un producto está en [CAPAS.md](CAPAS.md).
 
 ---
 
-<sub>Los precios y las fotos son de cada tienda. Logos: Plaza Vea y Wikimedia Commons.</sub>
+Proyecto personal, sin relación con los supermercados ni con las marcas. Las marcas y los logos son de sus dueños.
+
+<sub>Los precios son los publicados en la web de cada tienda. Los dibujos de los productos son propios. Logos: Plaza Vea y Wikimedia Commons.</sub>

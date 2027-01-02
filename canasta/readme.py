@@ -4,6 +4,7 @@ from datetime import datetime
 from pathlib import Path
 
 PLANTILLA = Path(__file__).parent / "plantilla_readme.md"
+DIBUJOS = Path(__file__).parent.parent / "docs/dibujos"
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 NB = "\u00a0"  # espacio que no se parte en dos líneas
@@ -87,15 +88,20 @@ def resumen_de_grupos(filas):
     return "\n".join(lineas)
 
 
+def dibujo(p, n):
+    """El dibujo del pack si existe (leche-6.svg); si no, el de una unidad."""
+    pack = f"{p['dibujo']}-{n}.svg"
+    return f"docs/dibujos/{pack if (DIBUJOS / pack).exists() else p['dibujo'] + '.svg'}"
+
+
 def cuadro(p, costos, paginas, menores):
     """El cuadro de un producto: una fila por cantidad y una columna por tienda."""
     logos = " | ".join(f'<img src="{url}" width="{ancho}" alt="{t}">' for t, (url, ancho) in TIENDAS.items())
     filas = [f"### {p['titulo']}", "", f"| Llevas | {logos} |", "|:--:|" + ":--:|" * len(TIENDAS)]
     for n in p["cantidades"]:
-        imagen = p["foto_pack"] if p["foto_pack"] and n >= 6 else p["foto"]
         nombre = p["singular"] if n == 1 else p["plural"]
         celdas = [celda(costos[(p["producto"], n, t)], t in paginas, menores.get((p["producto"], t))) for t in TIENDAS]
-        filas.append(f'| <img src="{imagen}" width="84" alt="{p["titulo"]}"><br><b>{n}{NB}{nombre}</b> | '
+        filas.append(f'| <img src="{dibujo(p, n)}" width="84" alt="{p["titulo"]}"><br><b>{n}{NB}{nombre}</b> | '
                      + " | ".join(celdas) + " |")
     return "\n".join(filas) + "\n\n" + fuente(paginas)
 

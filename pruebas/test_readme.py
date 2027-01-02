@@ -16,6 +16,7 @@ def test_configuracion_completa():
     assert {p["producto"] for p in PUBLICACIONES} == nombres
     assert max(Counter(p["publicacion_id"] for p in PUBLICACIONES).values()) == 1
     assert {p["tienda"] for p in PUBLICACIONES} == set(readme.TIENDAS)
+    assert all((readme.DIBUJOS / f"{p['dibujo']}.svg").exists() for p in PRODUCTOS)
     for p in PRODUCTOS:  # lo que pide una canasta tiene que estar entre las cantidades que calcula gold
         assert {p["cantidad_canasta"], p["cantidad_grupo"]} - {""} <= set(p["cantidades"].split()), p["producto"]
 
