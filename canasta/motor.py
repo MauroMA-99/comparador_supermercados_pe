@@ -1,14 +1,7 @@
-"""Dónde viven las tablas. Es lo único que cambia al pasar el proyecto a Databricks.
+"""Dónde viven las tablas: DuckDB en GitHub Actions, Delta en Databricks.
 
-Equivalencias en un notebook de Databricks:
-  ejecutar    spark.sql(sql)
-  consultar   [fila.asDict() for fila in spark.sql(sql).collect()]
-  agregar     spark.createDataFrame(filas, spark.table(tabla).schema).write.insertInto(tabla)
-  reemplazar  INSERT INTO tabla REPLACE USING (claves) SELECT * FROM nuevas
-              (Databricks Runtime 16.3 o superior; borra e inserta en un solo paso)
-              https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-dml-insert-into
+Las dos clases tienen los mismos métodos, así que bronze, silver y gold no saben cuál usan.
 """
-import duckdb
 
 
 def sentencias(ruta):
@@ -19,8 +12,12 @@ def sentencias(ruta):
 
 
 class Motor:
+    """DuckDB: una base en memoria que se arma en cada corrida."""
+
     def __init__(self, ruta=":memory:"):
+        import duckdb  # aquí y no arriba: en Databricks no hace falta instalarlo
         self.con = duckdb.connect(ruta)
+        self.con.execute("CREATE TYPE TIMESTAMP_NTZ AS TIMESTAMP")  # fecha y hora sin zona, como se llama en Databricks
 
     def ejecutar(self, sql):
         self.con.execute(sql)
@@ -45,11 +42,11 @@ class Motor:
                 f"INSERT INTO {tabla} ({', '.join(columnas)}) VALUES ({marcas})",
                 [[fila[c] for c in columnas] for fila in filas])
 
-    def reemplazar(self, tabla, filas, claves):
-        """Cambia las filas que coinciden en las claves por las nuevas, todo o nada."""
+    def reemplazar(self, tabla, filas, claves=()):
+        """Cambia las filas que coinciden en las claves por las nuevas, todo o nada. Sin claves, cambia la tabla entera."""
         if not filas:
             return
-        igual = " AND ".join(f"v.{c} = n.{c}" for c in claves)
+        igual = " AND ".join(f"v.{c} = n.{c}" for c in claves) or "TRUE"
         self.ejecutar("BEGIN")
         try:
             self.ejecutar(f"CREATE OR REPLACE TEMP TABLE nuevas AS SELECT * FROM {tabla} LIMIT 0")
@@ -60,3 +57,36 @@ class Motor:
         except Exception:
             self.ejecutar("ROLLBACK")
             raise
+
+
+class MotorDatabricks:
+    """Tablas Delta: quedan guardadas entre una corrida y otra."""
+
+    def __init__(self, spark):
+        self.spark = spark
+
+    def ejecutar(self, sql):
+        self.spark.sql(sql)
+
+    def consultar(self, sql):
+        return [fila.asDict() for fila in self.spark.sql(sql).collect()]
+
+    guion = Motor.guion
+
+    def agregar(self, tabla, filas):
+        if filas:
+            self._vista(tabla, filas)
+            self.ejecutar(f"INSERT INTO {tabla} SELECT * FROM nuevas")
+
+    def reemplazar(self, tabla, filas, claves=()):
+        """REPLACE USING borra e inserta en un solo paso.
+
+        https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-dml-insert-into
+        """
+        if filas:
+            self._vista(tabla, filas)
+            destino = f"INTO {tabla} REPLACE USING ({', '.join(claves)})" if claves else f"OVERWRITE {tabla}"
+            self.ejecutar(f"INSERT {destino} SELECT * FROM nuevas")
+
+    def _vista(self, tabla, filas):
+        self.spark.createDataFrame(filas, self.spark.table(tabla).schema).createOrReplaceTempView("nuevas")

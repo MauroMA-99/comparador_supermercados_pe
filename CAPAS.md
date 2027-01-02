@@ -51,7 +51,7 @@ Lo que devolvió cada página. Cada carga agrega 94 filas; las anteriores no se 
 ```
 columna         qué guarda                                      tipo
 carga_id        carga en la que se leyó                         STRING
-capturado_en    momento en que se leyó la página, hora de Perú  TIMESTAMP
+capturado_en    momento en que se leyó la página, hora de Perú  TIMESTAMP_NTZ
 tienda          supermercado                                    STRING
 publicacion_id  página leída                                    STRING
 url             dirección que abrió el programa                 STRING

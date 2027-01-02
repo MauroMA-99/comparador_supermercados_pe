@@ -33,17 +33,32 @@ def precio_desde_csv(f):
 
 
 def preparar(motor, raiz):
-    """Crea las tablas y carga la configuración y el historial. Devuelve (publicaciones, {nombre: datos del producto})."""
+    """Crea las tablas y carga la configuración. Devuelve (publicaciones, {nombre: datos del producto})."""
     motor.guion(raiz / "sql/tablas.sql")
     publicaciones = leer_csv(raiz / "config/publicaciones.csv")
     productos = leer_csv(raiz / "config/productos.csv")
-    motor.agregar("canasta_silver.publicaciones",
-                  [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
-    motor.agregar("canasta_silver.canasta",
-                  [{"producto": p["producto"], "cantidad": int(p["cantidad_canasta"])} for p in productos if p["cantidad_canasta"]])
-    for ruta in sorted((raiz / "datos/precios").glob("*.csv")):
-        motor.agregar("canasta_silver.precios", [precio_desde_csv(f) for f in leer_csv(ruta)])
+    motor.reemplazar("canasta_silver.publicaciones",
+                     [{**p, "unidades_por_pack": int(p["unidades_por_pack"])} for p in publicaciones])
+    motor.reemplazar("canasta_silver.canasta",
+                     [{"producto": p["producto"], "cantidad": int(p["cantidad_canasta"])} for p in productos if p["cantidad_canasta"]])
     return publicaciones, {p["producto"]: {**p, "cantidades": [int(n) for n in p["cantidades_cuadro"].split()]} for p in productos}
+
+
+def ultimas_cargas(motor):
+    """{fecha: última carga que ya está en el historial}."""
+    return {f["fecha"]: f["carga_id"] for f in motor.consultar(
+        "SELECT fecha, MAX(carga_id) AS carga_id FROM canasta_silver.precios GROUP BY fecha")}
+
+
+def cargar_historial(motor, raiz):
+    """Pasa al historial los días de datos/precios que falten o que tengan una carga más nueva. Devuelve esas fechas."""
+    ultimas, fechas = ultimas_cargas(motor), []
+    for ruta in sorted((raiz / "datos/precios").glob("*.csv")):
+        filas = [precio_desde_csv(f) for f in leer_csv(ruta)]
+        if max(f["carga_id"] for f in filas) > ultimas.get(filas[0]["fecha"], ""):
+            motor.reemplazar("canasta_silver.precios", filas, ("fecha",))
+            fechas.append(filas[0]["fecha"])
+    return fechas
 
 
 def guardar_respuestas(raiz, carga_id, respuestas):
@@ -67,6 +82,7 @@ def correr(raiz=RAIZ, sin_red=False, ahora=None, **opciones):
     """Devuelve (motor, precios, rechazados). opciones: descargar y pausa, para las pruebas."""
     motor = Motor()
     publicaciones, productos = preparar(motor, raiz)
+    cargar_historial(motor, raiz)
     precios, rechazados = [], []
     if not sin_red:
         ahora = ahora or datetime.now(bronze.LIMA)

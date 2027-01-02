@@ -1,7 +1,6 @@
-"""Corre sql/tablas.sql y sql/gold.sql en Spark y compara con DuckDB.
+"""Arma las tablas y las vistas en Spark, el motor de Databricks, y compara con DuckDB.
 
-Sirve para saber que las consultas pasarán a Databricks sin cambios. No es parte
-de pytest porque Spark pesa mucho: python pruebas/comprobar_spark.py
+No es parte de pytest porque Spark pesa mucho: python pruebas/comprobar_spark.py
 """
 import shutil
 import sys
@@ -16,7 +15,7 @@ RAIZ = Path(__file__).parent.parent
 sys.path.insert(0, str(RAIZ))
 import correr  # noqa: E402
 from canasta import gold, readme  # noqa: E402
-from canasta.motor import sentencias  # noqa: E402
+from canasta.motor import MotorDatabricks  # noqa: E402
 
 copia = Path(tempfile.mkdtemp()) / "copia"
 for carpeta in ("config", "sql"):
@@ -34,17 +33,11 @@ almacen = tempfile.mkdtemp()
 spark = (SparkSession.builder.master("local[2]").config("spark.ui.enabled", "false").config("spark.sql.shuffle.partitions", "2")
          .config("spark.sql.warehouse.dir", almacen).config("spark.sql.ansi.enabled", "true").getOrCreate())
 spark.sparkContext.setLogLevel("ERROR")
-
-
-def guion(ruta):
-    for sentencia in sentencias(ruta):
-        spark.sql(sentencia)
-
-
-guion(RAIZ / "sql/tablas.sql")
+en_spark = MotorDatabricks(spark)
+en_spark.guion(RAIZ / "sql/tablas.sql")
 for tabla in ("canasta_silver.precios", "canasta_silver.canasta", "canasta_gold.costo_por_cantidad"):
-    spark.createDataFrame(motor.consultar(f"SELECT * FROM {tabla}"), spark.table(tabla).schema).write.insertInto(tabla)
-guion(RAIZ / "sql/gold.sql")
+    en_spark.agregar(tabla, motor.consultar(f"SELECT * FROM {tabla}"))
+en_spark.guion(RAIZ / "sql/gold.sql")
 
 
 def igualar(filas):
@@ -58,11 +51,10 @@ for vista in ("historial_precios", "packs", "canasta_diaria"):
     if tipos != spark.table(f"canasta_gold.{vista}").dtypes:
         todo_bien = False
         print(f"{vista}: tipos distintos", tipos, spark.table(f"canasta_gold.{vista}").dtypes)
-    en_duck = igualar(motor.consultar(f"SELECT * FROM canasta_gold.{vista}"))
-    en_spark = igualar([r.asDict() for r in spark.table(f"canasta_gold.{vista}").collect()])
-    todo_bien &= en_duck == en_spark
-    print(f"{vista}: {len(en_spark)} filas, {'iguales' if en_duck == en_spark else 'DISTINTAS'}")
-    if en_duck != en_spark:
-        print([p for p in zip(en_duck, en_spark) if p[0] != p[1]][:3])
+    filas, filas_spark = (igualar(m.consultar(f"SELECT * FROM canasta_gold.{vista}")) for m in (motor, en_spark))
+    todo_bien &= filas == filas_spark
+    print(f"{vista}: {len(filas)} filas, {'iguales' if filas == filas_spark else 'DISTINTAS'}")
+    if filas != filas_spark:
+        print([p for p in zip(filas, filas_spark) if p[0] != p[1]][:3])
 spark.stop()
 sys.exit(0 if todo_bien else 1)

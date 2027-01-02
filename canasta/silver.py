@@ -141,7 +141,9 @@ def cargar(motor, respuestas, publicaciones, fecha):
     por_id = {p["publicacion_id"]: p for p in publicaciones}
     precios, rechazados = [], []
     for r in respuestas:
-        pub = por_id[r["publicacion_id"]]
+        pub = por_id.get(r["publicacion_id"])
+        if not pub:
+            continue  # una página que ya no se vigila
         try:
             if r["estado_http"] not in (200, 206):
                 raise Rechazo(f"la página no cargó (estado {r['estado_http']}): {r['respuesta'][:120]}")

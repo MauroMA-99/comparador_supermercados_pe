@@ -2,9 +2,9 @@ CREATE SCHEMA IF NOT EXISTS canasta_bronze;
 CREATE SCHEMA IF NOT EXISTS canasta_silver;
 CREATE SCHEMA IF NOT EXISTS canasta_gold;
 
--- Bronze: una fila por página leída. Solo se agregan filas.
+-- Bronze: una fila por página leída. Solo se agregan filas. capturado_en va en hora de Perú, sin zona.
 CREATE TABLE IF NOT EXISTS canasta_bronze.respuestas (
-  carga_id STRING, capturado_en TIMESTAMP, tienda STRING, publicacion_id STRING,
+  carga_id STRING, capturado_en TIMESTAMP_NTZ, tienda STRING, publicacion_id STRING,
   url STRING, estado_http INT, respuesta STRING
 );
 
