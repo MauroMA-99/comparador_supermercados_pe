@@ -6,12 +6,12 @@ Los precios pasan por tres capas: bronze, silver y gold. Cada una parte de lo qu
 
 <p><img src="docs/capas.svg" width="520" alt="Recorrido de un precio: las cinco tiendas en línea, bronze, silver, gold y el README"></p>
 
-Aquí está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 7:01 p. m. Si un ejemplo es inventado, lo dice.
+Aquí está cada tabla con todas sus columnas y filas reales de la carga del 1 de enero de 2027, 11:13 p. m. Si un ejemplo es inventado, lo dice.
 
 Cuatro palabras que se repiten:
 
 - **Publicación:** la página de un producto en una tienda. El aceite Primor tiene cinco, una por supermercado.
-- **Carga:** una corrida completa del programa. Su nombre es la fecha y la hora en que empezó. `20270101-190126` es la del 1 de enero de 2027 a las 7:01:26 p. m.
+- **Carga:** una corrida completa del programa. Su nombre es la fecha y la hora en que empezó. `20270101-231348` es la del 1 de enero de 2027 a las 11:13:48 p. m.
 - **Clave:** las columnas que, juntas, no se repiten. Con ellas se ubica una sola fila.
 - **Vista:** una consulta guardada. Se calcula cada vez que se abre.
 
@@ -19,22 +19,22 @@ Cuatro palabras que se repiten:
 
 ```
 capa    tabla               filas  cada fila es
-bronze  respuestas             94  una página leída en una carga
-silver  publicaciones          94  una página que se vigila
-silver  precios               110  un precio de una página en un día
+bronze  respuestas            211  una página leída en una carga
+silver  publicaciones         211  una página que se vigila
+silver  precios               251  un precio de una página en un día
 silver  rechazados              0  una página que no pasó la revisión
-silver  canasta                 5  un producto de la canasta fija
-gold    costo_por_cantidad    250  una cantidad de un producto en una tienda
-gold    historial_precios     110  un precio y cuánto cambió
-gold    packs                  20  un pack frente a comprar suelto
-gold    canasta_diaria          5  la canasta fija en una tienda
+silver  canastas               30  un producto de una canasta
+gold    costo_por_cantidad    585  una cantidad de un producto en una tienda
+gold    historial_precios     251  un precio y cuánto cambió
+gold    packs                  28  un pack frente a comprar suelto
+gold    canasta_diaria         30  una canasta en una tienda
 ```
 
 <sub>En el celular, desliza cada cuadro hacia un lado para verlo completo.</sub>
 
 Las tres últimas son vistas. En SQL, cada nombre lleva adelante su capa: `canasta_bronze.respuestas`, `canasta_silver.precios`, `canasta_gold.packs`.
 
-**Ir a:** [respuestas](#respuestas) · [publicaciones](#publicaciones) · [precios](#precios) · [rechazados](#rechazados) · [canasta](#canasta) · [costo_por_cantidad](#costo_por_cantidad) · [historial_precios](#historial_precios) · [packs](#packs) · [canasta_diaria](#canasta_diaria) · [cómo se unen](#cómo-se-unen)
+**Ir a:** [respuestas](#respuestas) · [publicaciones](#publicaciones) · [precios](#precios) · [rechazados](#rechazados) · [canastas](#canastas) · [costo_por_cantidad](#costo_por_cantidad) · [historial_precios](#historial_precios) · [packs](#packs) · [canasta_diaria](#canasta_diaria) · [cómo se unen](#cómo-se-unen)
 
 ## 🥉 Bronze: lo que respondió la tienda
 
@@ -44,7 +44,7 @@ Código: [`canasta/bronze.py`](canasta/bronze.py)
 
 ### `respuestas`
 
-Lo que devolvió cada página. Cada carga agrega 94 filas; las anteriores no se tocan.
+Lo que devolvió cada página. Cada carga agrega 211 filas; las anteriores no se tocan.
 
 **Clave:** `carga_id` + `publicacion_id`
 
@@ -59,12 +59,12 @@ estado_http     cómo respondió la tienda: 200 si cargó bien     INT
 respuesta       todo lo que devolvió la página, sin tocar       STRING
 ```
 
-Dos de las 94 filas:
+Dos de las 211 filas:
 
 ```
 carga_id         capturado_en         tienda  publicacion_id   url                                                estado_http  respuesta
-20270101-190126  2027-01-01 19:01:28  Makro   makro-aceite-1   https://www.makro.plazavea.com.pe/api/catalog_sy…          200  [{"productId":"100091888","productName":"Aceite Vegetal PRIMOR Clásico Bot…
-20270101-190126  2027-01-01 19:03:37  Tottus  tottus-aceite-1  https://www.tottus.com.pe/tottus-pe/articulo/119…          200  <!DOCTYPE html><html lang="es"><head><meta name="viewport"…
+20270101-231348  2027-01-01 23:13:51  Makro   makro-aceite-1   https://www.makro.plazavea.com.pe/api/catalog_sy…          200  [{"productId":"100091888","productName":"Aceite Vegetal PRIMOR Clásico Bot…
+20270101-231348  2027-01-01 23:18:45  Tottus  tottus-aceite-1  https://www.tottus.com.pe/tottus-pe/articulo/119…          200  <!DOCTYPE html><html lang="es"><head><meta name="viewport"…
 ```
 
 `estado_http` dice cómo fue la lectura:
@@ -75,10 +75,10 @@ carga_id         capturado_en         tienda  publicacion_id   url              
 
 `respuesta` es la columna más pesada:
 
-- Makro, Plaza Vea, Metro y Wong tienen una dirección que entrega solo los datos del producto, en JSON. La del aceite en Makro son 11,008 caracteres.
+- Makro, Plaza Vea, Metro y Wong tienen una dirección que entrega solo los datos del producto, en JSON. La del aceite en Makro son 11,010 caracteres.
 - En Tottus se lee la página web entera: 1,212,892 caracteres. Los datos del producto vienen adentro, en un bloque JSON.
 
-Las 94 respuestas comprimidas ocupan 3.7 MB.
+Las 211 respuestas comprimidas ocupan 8.3 MB.
 
 De la respuesta de Makro se usa esto:
 
@@ -116,7 +116,7 @@ Y así pasa a silver:
 
 ## 🥈 Silver: precios limpios
 
-Cada tienda responde a su manera. Aquí las cinco quedan con el mismo formato. `publicaciones` y `canasta` salen de archivos que se llenan a mano; `precios` y `rechazados` se llenan en cada carga.
+Cada tienda responde a su manera. Aquí las cinco quedan con el mismo formato. `publicaciones` y `canastas` salen de archivos que se llenan a mano; `precios` y `rechazados` se llenan en cada carga.
 
 Código: [`canasta/silver.py`](canasta/silver.py)
 
@@ -138,7 +138,7 @@ url                dirección que lee el programa                        STRING
 pagina             dirección que abre una persona                       STRING
 ```
 
-Tres de las 94 filas:
+Tres de las 211 filas:
 
 ```
 publicacion_id       tienda  producto                     unidades_por_pack  contenido  codigo_barras  url                                                pagina
@@ -149,7 +149,7 @@ makro-lavavajilla-2  Makro   Lavavajilla Ayudín 3X Poder                  2  90
 
 El Ayudín tiene dos páginas en Makro: la botella suelta y el pack de 2. Cada una tiene su código de barras y su precio.
 
-`codigo_barras` está vacío en tres páginas, porque la tienda no lo publica. Ahí se revisan solo el peso y las unidades.
+`codigo_barras` está vacío en 17 páginas, porque la tienda no lo publica. Ahí se revisan solo el peso y las unidades.
 
 ### `precios`
 
@@ -173,15 +173,15 @@ publicacion_id  página de donde salió                              STRING
 carga_id        carga que lo guardó                                STRING
 ```
 
-Cinco de las 110 filas (— es una celda vacía):
+Cinco de las 251 filas (— es una celda vacía):
 
 ```
 fecha       tienda  producto                         cantidad  tipo     precio_total  precio_unidad  precio_regular  precio_tarjeta  disponible  publicacion_id       carga_id
-2027-01-01  Makro   Aceite Primor Clásico                   1  unidad          17.00        17.0000           17.00               —  true        makro-aceite-1       20270101-190126
-2027-01-01  Makro   Aceite Primor Clásico                   3  escalon         48.60        16.2000               —               —  true        makro-aceite-1       20270101-190126
-2027-01-01  Makro   Lavavajilla Ayudín 3X Poder             2  pack            28.40        14.2000           28.40               —  true        makro-lavavajilla-2  20270101-190126
-2027-01-01  Tottus  Suavizante Downy Intense Floral         2  promo           44.90        22.4500               —               —  true        tottus-suavizante-1  20270101-190126
-2027-01-01  Wong    Aceite Primor Clásico                   1  unidad          19.90        19.9000           19.90           18.91  true        wong-aceite-1        20270101-190126
+2027-01-01  Makro   Aceite Primor Clásico                   1  unidad          17.00        17.0000           17.00               —  true        makro-aceite-1       20270101-231348
+2027-01-01  Makro   Aceite Primor Clásico                   3  escalon         48.60        16.2000               —               —  true        makro-aceite-1       20270101-231348
+2027-01-01  Makro   Lavavajilla Ayudín 3X Poder             2  pack            28.40        14.2000           28.40               —  true        makro-lavavajilla-2  20270101-231348
+2027-01-01  Tottus  Suavizante Downy Intense Floral         2  promo           44.90        22.4500               —               —  true        tottus-suavizante-1  20270101-231348
+2027-01-01  Wong    Aceite Primor Clásico                   1  unidad          19.90        19.9000           19.90           18.91  true        wong-aceite-1        20270101-231348
 ```
 
 Fila por fila:
@@ -198,7 +198,7 @@ Sobre tres columnas:
 - `precio_tarjeta` se guarda, pero no entra a los cuadros del README. Ahí va lo que paga cualquiera.
 - `disponible`: si es `false`, el precio se guarda y tampoco entra a los cuadros.
 
-**Por qué hay 110 filas si se leen 94 páginas:** cada página da un precio normal (71 `unidad` y 23 `pack`), y 16 dan además un precio por cantidad (15 `escalon` y 1 `promo`). 94 + 16 = 110. Cada día se suman otras tantas.
+**Por qué hay 251 filas si se leen 211 páginas:** cada página da un precio normal (179 `unidad` y 32 `pack`), y 40 dan además un precio por cantidad (35 `escalon` y 5 `promo`). 211 + 40 = 251. Cada día se suman otras tantas.
 
 **Antes de guardar un precio se revisa que la página:**
 
@@ -238,7 +238,7 @@ En esta carga no hubo ninguna. Ejemplo inventado: así quedaría si la página d
 
 ```
 fecha       carga_id         publicacion_id  tienda  producto               motivo
-2027-01-01  20270101-190126  makro-aceite-1  Makro   Aceite Primor Clásico  peso distinto: se esperaba 1.8l y dice 'Aceite Vegetal PRIMOR Clásico Botella 900ml'
+2027-01-01  20270101-231348  makro-aceite-1  Makro   Aceite Primor Clásico  peso distinto: se esperaba 1.8l y dice 'Aceite Vegetal PRIMOR Clásico Botella 900ml'
 ```
 
 Los motivos:
@@ -250,27 +250,35 @@ Los motivos:
 - `sin stock`: la tienda no da precio.
 - `respuesta inesperada`: la tienda cambió el formato de su página.
 
-### `canasta`
+### `canastas`
 
-Los cinco productos de la canasta fija y cuántas unidades lleva de cada uno. Con ella se compara siempre la misma compra. Sale de la columna `cantidad_canasta` de [`config/productos.csv`](config/productos.csv).
+Qué productos lleva cada canasta y cuántas unidades de cada uno. Una canasta es una compra fija: sirve para comparar siempre lo mismo. Hay seis: la básica y una por cada grupo del README.
 
-**Clave:** `producto`
+Sale de tres columnas de [`config/productos.csv`](config/productos.csv): `cantidad_canasta` para la básica, y `grupo` con `cantidad_grupo` para las demás.
 
-```
-columna   qué guarda                         tipo
-producto  producto                           STRING
-cantidad  cuántas unidades lleva la canasta  INT
-```
-
-Todas sus filas:
+**Clave:** `grupo` + `producto`
 
 ```
-producto                                  cantidad
-Arroz Extra Costeño                              1
-Aceite Primor Clásico                            1
-Fideos Don Vittorio spaghetti                    2
-Leche evaporada entera Gloria                    6
-Filete de atún Florida en aceite vegetal         6
+columna   qué guarda                                      tipo
+grupo     canasta: Canasta básica, Menestras, Lácteos, …  STRING
+producto  producto                                        STRING
+cantidad  cuántas unidades lleva                          INT
+```
+
+Diez de las 30 filas:
+
+```
+grupo           producto                                  cantidad
+Canasta básica  Arroz Extra Costeño                              1
+Canasta básica  Aceite Primor Clásico                            1
+Canasta básica  Fideos Don Vittorio spaghetti                    2
+Canasta básica  Leche reconstituida entera Gloria                6
+Canasta básica  Filete de atún Florida en aceite vegetal         6
+Menestras       Arveja partida Costeño                           1
+Menestras       Lenteja Costeño                                  1
+Menestras       Frijol canario Costeño                           1
+Menestras       Garbanzo Costeño                                 1
+Menestras       Pallar Costeño                                   1
 ```
 
 ## 🥇 Gold: listo para responder
@@ -296,7 +304,7 @@ costo_unidad   costo_total ÷ cantidad                         DECIMAL(10,4)
 es_mas_barato  si es la tienda más barata, o empata con ella  BOOLEAN
 ```
 
-Cinco de las 250 filas, las de 3 botellas de Ayudín:
+Cinco de las 585 filas, las de 3 botellas de Ayudín:
 
 ```
 fecha       producto                     cantidad  tienda     costo_total  costo_unidad  es_mas_barato
@@ -313,9 +321,9 @@ De dónde salen los 44.30 de Makro. Hay tres formas de llevar 3 botellas:
 - Tres sueltas con el precio desde 2 botellas: 3 × 15.00 = 45.00.
 - Un pack de 2 y una suelta: 28.40 + 15.90 = 44.30. Es la menor, y es la que se guarda.
 
-`costo_total` queda vacío si en esa tienda no se puede llevar esa cantidad. Makro vende la leche solo en pack de 6, así que 1, 2 y 3 latas no tienen costo ahí.
+`costo_total` queda vacío si en esa tienda no se puede llevar esa cantidad. Makro vende la leche solo en packs de 6 y de 12, así que 1, 2 y 3 latas no tienen costo ahí.
 
-**Por qué son 250 filas:** entre los 15 productos hay 50 cantidades (el aceite tiene tres: 1, 2 y 3 botellas), y cada una se calcula en las 5 tiendas. 50 × 5 = 250.
+**Por qué son 585 filas:** entre los 37 productos hay 117 cantidades (el aceite tiene tres: 1, 2 y 3 botellas), y cada una se calcula en las 5 tiendas. 117 × 5 = 585.
 
 ### `historial_precios`
 
@@ -366,7 +374,7 @@ ahorro        costo_suelto − precio_pack                   DECIMAL(10,2)
 conviene      si el pack sale más barato                   BOOLEAN
 ```
 
-Dos de las 20 filas:
+Dos de las 28 filas:
 
 ```
 fecha       tienda  producto                         unidades  precio_pack  costo_suelto  ahorro  conviene
@@ -377,38 +385,46 @@ fecha       tienda  producto                         unidades  precio_pack  cost
 - **Downy:** dos botellas sueltas cuestan 2 × 26.90 = 53.80 y el pack 44.90. Ahorras 8.90.
 - **Mayonesa:** dos bolsas sueltas cuestan 2 × 12.90 = 25.80 y el pack 28.00. Pagas 2.20 más.
 
-**Por qué son 20 filas si hay 23 packs:** tres no se pueden comparar, porque su tienda no vende la unidad suelta. Son la leche en Makro y en Plaza Vea, y el atún en Makro.
+**Por qué son 28 filas si hay 32 packs:** cuatro no se pueden comparar, porque Makro no vende la unidad suelta. Son sus dos packs de leche y sus dos packs de atún.
 
 ### `canasta_diaria`
 
-**¿Cuánto cuesta la misma compra en cada tienda?** Vista: suma los costos de los cinco productos de `canasta`.
+**¿En qué tienda sale más barata la misma compra?** Vista: suma lo que cuestan los productos de cada canasta. De aquí sale el resumen por tipo de artículo del README.
 
-**Clave:** `fecha` + `tienda`
-
-```
-columna     qué guarda                                 tipo
-fecha       día de los precios                         DATE
-tienda      supermercado                               STRING
-costo       lo que cuesta la canasta completa          DECIMAL(10,2)
-completa    si la tienda tiene los cinco productos     BOOLEAN
-cambio_pct  cambio desde su primer día completo, en %  DECIMAL(10,2)
-```
-
-Sus cinco filas:
+**Clave:** `fecha` + `grupo` + `tienda`
 
 ```
-fecha       tienda      costo  completa  cambio_pct
-2027-01-01  Makro      107.20  true            0.00
-2027-01-01  Tottus     107.30  true            0.00
-2027-01-01  Plaza Vea  108.80  true            0.00
-2027-01-01  Metro      111.30  true            0.00
-2027-01-01  Wong            —  false              —
+columna       qué guarda                                      tipo
+fecha         día de los precios                              DATE
+grupo         canasta                                         STRING
+tienda        supermercado                                    STRING
+costo         lo que cuesta la canasta completa               DECIMAL(10,2)
+completa      si la tienda tiene todos sus productos          BOOLEAN
+pct_mas_caro  cuánto más que en la tienda más barata, en %    DECIMAL(10,1)
+cambio_pct    cambio desde su primer día completo, en %       DECIMAL(10,2)
 ```
 
-- **Makro:** 23.90 (1 arroz) + 17.00 (1 aceite) + 10.40 (2 fideos) + 22.90 (6 leches) + 33.00 (6 atunes) = 107.20.
-- **Wong:** la leche no está en su web. La canasta queda incompleta y sin costo, para que no parezca la más barata.
+Diez de las 30 filas:
 
-`cambio_pct` compara con el primer día en que esa tienda tuvo los cinco productos. Ese día vale 0.
+```
+fecha       grupo           tienda      costo  completa  pct_mas_caro  cambio_pct
+2027-01-01  Canasta básica  Makro      107.20  true               0.0        0.00
+2027-01-01  Canasta básica  Tottus     108.00  true               0.7        0.00
+2027-01-01  Canasta básica  Plaza Vea  109.10  true               1.8        0.00
+2027-01-01  Canasta básica  Metro      110.70  true               3.3        0.00
+2027-01-01  Canasta básica  Wong       113.70  true               6.1        0.00
+2027-01-01  Menestras       Makro       30.80  true               0.0        0.00
+2027-01-01  Menestras       Metro       31.50  true               2.3        0.00
+2027-01-01  Menestras       Wong        32.30  true               4.9        0.00
+2027-01-01  Menestras       Plaza Vea       —  false                —           —
+2027-01-01  Menestras       Tottus          —  false                —           —
+```
+
+- **Canasta básica en Makro:** 23.90 (1 arroz) + 17.00 (1 aceite) + 10.40 (2 fideos) + 22.90 (6 leches) + 33.00 (6 atunes) = 107.20.
+- **Menestras en Wong:** 32.30 ÷ 30.80 = 1.049. Sale 4.9 % más que en Makro.
+- **Menestras en Plaza Vea y Tottus:** el pallar de Plaza Vea está agotado, y Tottus solo vende la arveja y el garbanzo. La canasta queda incompleta y sin costo, para que no parezca la más barata.
+
+`cambio_pct` compara con el primer día en que esa tienda tuvo la canasta completa. Ese día vale 0.
 
 ## Cómo se unen
 
@@ -417,7 +433,8 @@ Estas columnas guardan lo mismo en todas las tablas donde aparecen, y por ellas 
 - `publicacion_id`: en `respuestas`, `publicaciones`, `precios`, `rechazados` e `historial_precios`.
 - `carga_id`: en `respuestas`, `precios` y `rechazados`.
 - `producto`: en todas, menos `respuestas` y `canasta_diaria`.
-- `tienda`: en todas, menos `canasta`.
+- `tienda`: en todas, menos `canastas`.
+- `grupo`: en `canastas` y `canasta_diaria`.
 - `fecha`: en `precios`, `rechazados` y las cuatro de gold.
 
 Así, cualquier precio se puede seguir hasta la respuesta exacta que dio la tienda:
@@ -446,7 +463,7 @@ respuestas          archivo adjunto a cada carga, por 90 días
 publicaciones       config/publicaciones.csv
 precios             un archivo por día en datos/precios
 rechazados          resumen de cada carga
-canasta             config/productos.csv
+canastas            config/productos.csv
 costo_por_cantidad  se vuelve a calcular en cada carga
 las tres vistas     se vuelven a calcular en cada carga
 ```
@@ -457,10 +474,14 @@ Las mismas tablas existen en Databricks, con los mismos nombres. Las llena [`not
 
 No hace falta tocar el código:
 
-1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, foto y las cantidades que saldrán en su cuadro.
+1. Una fila en [`config/productos.csv`](config/productos.csv): nombre, foto y las cantidades que se comparan. Con un número en `orden_cuadro`, su cuadro sale en el README; sin número, solo se guardan sus precios.
 2. Una fila por cada página en [`config/publicaciones.csv`](config/publicaciones.csv): tienda, unidades por pack, peso, código de barras y dirección.
 
 Cada página lleva su propio código de barras, porque algunas tiendas usan otro para el mismo producto.
+
+## Para cambiar un texto del README
+
+Se edita [`canasta/plantilla_readme.md`](canasta/plantilla_readme.md). Lo que se cambie directo en el README se pierde en la siguiente carga, porque se vuelve a escribir. Lo que va entre llaves dobles, como `{{cuadros}}`, lo llena el programa.
 
 ## Para correrlo
 
