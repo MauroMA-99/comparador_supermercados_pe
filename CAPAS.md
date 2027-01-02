@@ -67,6 +67,13 @@ fecha       tienda  producto               cantidad  tipo     precio_total  prec
 
 La primera es el precio de una botella. La segunda es el precio por cantidad: desde 3 botellas, cada una baja 0.80. Entonces 17.00 − 0.80 = 16.20, y 3 × 16.20 = 48.60.
 
+La columna `tipo` dice de qué precio se trata:
+
+- `unidad`: una sola.
+- `pack`: un paquete cerrado, como el de 6 latas.
+- `escalon`: desde esa cantidad, todas las unidades bajan de precio.
+- `promo`: esa cantidad por un precio fijo, como 2 por 44.90. La tercera se paga a precio normal.
+
 **Tablas:** `canasta_silver.precios` es **el historial**: suma los precios de cada día, por producto y por tienda. Además están `rechazados`, `publicaciones` y `canasta`.
 
 **Código:** [`canasta/silver.py`](canasta/silver.py)

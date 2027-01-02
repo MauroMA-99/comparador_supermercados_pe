@@ -23,6 +23,12 @@ def test_precio_por_cantidad_de_makro():
     assert [costo_minimo(ofertas, n) for n in (1, 3, 6, 12, 18)] == [None, None, D("33.00"), D("60.00"), D("90.00")]
 
 
+def test_promo_de_dos_por_un_precio():
+    """Suavizante en Tottus, 2 por 44.90: la tercera botella se paga a precio normal."""
+    ofertas = [(1, D("29.90"), "unidad"), (2, D("44.90"), "promo")]
+    assert [costo_minimo(ofertas, n) for n in (1, 2, 3, 4)] == [D("29.90"), D("44.90"), D("74.80"), D("89.80")]
+
+
 def test_sin_ofertas():
     assert costo_minimo([], 3) is None
 

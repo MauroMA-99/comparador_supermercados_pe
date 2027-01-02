@@ -6,7 +6,8 @@ from decimal import Decimal
 def costo_minimo(ofertas, n):
     """Lo mínimo que se paga por n unidades exactas (None si no se puede).
 
-    ofertas: lista de (cantidad, precio_total, tipo).
+    ofertas: lista de (cantidad, precio_total, tipo). Las unidades, los packs y las promos se
+    combinan entre sí; el escalon es un precio por unidad que vale desde cierta cantidad.
     """
     fijas = [(c, p) for c, p, tipo in ofertas if tipo != "escalon"]
     if not fijas:

@@ -27,8 +27,8 @@ def unidades_en_nombre(nombre, contenido):
     for palabra, n in PALABRAS_PACK.items():
         if palabra in texto:
             return n
-    pack = re.search(r"(?:paquete|pack)x?(\d+)", texto)
-    return int(pack.group(1)) if pack else 1
+    pack = re.search(r"(?:paquete|pack)x?(\d+)|x(\d+)un", texto)  # "Paquete 6un", "Pack … x2un"
+    return int(pack.group(1) or pack.group(2)) if pack else 1
 
 
 def validar(nombre, codigo, pub):
@@ -43,7 +43,10 @@ def validar(nombre, codigo, pub):
 
 
 def leer_promociones(producto, oferta, precio):
-    """Devuelve (precio_con_tarjeta, [(desde_packs, precio_por_pack)])."""
+    """Devuelve (precio_con_tarjeta, [(packs, precio_por_pack, tipo)]).
+
+    escalon: desde N packs, todos bajan de precio. promo: N packs por un precio fijo.
+    """
     tarjetas, escalones = [], []
     for promo in oferta.get("PromotionTeasers") or []:
         nombre = promo.get("Name", "")
@@ -57,13 +60,13 @@ def leer_promociones(producto, oferta, precio):
         lleva = re.match(r"Tag-p(\d+)x(\d+(?:\.\d+)?)", nombre)  # "Tag-p2x9.90": 2 por 9.90
         if lleva:
             packs = int(lleva.group(1))
-            escalones.append((packs, Decimal(lleva.group(2)) / packs))
+            escalones.append((packs, Decimal(lleva.group(2)) / packs, "promo"))
         elif con_descuento is None:
             continue
         elif "RestrictionsBins" in condiciones:  # solo pagando con ciertas tarjetas
             tarjetas.append(dinero(con_descuento))
         elif nombre.startswith("MAKRO-Bi-Precio") and producto.get("CantidadBiPrecioMK"):
-            escalones.append((int(producto["CantidadBiPrecioMK"][0]), con_descuento))
+            escalones.append((int(producto["CantidadBiPrecioMK"][0]), con_descuento, "escalon"))
     return min(tarjetas, default=None), escalones
 
 
@@ -113,7 +116,7 @@ def leer_tottus(texto, pub):
         lleva = re.search(r"(\d+)x S/ ?(\d+(?:\.\d+)?)", etiqueta.get("label", ""))  # "Agregar 2x S/10.4": 2 por 10.40
         if lleva:
             packs = int(lleva.group(1))
-            escalones.append((packs, Decimal(lleva.group(2)) / packs))
+            escalones.append((packs, Decimal(lleva.group(2)) / packs, "promo"))
     return {"precio": precio, "regular": max(tachados, default=precio), "tarjeta": tarjeta,
             "disponible": variante["isPurchaseable"] and variante["isOnlineSellable"], "escalones": escalones}
 
@@ -122,7 +125,7 @@ def filas_de_precio(lectura, pub, fecha, carga_id):
     """Una fila por el precio normal y una más por cada precio por cantidad."""
     por_pack = int(pub["unidades_por_pack"])
     casos = [(1, lectura["precio"], "unidad" if por_pack == 1 else "pack", lectura["regular"], lectura["tarjeta"])]
-    casos += [(packs, precio, "escalon", None, None) for packs, precio in lectura["escalones"]]
+    casos += [(packs, precio, tipo, None, None) for packs, precio, tipo in lectura["escalones"]]
     filas = []
     for packs, precio, tipo, regular, tarjeta in casos:
         cantidad, total = packs * por_pack, dinero(precio * packs)

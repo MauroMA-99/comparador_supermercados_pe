@@ -34,7 +34,7 @@ def test_makro_agrega_el_precio_por_cantidad(respuesta, pub):
 def test_promocion_lleva_dos(respuesta, pub):
     promo = {"Name": "Tag-p2x9.90|Abarrotes", "Conditions": {"MinimumQuantity": 2, "Parameters": []}, "Effects": {"Parameters": []}}
     texto = cambiar(respuesta("metro_fideos_1"), PromotionTeasers=[promo])
-    assert filas(texto, pub("metro-fideos-1"))[1] == (2, "escalon", D("9.90"), D("4.9500"), None)
+    assert filas(texto, pub("metro-fideos-1"))[1] == (2, "promo", D("9.90"), D("4.9500"), None)
 
 
 def test_descuento_de_tarjeta_va_aparte(respuesta, pub):
@@ -70,7 +70,7 @@ def test_tottus_lee_el_precio_vigente(respuesta, pub):
 def test_tottus_lleva_dos(respuesta, pub):
     trozos = {**pub("tottus-atun-1"), "codigo_barras": "7750243072304"}
     assert filas(respuesta("tottus_trozos_promo"), trozos, leer_tottus) == [
-        (1, "unidad", D("6.50"), D("6.5000"), None), (2, "escalon", D("10.40"), D("5.2000"), None)]
+        (1, "unidad", D("6.50"), D("6.5000"), None), (2, "promo", D("10.40"), D("5.2000"), None)]
 
 
 @pytest.mark.parametrize("texto, id_pub, motivo", [
@@ -87,6 +87,8 @@ def test_tottus_rechaza_lo_que_no_es_el_producto(respuesta, pub, texto, id_pub, 
     ("Leche Evaporada Lata 390g Paquete 6un", "390g", 6),
     ("Sixpack Leche 390g", "390g", 6),
     ("Atún Pack 3 Und", "140g", 3),
+    ("Pack Suavizante DOWNY Floral Botella 2600ml x2un", "2600ml", 2),
+    ("Lavavajillas Líquido Ayudín 3x Poder Botella 900 mL", "900ml", 1),
     ("Twopack Avena Quaker Tradicional 900g", "900g", 2),
     ("Leche 390g", "390g", 1),
     ("Spaguetti Paquete 950 g", "950g", 1),  # 950 es el peso
