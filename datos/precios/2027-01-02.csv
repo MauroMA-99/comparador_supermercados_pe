@@ -1,0 +1,252 @@
+fecha,tienda,producto,cantidad,tipo,precio_total,precio_unidad,precio_regular,precio_tarjeta,disponible,publicacion_id,carga_id
+2027-01-02,Makro,Aceite Primor Clásico,1,unidad,17.00,17.0000,17.00,,true,makro-aceite-1,20270102-101708
+2027-01-02,Makro,Aceite Primor Clásico,3,escalon,48.60,16.2000,,,true,makro-aceite-1,20270102-101708
+2027-01-02,Makro,Detergente líquido Ariel Limpieza Profunda,1,unidad,67.90,67.9000,67.90,,true,makro-ariel-1,20270102-101708
+2027-01-02,Makro,Detergente líquido Ariel Limpieza Profunda,2,escalon,125.20,62.6000,,,true,makro-ariel-1,20270102-101708
+2027-01-02,Makro,Arroz Extra Costeño,1,unidad,23.90,23.9000,23.90,,true,makro-arroz-1,20270102-101708
+2027-01-02,Makro,Arveja partida Costeño,1,unidad,3.60,3.6000,3.70,,true,makro-arveja-1,20270102-101708
+2027-01-02,Makro,Arveja partida Costeño,4,escalon,13.96,3.4900,,,true,makro-arveja-1,20270102-101708
+2027-01-02,Makro,Filete de atún Florida en aceite vegetal,6,pack,33.00,5.5000,33.00,,true,makro-atun-6,20270102-101708
+2027-01-02,Makro,Filete de atún Florida en aceite vegetal,12,escalon,60.00,5.0000,,,true,makro-atun-6,20270102-101708
+2027-01-02,Makro,Avena Quaker Tradicional,1,unidad,10.90,10.9000,10.90,,true,makro-avena-1,20270102-101708
+2027-01-02,Makro,Avena Quaker Tradicional,2,escalon,21.40,10.7000,,,true,makro-avena-1,20270102-101708
+2027-01-02,Makro,Detergente en polvo Bolívar Cuidado Total Floral,1,unidad,9.50,9.5000,9.50,,true,makro-bolivar-1,20270102-101708
+2027-01-02,Makro,Detergente en polvo Bolívar Cuidado Total Floral,6,escalon,54.60,9.1000,,,true,makro-bolivar-1,20270102-101708
+2027-01-02,Makro,Café Nescafé Tradición,1,unidad,28.50,28.5000,32.00,,true,makro-cafe-1,20270102-101708
+2027-01-02,Makro,Café Nescafé Tradición,2,escalon,48.00,24.0000,,,true,makro-cafe-1,20270102-101708
+2027-01-02,Makro,Frijol canario Costeño,1,unidad,7.90,7.9000,8.50,,true,makro-canario-1,20270102-101708
+2027-01-02,Makro,Frijol canario Costeño,4,escalon,27.72,6.9300,,,true,makro-canario-1,20270102-101708
+2027-01-02,Makro,Choclo desgranado Valle Fértil,1,unidad,8.80,8.8000,8.80,,true,makro-choclo-1,20270102-101708
+2027-01-02,Makro,Leche condensada Nestlé,1,unidad,6.50,6.5000,6.50,,true,makro-condensada-1,20270102-101708
+2027-01-02,Makro,Leche condensada Nestlé,3,escalon,17.70,5.9000,,,true,makro-condensada-1,20270102-101708
+2027-01-02,Makro,Detergente Ace Limpieza Completa,1,unidad,21.90,21.9000,21.90,,true,makro-detergente-1,20270102-101708
+2027-01-02,Makro,Detergente Ace Limpieza Completa,2,escalon,41.80,20.9000,,,true,makro-detergente-1,20270102-101708
+2027-01-02,Makro,Duraznos en mitades Aconcagua,1,unidad,9.90,9.9000,10.90,,true,makro-durazno-1,20270102-101708
+2027-01-02,Makro,Duraznos en mitades Aconcagua,3,escalon,25.20,8.4000,,,true,makro-durazno-1,20270102-101708
+2027-01-02,Makro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,5.20,,true,makro-fideos-1,20270102-101708
+2027-01-02,Makro,Fideos Don Vittorio spaghetti,3,escalon,15.30,5.1000,,,true,makro-fideos-1,20270102-101708
+2027-01-02,Makro,Garbanzo Costeño,1,unidad,6.90,6.9000,6.90,,true,makro-garbanzo-1,20270102-101708
+2027-01-02,Makro,Garbanzo Costeño,4,escalon,26.76,6.6900,,,true,makro-garbanzo-1,20270102-101708
+2027-01-02,Makro,Lavavajilla Ayudín 3X Poder,1,unidad,15.90,15.9000,15.90,,true,makro-lavavajilla-1,20270102-101708
+2027-01-02,Makro,Lavavajilla Ayudín 3X Poder,2,escalon,30.00,15.0000,,,true,makro-lavavajilla-1,20270102-101708
+2027-01-02,Makro,Lavavajilla Ayudín 3X Poder,2,pack,28.40,14.2000,28.40,,true,makro-lavavajilla-2,20270102-101708
+2027-01-02,Makro,Lavavajilla Ayudín 3X Poder,4,escalon,53.40,13.3500,,,true,makro-lavavajilla-2,20270102-101708
+2027-01-02,Makro,Leche reconstituida entera Gloria,12,pack,44.50,3.7083,45.00,,true,makro-lecheazul-12,20270102-101708
+2027-01-02,Makro,Leche reconstituida entera Gloria,6,pack,22.90,3.8167,22.90,,true,makro-lecheazul-6,20270102-101708
+2027-01-02,Makro,Leche reconstituida entera Gloria,18,escalon,68.40,3.8000,,,true,makro-lecheazul-6,20270102-101708
+2027-01-02,Makro,Lejía Clorox Tradicional,1,unidad,10.40,10.4000,10.50,,true,makro-lejia-1,20270102-101708
+2027-01-02,Makro,Lejía Clorox Tradicional,2,escalon,20.02,10.0100,,,true,makro-lejia-1,20270102-101708
+2027-01-02,Makro,Lenteja Costeño,1,unidad,5.40,5.4000,5.40,,true,makro-lenteja-1,20270102-101708
+2027-01-02,Makro,Lenteja Costeño,4,escalon,20.56,5.1400,,,true,makro-lenteja-1,20270102-101708
+2027-01-02,Makro,Limpiador Poett Frescura de Lavanda,1,unidad,17.30,17.3000,17.30,,true,makro-limpiador-1,20270102-101708
+2027-01-02,Makro,Limpiador Poett Frescura de Lavanda,2,escalon,29.80,14.9000,,,true,makro-limpiador-1,20270102-101708
+2027-01-02,Makro,Mantequilla Gloria,1,unidad,16.30,16.3000,21.50,,true,makro-mantequilla-1,20270102-101708
+2027-01-02,Makro,Mantequilla Gloria,2,escalon,22.20,11.1000,,,true,makro-mantequilla-1,20270102-101708
+2027-01-02,Makro,Mayonesa AlaCena,1,unidad,12.90,12.9000,12.90,,true,makro-mayonesa-1,20270102-101708
+2027-01-02,Makro,Mayonesa AlaCena,3,escalon,36.00,12.0000,,,true,makro-mayonesa-1,20270102-101708
+2027-01-02,Makro,Milo,1,unidad,26.90,26.9000,30.90,,true,makro-milo-1,20270102-101708
+2027-01-02,Makro,Milo,2,escalon,52.60,26.3000,,,true,makro-milo-1,20270102-101708
+2027-01-02,Makro,Galletas Oreo original,1,unidad,9.90,9.9000,9.90,,true,makro-oreo-1,20270102-101708
+2027-01-02,Makro,Galletas Oreo original,3,escalon,28.80,9.6000,,,true,makro-oreo-1,20270102-101708
+2027-01-02,Makro,Pallar Costeño,1,unidad,7.00,7.0000,7.00,,true,makro-pallar-1,20270102-101708
+2027-01-02,Makro,Pallar Costeño,4,escalon,27.16,6.7900,,,true,makro-pallar-1,20270102-101708
+2027-01-02,Makro,Papel higiénico Suave Cuidado Completo,1,unidad,26.50,26.5000,26.50,,true,makro-papel-1,20270102-101708
+2027-01-02,Makro,Papel higiénico Suave Cuidado Completo,2,escalon,51.80,25.9000,,,true,makro-papel-1,20270102-101708
+2027-01-02,Makro,Piña en rodajas Arica,1,unidad,8.90,8.9000,9.90,,true,makro-pina-1,20270102-101708
+2027-01-02,Makro,Piña en rodajas Arica,3,escalon,23.10,7.7000,,,true,makro-pina-1,20270102-101708
+2027-01-02,Makro,Queso edam Braedt,1,unidad,19.60,19.6000,20.90,,true,makro-queso-1,20270102-101708
+2027-01-02,Makro,Queso edam Braedt,2,escalon,37.94,18.9700,,,true,makro-queso-1,20270102-101708
+2027-01-02,Makro,Galletas saladas Ritz,1,unidad,4.40,4.4000,4.40,,true,makro-ritz-1,20270102-101708
+2027-01-02,Makro,Galletas saladas Ritz,3,escalon,12.60,4.2000,,,true,makro-ritz-1,20270102-101708
+2027-01-02,Makro,Lavavajilla en pasta Sapolio limón,1,unidad,5.50,5.5000,5.50,,true,makro-sapolio-1,20270102-101708
+2027-01-02,Makro,Lavavajilla en pasta Sapolio limón,2,escalon,10.62,5.3100,,,true,makro-sapolio-1,20270102-101708
+2027-01-02,Makro,Galletas de soda San Jorge,1,unidad,3.80,3.8000,4.00,,true,makro-soda-1,20270102-101708
+2027-01-02,Makro,Galletas de soda San Jorge,3,escalon,10.50,3.5000,,,true,makro-soda-1,20270102-101708
+2027-01-02,Makro,Suavizante Suavitel Fresca Primavera,1,unidad,20.00,20.0000,20.00,,true,makro-suavitel-1,20270102-101708
+2027-01-02,Makro,Suavizante Suavitel Fresca Primavera,2,escalon,38.88,19.4400,,,true,makro-suavitel-1,20270102-101708
+2027-01-02,Makro,Suavizante Downy Intense Floral,1,unidad,25.90,25.9000,25.90,,true,makro-suavizante-1,20270102-101708
+2027-01-02,Makro,Suavizante Downy Intense Floral,2,escalon,49.00,24.5000,,,true,makro-suavizante-1,20270102-101708
+2027-01-02,Makro,Galletas Tentación naranja,1,unidad,4.70,4.7000,4.70,,true,makro-tentacion-1,20270102-101708
+2027-01-02,Makro,Galletas Tentación naranja,3,escalon,13.80,4.6000,,,true,makro-tentacion-1,20270102-101708
+2027-01-02,Makro,Trozos de atún Primor en aceite vegetal,6,pack,29.80,4.9667,30.00,,true,makro-trozos-6,20270102-101708
+2027-01-02,Makro,Galletas de vainilla Field,1,unidad,5.00,5.0000,5.00,,true,makro-vainilla-1,20270102-101708
+2027-01-02,Makro,Galletas de vainilla Field,3,escalon,13.50,4.5000,,,true,makro-vainilla-1,20270102-101708
+2027-01-02,Makro,Yogurt Gloria fresa,1,unidad,9.00,9.0000,9.50,,true,makro-yogurt-1,20270102-101708
+2027-01-02,Makro,Yogurt Gloria fresa,4,escalon,34.80,8.7000,,,true,makro-yogurt-1,20270102-101708
+2027-01-02,Metro,Aceite Primor Clásico,1,unidad,17.50,17.5000,19.75,,true,metro-aceite-1,20270102-101708
+2027-01-02,Metro,Detergente líquido Ariel Limpieza Profunda,1,unidad,59.90,59.9000,80.90,,true,metro-ariel-1,20270102-101708
+2027-01-02,Metro,Arroz Extra Costeño,1,unidad,23.90,23.9000,24.90,,true,metro-arroz-1,20270102-101708
+2027-01-02,Metro,Arveja partida Costeño,1,unidad,3.80,3.8000,3.80,,true,metro-arveja-1,20270102-101708
+2027-01-02,Metro,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,6.80,,true,metro-atun-1,20270102-101708
+2027-01-02,Metro,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,23.60,,true,metro-atun-4,20270102-101708
+2027-01-02,Metro,Avena Quaker Tradicional,1,unidad,14.50,14.5000,14.50,,true,metro-avena-1,20270102-101708
+2027-01-02,Metro,Avena Quaker Tradicional,2,pack,22.90,11.4500,29.00,,true,metro-avena-2,20270102-101708
+2027-01-02,Metro,Detergente en polvo Bolívar Cuidado Total Floral,1,unidad,9.50,9.5000,9.50,,true,metro-bolivar-1,20270102-101708
+2027-01-02,Metro,Café Nescafé Tradición,1,unidad,32.40,32.4000,37.20,,true,metro-cafe-1,20270102-101708
+2027-01-02,Metro,Frijol canario Costeño,1,unidad,8.50,8.5000,8.50,,true,metro-canario-1,20270102-101708
+2027-01-02,Metro,Choclo desgranado Valle Fértil,1,unidad,10.50,10.5000,10.50,,true,metro-choclo-1,20270102-101708
+2027-01-02,Metro,Leche condensada Nestlé,1,unidad,7.00,7.0000,7.00,,true,metro-condensada-1,20270102-101708
+2027-01-02,Metro,Detergente Ace Limpieza Completa,1,unidad,25.90,25.9000,25.90,,true,metro-detergente-1,20270102-101708
+2027-01-02,Metro,Duraznos en mitades Aconcagua,1,unidad,8.70,8.7000,12.90,,true,metro-durazno-1,20270102-101708
+2027-01-02,Metro,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,6.10,,true,metro-fideos-1,20270102-101708
+2027-01-02,Metro,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,12.00,,true,metro-fideos-2,20270102-101708
+2027-01-02,Metro,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,18.00,,true,metro-fideos-3,20270102-101708
+2027-01-02,Metro,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,36.00,,true,metro-fideos-6,20270102-101708
+2027-01-02,Metro,Garbanzo Costeño,1,unidad,6.50,6.5000,6.50,,true,metro-garbanzo-1,20270102-101708
+2027-01-02,Metro,Lavavajilla Ayudín 3X Poder,1,unidad,16.60,16.6000,18.60,,true,metro-lavavajilla-1,20270102-101708
+2027-01-02,Metro,Lavavajilla Ayudín 3X Poder,2,pack,32.90,16.4500,34.90,,true,metro-lavavajilla-2,20270102-101708
+2027-01-02,Metro,Leche reconstituida entera Gloria,1,unidad,4.50,4.5000,4.50,,true,metro-lecheazul-1,20270102-101708
+2027-01-02,Metro,Leche reconstituida entera Gloria,12,pack,49.20,4.1000,49.20,,true,metro-lecheazul-12,20270102-101708
+2027-01-02,Metro,Leche reconstituida entera Gloria,6,pack,24.60,4.1000,24.60,,true,metro-lecheazul-6,20270102-101708
+2027-01-02,Metro,Lejía Clorox Tradicional,1,unidad,11.40,11.4000,11.40,,true,metro-lejia-1,20270102-101708
+2027-01-02,Metro,Lenteja Costeño,1,unidad,5.20,5.2000,5.50,,true,metro-lenteja-1,20270102-101708
+2027-01-02,Metro,Limpiador Poett Frescura de Lavanda,1,unidad,17.90,17.9000,17.90,,true,metro-limpiador-1,20270102-101708
+2027-01-02,Metro,Mantequilla Gloria,1,unidad,17.90,17.9000,21.50,,true,metro-mantequilla-1,20270102-101708
+2027-01-02,Metro,Mayonesa AlaCena,1,unidad,12.90,12.9000,14.00,,true,metro-mayonesa-1,20270102-101708
+2027-01-02,Metro,Mayonesa AlaCena,2,pack,28.00,14.0000,28.00,,true,metro-mayonesa-2,20270102-101708
+2027-01-02,Metro,Milo,1,unidad,31.60,31.6000,31.60,,true,metro-milo-1,20270102-101708
+2027-01-02,Metro,Galletas Oreo original,1,unidad,10.00,10.0000,10.00,,true,metro-oreo-1,20270102-101708
+2027-01-02,Metro,Pallar Costeño,1,unidad,7.50,7.5000,7.50,,true,metro-pallar-1,20270102-101708
+2027-01-02,Metro,Papel higiénico Suave Cuidado Completo,1,unidad,24.21,24.2100,28.00,,true,metro-papel-1,20270102-101708
+2027-01-02,Metro,Piña en rodajas Arica,1,unidad,9.90,9.9000,9.90,,true,metro-pina-1,20270102-101708
+2027-01-02,Metro,Queso edam Braedt,1,unidad,28.50,28.5000,28.50,,true,metro-queso-1,20270102-101708
+2027-01-02,Metro,Galletas saladas Ritz,1,unidad,4.40,4.4000,4.90,,true,metro-ritz-1,20270102-101708
+2027-01-02,Metro,Lavavajilla en pasta Sapolio limón,1,unidad,6.70,6.7000,6.70,,true,metro-sapolio-1,20270102-101708
+2027-01-02,Metro,Galletas de soda San Jorge,1,unidad,3.90,3.9000,4.90,,true,metro-soda-1,20270102-101708
+2027-01-02,Metro,Suavizante Suavitel Fresca Primavera,1,unidad,21.90,21.9000,23.00,,true,metro-suavitel-1,20270102-101708
+2027-01-02,Metro,Suavizante Downy Intense Floral,1,unidad,26.90,26.9000,29.90,,true,metro-suavizante-1,20270102-101708
+2027-01-02,Metro,Suavizante Downy Intense Floral,2,pack,44.90,22.4500,58.90,,true,metro-suavizante-2,20270102-101708
+2027-01-02,Metro,Galletas Tentación naranja,1,unidad,4.90,4.9000,5.40,,true,metro-tentacion-1,20270102-101708
+2027-01-02,Metro,Trozos de atún Primor en aceite vegetal,1,unidad,6.50,6.5000,6.50,,true,metro-trozos-1,20270102-101708
+2027-01-02,Metro,Trozos de atún Primor en aceite vegetal,6,pack,31.20,5.2000,32.90,,true,metro-trozos-6,20270102-101708
+2027-01-02,Metro,Galletas de vainilla Field,1,unidad,4.90,4.9000,5.50,,true,metro-vainilla-1,20270102-101708
+2027-01-02,Metro,Yogurt Gloria fresa,1,unidad,9.90,9.9000,10.90,,true,metro-yogurt-1,20270102-101708
+2027-01-02,Plaza Vea,Aceite Primor Clásico,1,unidad,17.10,17.1000,17.10,,true,plazavea-aceite-1,20270102-101708
+2027-01-02,Plaza Vea,Detergente líquido Ariel Limpieza Profunda,1,unidad,71.90,71.9000,71.90,,true,plazavea-ariel-1,20270102-101708
+2027-01-02,Plaza Vea,Arroz Extra Costeño,1,unidad,23.70,23.7000,23.90,22.50,true,plazavea-arroz-1,20270102-101708
+2027-01-02,Plaza Vea,Arveja partida Costeño,1,unidad,3.60,3.6000,3.70,,true,plazavea-arveja-1,20270102-101708
+2027-01-02,Plaza Vea,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,6.50,,true,plazavea-atun-1,20270102-101708
+2027-01-02,Plaza Vea,Avena Quaker Tradicional,1,unidad,11.50,11.5000,12.50,,true,plazavea-avena-1,20270102-101708
+2027-01-02,Plaza Vea,Detergente en polvo Bolívar Cuidado Total Floral,1,unidad,9.50,9.5000,9.50,,true,plazavea-bolivar-1,20270102-101708
+2027-01-02,Plaza Vea,Café Nescafé Tradición,1,unidad,28.50,28.5000,33.40,,true,plazavea-cafe-1,20270102-101708
+2027-01-02,Plaza Vea,Frijol canario Costeño,1,unidad,7.90,7.9000,8.50,,true,plazavea-canario-1,20270102-101708
+2027-01-02,Plaza Vea,Choclo desgranado Valle Fértil,1,unidad,9.50,9.5000,9.50,,true,plazavea-choclo-1,20270102-101708
+2027-01-02,Plaza Vea,Leche condensada Nestlé,1,unidad,6.00,6.0000,7.00,,true,plazavea-condensada-1,20270102-101708
+2027-01-02,Plaza Vea,Detergente Ace Limpieza Completa,1,unidad,25.90,25.9000,25.90,,true,plazavea-detergente-1,20270102-101708
+2027-01-02,Plaza Vea,Duraznos en mitades Aconcagua,1,unidad,8.70,8.7000,10.90,,true,plazavea-durazno-1,20270102-101708
+2027-01-02,Plaza Vea,Fideos Don Vittorio spaghetti,1,unidad,5.00,5.0000,5.00,,true,plazavea-fideos-1,20270102-101708
+2027-01-02,Plaza Vea,Garbanzo Costeño,1,unidad,7.40,7.4000,7.40,,true,plazavea-garbanzo-1,20270102-101708
+2027-01-02,Plaza Vea,Lavavajilla Ayudín 3X Poder,1,unidad,18.60,18.6000,18.60,,true,plazavea-lavavajilla-1,20270102-101708
+2027-01-02,Plaza Vea,Lavavajilla Ayudín 3X Poder,2,pack,29.90,14.9500,29.90,,true,plazavea-lavavajilla-2,20270102-101708
+2027-01-02,Plaza Vea,Leche reconstituida entera Gloria,1,unidad,4.00,4.0000,4.00,,true,plazavea-lecheazul-1,20270102-101708
+2027-01-02,Plaza Vea,Leche reconstituida entera Gloria,12,pack,45.00,3.7500,45.00,,true,plazavea-lecheazul-12,20270102-101708
+2027-01-02,Plaza Vea,Leche reconstituida entera Gloria,6,pack,22.90,3.8167,22.90,21.30,true,plazavea-lecheazul-6,20270102-101708
+2027-01-02,Plaza Vea,Lejía Clorox Tradicional,1,unidad,10.10,10.1000,11.30,8.70,true,plazavea-lejia-1,20270102-101708
+2027-01-02,Plaza Vea,Lenteja Costeño,1,unidad,4.90,4.9000,5.50,,true,plazavea-lenteja-1,20270102-101708
+2027-01-02,Plaza Vea,Limpiador Poett Frescura de Lavanda,1,unidad,16.60,16.6000,17.80,,true,plazavea-limpiador-1,20270102-101708
+2027-01-02,Plaza Vea,Mantequilla Gloria,1,unidad,16.90,16.9000,17.90,,true,plazavea-mantequilla-1,20270102-101708
+2027-01-02,Plaza Vea,Mayonesa AlaCena,1,unidad,12.40,12.4000,14.00,9.40,true,plazavea-mayonesa-1,20270102-101708
+2027-01-02,Plaza Vea,Milo,1,unidad,26.80,26.8000,30.90,,true,plazavea-milo-1,20270102-101708
+2027-01-02,Plaza Vea,Galletas Oreo original,1,unidad,8.50,8.5000,9.90,,true,plazavea-oreo-1,20270102-101708
+2027-01-02,Plaza Vea,Pallar Costeño,1,unidad,7.70,7.7000,7.70,,false,plazavea-pallar-1,20270102-101708
+2027-01-02,Plaza Vea,Papel higiénico Suave Cuidado Completo,1,unidad,24.80,24.8000,26.90,,true,plazavea-papel-1,20270102-101708
+2027-01-02,Plaza Vea,Piña en rodajas Arica,1,unidad,8.90,8.9000,9.90,,true,plazavea-pina-1,20270102-101708
+2027-01-02,Plaza Vea,Queso edam Braedt,1,unidad,17.30,17.3000,24.50,,true,plazavea-queso-1,20270102-101708
+2027-01-02,Plaza Vea,Galletas saladas Ritz,1,unidad,4.30,4.3000,4.40,4.10,true,plazavea-ritz-1,20270102-101708
+2027-01-02,Plaza Vea,Lavavajilla en pasta Sapolio limón,1,unidad,6.60,6.6000,6.70,,true,plazavea-sapolio-1,20270102-101708
+2027-01-02,Plaza Vea,Galletas de soda San Jorge,1,unidad,3.80,3.8000,4.50,,true,plazavea-soda-1,20270102-101708
+2027-01-02,Plaza Vea,Suavizante Suavitel Fresca Primavera,1,unidad,19.90,19.9000,22.60,,true,plazavea-suavitel-1,20270102-101708
+2027-01-02,Plaza Vea,Suavizante Downy Intense Floral,1,unidad,24.90,24.9000,29.90,,true,plazavea-suavizante-1,20270102-101708
+2027-01-02,Plaza Vea,Suavizante Downy Intense Floral,2,pack,41.90,20.9500,59.80,,true,plazavea-suavizante-2,20270102-101708
+2027-01-02,Plaza Vea,Galletas Tentación naranja,1,unidad,4.70,4.7000,4.70,,true,plazavea-tentacion-1,20270102-101708
+2027-01-02,Plaza Vea,Trozos de atún Primor en aceite vegetal,1,unidad,5.10,5.1000,6.50,3.50,true,plazavea-trozos-1,20270102-101708
+2027-01-02,Plaza Vea,Galletas de vainilla Field,1,unidad,4.90,4.9000,5.50,,true,plazavea-vainilla-1,20270102-101708
+2027-01-02,Plaza Vea,Yogurt Gloria fresa,1,unidad,9.20,9.2000,10.00,,true,plazavea-yogurt-1,20270102-101708
+2027-01-02,Tottus,Aceite Primor Clásico,1,unidad,17.90,17.9000,18.78,,true,tottus-aceite-1,20270102-101708
+2027-01-02,Tottus,Detergente líquido Ariel Limpieza Profunda,1,unidad,80.90,80.9000,80.90,,true,tottus-ariel-1,20270102-101708
+2027-01-02,Tottus,Detergente líquido Ariel Limpieza Profunda,2,promo,121.90,60.9500,,,true,tottus-ariel-1,20270102-101708
+2027-01-02,Tottus,Arroz Extra Costeño,1,unidad,22.40,22.4000,24.90,,true,tottus-arroz-1,20270102-101708
+2027-01-02,Tottus,Arveja partida Costeño,1,unidad,3.70,3.7000,3.70,,true,tottus-arveja-1,20270102-101708
+2027-01-02,Tottus,Filete de atún Florida en aceite vegetal,1,unidad,5.80,5.8000,7.30,,true,tottus-atun-1,20270102-101708
+2027-01-02,Tottus,Avena Quaker Tradicional,1,unidad,12.50,12.5000,14.50,11.50,true,tottus-avena-1,20270102-101708
+2027-01-02,Tottus,Detergente en polvo Bolívar Cuidado Total Floral,1,unidad,9.40,9.4000,9.50,,true,tottus-bolivar-1,20270102-101708
+2027-01-02,Tottus,Café Nescafé Tradición,1,unidad,28.50,28.5000,33.40,,true,tottus-cafe-1,20270102-101708
+2027-01-02,Tottus,Choclo desgranado Valle Fértil,1,unidad,9.50,9.5000,9.50,,true,tottus-choclo-1,20270102-101708
+2027-01-02,Tottus,Leche condensada Nestlé,1,unidad,5.90,5.9000,7.00,,true,tottus-condensada-1,20270102-101708
+2027-01-02,Tottus,Detergente Ace Limpieza Completa,1,unidad,25.90,25.9000,25.90,,true,tottus-detergente-1,20270102-101708
+2027-01-02,Tottus,Duraznos en mitades Aconcagua,1,unidad,9.10,9.1000,10.90,,true,tottus-durazno-1,20270102-101708
+2027-01-02,Tottus,Fideos Don Vittorio spaghetti,1,unidad,4.80,4.8000,6.00,,true,tottus-fideos-1,20270102-101708
+2027-01-02,Tottus,Garbanzo Costeño,1,unidad,7.40,7.4000,7.40,,true,tottus-garbanzo-1,20270102-101708
+2027-01-02,Tottus,Lavavajilla Ayudín 3X Poder,1,unidad,18.40,18.4000,18.60,,true,tottus-lavavajilla-1,20270102-101708
+2027-01-02,Tottus,Leche reconstituida entera Gloria,1,unidad,3.99,3.9900,4.20,,true,tottus-lecheazul-1,20270102-101708
+2027-01-02,Tottus,Leche reconstituida entera Gloria,12,pack,45.00,3.7500,49.20,,true,tottus-lecheazul-12,20270102-101708
+2027-01-02,Tottus,Leche reconstituida entera Gloria,6,pack,23.30,3.8833,24.60,,true,tottus-lecheazul-6,20270102-101708
+2027-01-02,Tottus,Lejía Clorox Tradicional,1,unidad,10.30,10.3000,11.40,,true,tottus-lejia-1,20270102-101708
+2027-01-02,Tottus,Limpiador Poett Frescura de Lavanda,1,unidad,16.30,16.3000,17.80,,true,tottus-limpiador-1,20270102-101708
+2027-01-02,Tottus,Mantequilla Gloria,1,unidad,21.50,21.5000,21.50,,true,tottus-mantequilla-1,20270102-101708
+2027-01-02,Tottus,Mayonesa AlaCena,1,unidad,12.10,12.1000,14.00,,true,tottus-mayonesa-1,20270102-101708
+2027-01-02,Tottus,Milo,1,unidad,26.80,26.8000,30.90,,true,tottus-milo-1,20270102-101708
+2027-01-02,Tottus,Galletas Oreo original,1,unidad,8.70,8.7000,9.90,,true,tottus-oreo-1,20270102-101708
+2027-01-02,Tottus,Papel higiénico Suave Cuidado Completo,1,unidad,24.21,24.2100,28.00,,true,tottus-papel-1,20270102-101708
+2027-01-02,Tottus,Piña en rodajas Arica,1,unidad,9.00,9.0000,9.90,,true,tottus-pina-1,20270102-101708
+2027-01-02,Tottus,Queso edam Braedt,1,unidad,19.60,19.6000,24.50,,true,tottus-queso-1,20270102-101708
+2027-01-02,Tottus,Galletas saladas Ritz,1,unidad,4.20,4.2000,4.80,,true,tottus-ritz-1,20270102-101708
+2027-01-02,Tottus,Lavavajilla en pasta Sapolio limón,1,unidad,6.70,6.7000,6.70,,true,tottus-sapolio-1,20270102-101708
+2027-01-02,Tottus,Lavavajilla en pasta Sapolio limón,2,promo,12.00,6.0000,,,true,tottus-sapolio-1,20270102-101708
+2027-01-02,Tottus,Galletas de soda San Jorge,1,unidad,3.60,3.6000,4.50,,true,tottus-soda-1,20270102-101708
+2027-01-02,Tottus,Suavizante Suavitel Fresca Primavera,1,unidad,23.00,23.0000,23.00,,true,tottus-suavitel-1,20270102-101708
+2027-01-02,Tottus,Suavizante Suavitel Fresca Primavera,2,promo,35.90,17.9500,,,true,tottus-suavitel-1,20270102-101708
+2027-01-02,Tottus,Suavizante Downy Intense Floral,1,unidad,24.90,24.9000,29.90,,true,tottus-suavizante-1,20270102-101708
+2027-01-02,Tottus,Suavizante Downy Intense Floral,2,promo,44.90,22.4500,,,true,tottus-suavizante-1,20270102-101708
+2027-01-02,Tottus,Galletas Tentación naranja,1,unidad,4.70,4.7000,5.40,,true,tottus-tentacion-1,20270102-101708
+2027-01-02,Tottus,Trozos de atún Primor en aceite vegetal,1,unidad,6.50,6.5000,6.50,,true,tottus-trozos-1,20270102-101708
+2027-01-02,Tottus,Trozos de atún Primor en aceite vegetal,2,promo,10.50,5.2500,,,true,tottus-trozos-1,20270102-101708
+2027-01-02,Tottus,Galletas de vainilla Field,1,unidad,4.80,4.8000,5.50,,true,tottus-vainilla-1,20270102-101708
+2027-01-02,Tottus,Yogurt Gloria fresa,1,unidad,9.20,9.2000,10.20,8.70,true,tottus-yogurt-1,20270102-101708
+2027-01-02,Wong,Aceite Primor Clásico,1,unidad,19.90,19.9000,19.90,18.91,true,wong-aceite-1,20270102-101708
+2027-01-02,Wong,Detergente líquido Ariel Limpieza Profunda,1,unidad,59.90,59.9000,80.90,,true,wong-ariel-1,20270102-101708
+2027-01-02,Wong,Arroz Extra Costeño,1,unidad,23.90,23.9000,25.00,22.71,true,wong-arroz-1,20270102-101708
+2027-01-02,Wong,Arveja partida Costeño,1,unidad,3.90,3.9000,3.90,,true,wong-arveja-1,20270102-101708
+2027-01-02,Wong,Filete de atún Florida en aceite vegetal,1,unidad,5.90,5.9000,6.80,5.61,true,wong-atun-1,20270102-101708
+2027-01-02,Wong,Filete de atún Florida en aceite vegetal,4,pack,23.60,5.9000,23.60,22.42,true,wong-atun-4,20270102-101708
+2027-01-02,Wong,Avena Quaker Tradicional,1,unidad,14.50,14.5000,14.50,,true,wong-avena-1,20270102-101708
+2027-01-02,Wong,Avena Quaker Tradicional,2,pack,22.90,11.4500,29.00,,true,wong-avena-2,20270102-101708
+2027-01-02,Wong,Detergente en polvo Bolívar Cuidado Total Floral,1,unidad,9.50,9.5000,9.50,,true,wong-bolivar-1,20270102-101708
+2027-01-02,Wong,Café Nescafé Tradición,1,unidad,32.40,32.4000,37.50,30.78,true,wong-cafe-1,20270102-101708
+2027-01-02,Wong,Frijol canario Costeño,1,unidad,8.50,8.5000,8.50,,true,wong-canario-1,20270102-101708
+2027-01-02,Wong,Choclo desgranado Valle Fértil,1,unidad,10.50,10.5000,10.50,,true,wong-choclo-1,20270102-101708
+2027-01-02,Wong,Leche condensada Nestlé,1,unidad,7.00,7.0000,7.00,,true,wong-condensada-1,20270102-101708
+2027-01-02,Wong,Detergente Ace Limpieza Completa,1,unidad,25.90,25.9000,25.90,,true,wong-detergente-1,20270102-101708
+2027-01-02,Wong,Duraznos en mitades Aconcagua,1,unidad,9.40,9.4000,12.90,,true,wong-durazno-1,20270102-101708
+2027-01-02,Wong,Fideos Don Vittorio spaghetti,1,unidad,5.20,5.2000,6.20,4.94,true,wong-fideos-1,20270102-101708
+2027-01-02,Wong,Fideos Don Vittorio spaghetti,2,pack,9.90,4.9500,12.00,9.41,true,wong-fideos-2,20270102-101708
+2027-01-02,Wong,Fideos Don Vittorio spaghetti,3,pack,14.30,4.7667,18.00,13.59,true,wong-fideos-3,20270102-101708
+2027-01-02,Wong,Fideos Don Vittorio spaghetti,6,pack,28.30,4.7167,36.00,26.89,true,wong-fideos-6,20270102-101708
+2027-01-02,Wong,Garbanzo Costeño,1,unidad,6.50,6.5000,6.50,,true,wong-garbanzo-1,20270102-101708
+2027-01-02,Wong,Lavavajilla Ayudín 3X Poder,1,unidad,18.60,18.6000,18.60,,true,wong-lavavajilla-1,20270102-101708
+2027-01-02,Wong,Lavavajilla Ayudín 3X Poder,2,pack,34.90,17.4500,34.90,,true,wong-lavavajilla-2,20270102-101708
+2027-01-02,Wong,Leche reconstituida entera Gloria,1,unidad,4.50,4.5000,4.50,4.28,true,wong-lecheazul-1,20270102-101708
+2027-01-02,Wong,Leche reconstituida entera Gloria,6,pack,24.60,4.1000,24.60,23.37,true,wong-lecheazul-6,20270102-101708
+2027-01-02,Wong,Lejía Clorox Tradicional,1,unidad,11.40,11.4000,11.40,,true,wong-lejia-1,20270102-101708
+2027-01-02,Wong,Lenteja Costeño,1,unidad,5.50,5.5000,5.50,,true,wong-lenteja-1,20270102-101708
+2027-01-02,Wong,Limpiador Poett Frescura de Lavanda,1,unidad,17.90,17.9000,17.90,,true,wong-limpiador-1,20270102-101708
+2027-01-02,Wong,Mantequilla Gloria,1,unidad,17.90,17.9000,21.50,,true,wong-mantequilla-1,20270102-101708
+2027-01-02,Wong,Mayonesa AlaCena,1,unidad,12.90,12.9000,14.00,12.26,true,wong-mayonesa-1,20270102-101708
+2027-01-02,Wong,Mayonesa AlaCena,2,pack,28.00,14.0000,28.00,26.60,true,wong-mayonesa-2,20270102-101708
+2027-01-02,Wong,Milo,1,unidad,31.60,31.6000,31.60,,true,wong-milo-1,20270102-101708
+2027-01-02,Wong,Galletas Oreo original,1,unidad,10.00,10.0000,10.00,9.50,true,wong-oreo-1,20270102-101708
+2027-01-02,Wong,Pallar Costeño,1,unidad,7.90,7.9000,7.90,,true,wong-pallar-1,20270102-101708
+2027-01-02,Wong,Papel higiénico Suave Cuidado Completo,1,unidad,23.67,23.6700,28.00,,true,wong-papel-1,20270102-101708
+2027-01-02,Wong,Piña en rodajas Arica,1,unidad,9.90,9.9000,9.90,,true,wong-pina-1,20270102-101708
+2027-01-02,Wong,Queso edam Braedt,1,unidad,28.50,28.5000,28.50,,true,wong-queso-1,20270102-101708
+2027-01-02,Wong,Galletas saladas Ritz,1,unidad,4.40,4.4000,4.90,4.18,true,wong-ritz-1,20270102-101708
+2027-01-02,Wong,Lavavajilla en pasta Sapolio limón,1,unidad,6.70,6.7000,6.70,,true,wong-sapolio-1,20270102-101708
+2027-01-02,Wong,Galletas de soda San Jorge,1,unidad,3.90,3.9000,4.90,3.71,true,wong-soda-1,20270102-101708
+2027-01-02,Wong,Suavizante Suavitel Fresca Primavera,1,unidad,21.90,21.9000,23.00,,true,wong-suavitel-1,20270102-101708
+2027-01-02,Wong,Suavizante Downy Intense Floral,1,unidad,26.90,26.9000,29.90,,true,wong-suavizante-1,20270102-101708
+2027-01-02,Wong,Suavizante Downy Intense Floral,2,pack,44.90,22.4500,58.90,,true,wong-suavizante-2,20270102-101708
+2027-01-02,Wong,Galletas Tentación naranja,1,unidad,4.90,4.9000,5.40,4.66,true,wong-tentacion-1,20270102-101708
+2027-01-02,Wong,Trozos de atún Primor en aceite vegetal,1,unidad,6.50,6.5000,6.50,6.18,true,wong-trozos-1,20270102-101708
+2027-01-02,Wong,Trozos de atún Primor en aceite vegetal,6,pack,30.90,5.1500,32.90,29.36,true,wong-trozos-6,20270102-101708
+2027-01-02,Wong,Galletas de vainilla Field,1,unidad,4.90,4.9000,5.50,4.66,true,wong-vainilla-1,20270102-101708
+2027-01-02,Wong,Yogurt Gloria fresa,1,unidad,9.90,9.9000,10.90,,true,wong-yogurt-1,20270102-101708

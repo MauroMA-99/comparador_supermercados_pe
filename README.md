@@ -2,7 +2,7 @@
 
 **¿Dónde te sale más barato?** El mismo producto, de la misma marca y del mismo tamaño, en cinco supermercados del Perú.
 
-- **Última actualización:** 1 de enero de 2027, 11:13 p. m. (hora de Perú).
+- **Última actualización:** 2 de enero de 2027, 10:17 a. m. (hora de Perú).
 - **Fuente:** las tiendas en línea de [Makro](https://www.makro.plazavea.com.pe), [Plaza Vea](https://www.plazavea.com.pe), [Metro](https://www.metro.pe), [Tottus](https://www.tottus.com.pe) y [Wong](https://www.wong.pe). Son los precios web en soles, sin descuento de tarjeta.
 - **Qué se lee:** 37 productos en 211 páginas, todas las mañanas cerca de las 7:23.
 - **Cómo está hecho:** en tres capas, [bronze, silver y gold](CAPAS.md).
@@ -30,7 +30,7 @@ Son 5 grupos de 5 productos. El monto es lo que pagas por los cinco juntos. El p
 | Grupo | El más barato | El más caro |
 |:--|:--|:--|
 | **Menestras** | Makro<br>S/ 30.80 | Wong<br>S/ 32.30 <sub>(+4.9 %)</sub> |
-| **Lácteos** | Plaza Vea<br>S/ 72.30 | Wong<br>S/ 87.90 <sub>(+21.6 %)</sub> |
+| **Lácteos** | Plaza Vea<br>S/ 72.30 | Metro y Wong<br>S/ 87.90 <sub>(+21.6 %)</sub> |
 | **Enlatados** | Makro<br>S/ 90.40 | Wong<br>S/ 96.10 <sub>(+6.3 %)</sub> |
 | **Galletas** | Tottus<br>S/ 26.00 | Metro y Wong<br>S/ 28.10 <sub>(+8.1 %)</sub> |
 | **Limpieza** | Metro y Wong<br>S/ 109.40 | Tottus<br>S/ 130.30 <sub>(+19.1 %)</sub> |
