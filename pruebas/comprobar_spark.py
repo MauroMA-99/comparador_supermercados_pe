@@ -51,8 +51,13 @@ def igualar(filas):
     return sorted(tuple(str(float(v)) if isinstance(v, (Decimal, float)) else str(v) for v in f.values()) for f in filas)
 
 
+TIPOS = {"VARCHAR": "string", "INTEGER": "int"}  # los demás se llaman igual en los dos
 todo_bien = True
 for vista in ("historial_precios", "packs", "canasta_diaria"):
+    tipos = [(c["column_name"], TIPOS.get(c["column_type"], c["column_type"].lower())) for c in motor.consultar(f"DESCRIBE canasta_gold.{vista}")]
+    if tipos != spark.table(f"canasta_gold.{vista}").dtypes:
+        todo_bien = False
+        print(f"{vista}: tipos distintos", tipos, spark.table(f"canasta_gold.{vista}").dtypes)
     en_duck = igualar(motor.consultar(f"SELECT * FROM canasta_gold.{vista}"))
     en_spark = igualar([r.asDict() for r in spark.table(f"canasta_gold.{vista}").collect()])
     todo_bien &= en_duck == en_spark

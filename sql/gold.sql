@@ -1,13 +1,14 @@
 -- ¿Cómo cambió el precio en el tiempo, por tienda?
 CREATE OR REPLACE VIEW canasta_gold.historial_precios AS
 WITH precios AS (
-  SELECT fecha, tienda, producto, cantidad, tipo, precio_total, precio_unidad,
+  SELECT fecha, tienda, producto, cantidad, tipo, precio_total, precio_unidad, publicacion_id,
          LAG(fecha) OVER (PARTITION BY publicacion_id, cantidad ORDER BY fecha) AS fecha_anterior,
          LAG(precio_unidad) OVER (PARTITION BY publicacion_id, cantidad ORDER BY fecha) AS unidad_anterior
   FROM canasta_silver.precios
 )
 SELECT fecha, tienda, producto, cantidad, tipo, precio_total, precio_unidad, fecha_anterior, unidad_anterior,
-       ROUND((precio_unidad / unidad_anterior - 1) * 100, 1) AS cambio_pct
+       CAST(ROUND((precio_unidad / unidad_anterior - 1) * 100, 1) AS DECIMAL(10,1)) AS cambio_pct,
+       publicacion_id
 FROM precios;
 
 -- ¿El pack conviene? Lo compara con la misma cantidad suelta en la misma tienda.
@@ -25,7 +26,7 @@ WHERE p.tipo = 'pack' AND p.disponible AND s.disponible;
 -- ¿Cuánto subió la canasta? Compara contra el primer día en que esa tienda tuvo todo.
 CREATE OR REPLACE VIEW canasta_gold.canasta_diaria AS
 WITH costos AS (
-  SELECT c.fecha, c.tienda, SUM(c.costo_total) AS costo, COUNT(c.costo_total) = COUNT(*) AS completa
+  SELECT c.fecha, c.tienda, CAST(SUM(c.costo_total) AS DECIMAL(10,2)) AS costo, COUNT(c.costo_total) = COUNT(*) AS completa
   FROM canasta_gold.costo_por_cantidad c
   JOIN canasta_silver.canasta k ON k.producto = c.producto AND k.cantidad = c.cantidad
   GROUP BY c.fecha, c.tienda
@@ -35,7 +36,7 @@ WITH costos AS (
 SELECT c.fecha, c.tienda,
        CASE WHEN c.completa THEN c.costo END AS costo,
        c.completa,
-       CASE WHEN c.completa THEN ROUND((c.costo / d.costo - 1) * 100, 2) END AS cambio_pct
+       CASE WHEN c.completa THEN CAST(ROUND((c.costo / d.costo - 1) * 100, 2) AS DECIMAL(10,2)) END AS cambio_pct
 FROM costos c
 LEFT JOIN inicio i ON i.tienda = c.tienda
 LEFT JOIN costos d ON d.tienda = i.tienda AND d.fecha = i.fecha
